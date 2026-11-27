@@ -1,0 +1,97 @@
+---
+title: Article
+order: 4
+description: a, an, the — when to use them and when not to
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Article
+
+- What is an article
+  - A word before a noun that shows if the noun is specific or not
+  - Th: คำนำหน้านาม
+  - Ex: *a, an, the* (a/an = ไม่เจาะจง, the = เจาะจง)
+  - Use: comes before the noun and any adjectives
+  - Ex: ***a** very old house* (a = วางหน้าคำคุณศัพท์ very old ที่ขยายคำนาม house)
+- Indefinite article
+  - a / an
+  - Th: คำนำหน้านามแบบไม่เจาะจง
+  - Use: singular countable noun that is not specific
+  - a or an?
+    - Use: choose by the first SOUND, not the first letter
+    - a
+      - Use: before a consonant sound
+      - Ex: ***a** book, **a** car, **a** dog* (ใช้ a เพราะเสียงแรกเป็นเสียงพยัญชนะ)
+      - Ex: ***a** university, **a** European* (u และ eu ออกเสียง "ยู" ซึ่งเป็นเสียงพยัญชนะ จึงใช้ a)
+      - Ex: ***a** one-way street* (one ออกเสียง "วัน" ขึ้นต้นด้วยเสียงพยัญชนะ จึงใช้ a)
+    - an
+      - Use: before a vowel sound
+      - Ex: ***an** apple, **an** egg, **an** orange* (ใช้ an เพราะเสียงแรกเป็นเสียงสระ)
+      - Ex: ***an** hour, **an** honest man* (h ไม่ออกเสียง จึงขึ้นต้นด้วยเสียงสระ ใช้ an)
+      - Ex: ***an** MBA, **an** X-ray* (M ออกเสียง "เอ็ม" และ X ออกเสียง "เอ็กซ์" ขึ้นต้นด้วยเสียงสระ)
+  - When to use
+    - First mention
+      - Ex: *I saw **a** cat.* (a = พูดถึงแมวครั้งแรก ผู้ฟังยังไม่รู้ว่าตัวไหน)
+    - Any one, not a specific one
+      - Ex: *Can I borrow **a** pen?* (a = ปากกาด้ามไหนก็ได้ ไม่เจาะจง)
+    - Jobs
+      - Ex: *She is **an** engineer.* (an = ใช้บอกอาชีพ ต้องมี a/an เสมอ)
+    - Meaning "per" or "one"
+      - Ex: *twice **a** week, 100 baht **an** hour* (a/an = ต่อ: สัปดาห์ละสองครั้ง, ชั่วโมงละ 100 บาท)
+    - Exclamations
+      - Form: What + a/an + (adj) + singular noun !
+      - Ex: *What **a** nice day!* (a = ใช้ในประโยคอุทานกับนามเอกพจน์นับได้)
+  - When NOT to use
+    - Plural nouns
+      - Ex: *I bought a books.* ✗ (ห้ามใช้ a/an กับนามพหูพจน์)
+      - Ex: *I bought **some** books.* ✓ (some = ใช้กับนามพหูพจน์แทน a/an)
+    - Uncountable nouns
+      - Ex: *I need an information.* ✗ (ห้ามใช้ a/an กับนามนับไม่ได้)
+      - Ex: *I need **some** information.* ✓ (some = ใช้กับนามนับไม่ได้แทน a/an)
+- Definite article
+  - the
+  - Th: คำนำหน้านามแบบเจาะจง
+  - Use: with singular, plural, and uncountable nouns
+  - Pronunciation
+    - Use: "เดอะ" before a consonant sound, "ดิ" before a vowel sound
+    - Ex: ***the** book* (the = ออกเสียง "เดอะ" เพราะตามด้วยเสียงพยัญชนะ)
+    - Ex: ***the** apple* (the = ออกเสียง "ดิ" เพราะตามด้วยเสียงสระ)
+  - When to use
+    - Second mention
+      - Ex: *I saw a cat. **The** cat was black.* (The = แมวตัวเดิมที่พูดถึงไปแล้ว)
+    - Both people know which one
+      - Ex: *Please close **the** door.* (the = ประตูบานที่ทั้งผู้พูดและผู้ฟังรู้ว่าบานไหน)
+    - Only one exists
+      - Ex: ***the** sun, **the** moon, **the** internet* (มีอยู่สิ่งเดียว: ดวงอาทิตย์, ดวงจันทร์, อินเทอร์เน็ต)
+    - Made specific by a phrase or clause
+      - Ex: ***The** book on the table is mine.* (The = เจาะจงด้วยวลี on the table ว่าเล่มไหน)
+    - Superlatives and ordinals
+      - Ex: *She is **the** tallest in the class.* (the = ใช้กับขั้นสูงสุด tallest)
+      - Ex: *I live on **the** third floor.* (the = ใช้กับลำดับที่ third)
+    - Geography
+      - Ex: ***the** Pacific, **the** Chao Phraya, **the** Alps* (ใช้ the กับมหาสมุทร แม่น้ำ และเทือกเขา)
+      - Ex: ***the** USA, **the** UK, **the** Philippines* (ใช้ the กับชื่อประเทศที่มี States / Kingdom หรือเป็นพหูพจน์)
+    - Groups of people
+      - Form: the + adjective
+      - Ex: ***the** rich, **the** poor, **the** elderly* (the + คุณศัพท์ = กลุ่มคน: คนรวย, คนจน, ผู้สูงอายุ)
+      - Form: the + family name + s
+      - Ex: ***the** Smiths* (the = ครอบครัวสมิธทั้งครอบครัว)
+    - Musical instruments
+      - Ex: *She plays **the** piano.* (the = ใช้กับเครื่องดนตรี)
+  - When NOT to use
+    - Things in general (plural or uncountable)
+      - Ex: ***Dogs** are loyal.* (Dogs = พูดถึงสุนัขโดยทั่วไป ไม่ใช้ the)
+      - Ex: *I like **music**.* (music = ดนตรีโดยทั่วไป ไม่ใช้ the)
+    - Names of people, cities, most countries
+      - Ex: *I live in **Thailand**.* (Thailand = ชื่อประเทศทั่วไป ไม่ใช้ the)
+    - Meals, sports, languages
+      - Ex: *I have **breakfast** at 7.* (breakfast = มื้ออาหาร ไม่ใช้ the)
+      - Ex: *He speaks **Thai**.* (Thai = ชื่อภาษา ไม่ใช้ the)
+      - Ex: *I play the football.* ✗ (ห้ามใช้ the กับกีฬา)
+      - Ex: *I play **football**.* ✓ (football = กีฬา ไม่มีคำนำหน้านาม)
+- a / an vs the
+  - Ex: *I want **a** banana.* (a = กล้วยลูกไหนก็ได้)
+  - Ex: *I want **the** banana.* (the = กล้วยลูกที่ทั้งสองคนรู้ว่าลูกไหน)
+  - Ex: *I play **the** guitar, but I don't play football.* (the = ใช้กับเครื่องดนตรี แต่ไม่ใช้กับกีฬา)

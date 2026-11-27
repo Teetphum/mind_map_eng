@@ -75,9 +75,3 @@ markmap:
   - Expresses a sudden feeling
   - Ex: *Wow! Oops! Ouch!* (คำอุทาน: Wow = ประหลาดใจ, Oops = ทำพลาด, Ouch = เจ็บ)
   - Ex: ***Oh**, I forgot my phone.* (Oh = โอ้ แสดงความตกใจหรือเพิ่งนึกได้)
-
-<!-- - Simple
-    - Form: S + V(s/es)
-    - Use: habits, facts
-    - Ex: "She **drinks** coffee every morning."
-    - Th: "ภาษาไทย" -->
