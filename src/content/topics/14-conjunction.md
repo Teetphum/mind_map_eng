@@ -1,0 +1,134 @@
+---
+title: Conjunction
+order: 14
+description: Coordinate and subordinate conjunctions, their groups, and comma rules
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Conjunction
+
+- What is it
+  - A word that joins words, phrases, or clauses together
+  - Th: คำสันธาน คำที่ใช้เชื่อมคำ วลี หรือประโยคเข้าด้วยกัน
+  - Ex: *and, but, or, so, because, although, when, if* (และ, แต่, หรือ, ดังนั้น, เพราะ, แม้ว่า, เมื่อ, ถ้า)
+  - Ex: *I like tea **and** coffee.* (and = เชื่อมคำนาม tea กับ coffee)
+  - Ex: *I stayed home **because** it was raining.* (because = เชื่อมสองประโยค บอกเหตุผล)
+  - Two main types
+    - Use: coordinate = joins equal parts / subordinate = joins a main clause and a dependent clause
+- Coordinate conjunction
+  - Joins two parts of equal rank: word + word, phrase + phrase, clause + clause
+  - Th: สันธานประสาน (เชื่อมส่วนที่มีความสำคัญเท่ากัน)
+  - Form: clause + , + conjunction + clause
+  - The 7 coordinating conjunctions
+    - Use: memory trick "FANBOYS"
+    - Ex: *for, and, nor, but, or, yet, so* (เพราะ, และ, และไม่, แต่, หรือ, แต่ทว่า, ดังนั้น)
+  - Cumulative (adding)
+    - Adds more information in the same direction
+    - Th: คล้อยตามกัน
+    - Ex: *and, both ... and, not only ... but also, as well as* (และ, ทั้ง...และ, ไม่เพียงแต่...แต่ยัง, เช่นเดียวกับ)
+    - Ex: *She can sing **and** dance.* (and = เพิ่มความสามารถอย่างที่สอง)
+    - Ex: *He is **not only** smart **but also** kind.* (not only ... but also = ไม่เพียงฉลาด แต่ยังใจดีด้วย)
+    - nor
+      - Use: adds a second negative, the verb comes before the subject
+      - Ex: *He doesn't smoke, **nor** does he drink.* (nor = และไม่ ตามด้วยกริยาช่วยก่อนประธาน)
+  - Alternative (choosing)
+    - Gives a choice between two or more things
+    - Th: เลือกอย่างใดอย่างหนึ่ง
+    - Ex: *or, either ... or, neither ... nor, otherwise* (หรือ, ไม่...ก็..., ไม่ใช่ทั้ง...และ, มิฉะนั้น)
+    - Ex: *Do you want tea **or** coffee?* (or = ให้เลือกอย่างใดอย่างหนึ่ง)
+    - Ex: *You can **either** call **or** email me.* (either ... or = ไม่โทรก็ส่งอีเมล)
+    - Ex: ***Neither** Tom **nor** Anna came.* (neither ... nor = ไม่มาทั้งสองคน)
+    - Verb agrees with the nearer subject
+      - Ex: *Either my parents or my **sister** is coming.* (is = กริยาตามประธานตัวที่ใกล้ที่สุด sister ดูหัวข้อ Agreement)
+  - Adversative (contrast)
+    - Shows two ideas that are opposite or unexpected
+    - Th: ขัดแย้งกัน
+    - Ex: *but, yet, still, while, whereas* (แต่, แต่ทว่า, ถึงอย่างนั้น, ในขณะที่, ในขณะที่)
+    - Ex: *He is rich, **but** he is not happy.* (but = สองความคิดขัดแย้งกัน)
+    - Ex: *It was cold, **yet** she went swimming.* (yet = แต่ทว่า ผลที่ไม่คาดคิด)
+  - Illative (result / reason)
+    - Shows cause and result
+    - Th: เป็นเหตุเป็นผลกัน
+    - Ex: *so, for, therefore* (ดังนั้น, เพราะ, ด้วยเหตุนี้)
+    - Ex: *It was late, **so** we went home.* (so = ผลลัพธ์ หลังเหตุ It was late)
+    - Ex: *We went home, **for** it was late.* (for = เพราะ ใช้ในภาษาเขียน วางกลางประโยคเท่านั้น)
+  - Comma rule
+    - Use: put a comma before the conjunction when it joins two full clauses
+    - Ex: *I was tired, **so** I went to bed.* ✓ (มีประโยคสมบูรณ์ทั้งสองข้าง ใส่ comma หน้า so)
+    - Ex: *I like tea **and** coffee.* ✓ (เชื่อมแค่คำ ไม่ต้องใส่ comma)
+  - Parallel structure
+    - Use: both sides must have the same form
+    - Ex: *She likes swimming and to run.* ✗ (สองฝั่งรูปไม่เหมือนกัน V-ing กับ to V)
+    - Ex: *She likes **swimming** and **running**.* ✓ (swimming, running = รูป V-ing เหมือนกันทั้งสองฝั่ง)
+  - Conjunctive adverb
+    - However / therefore / moreover link two sentences, but they are adverbs, not FANBOYS
+    - Form: clause + ; + however, + clause
+    - Ex: *It rained; **however**, we still played.* (however = ใช้ ; หรือ . ข้างหน้า และ , ข้างหลัง)
+    - Ex: *It rained, however we still played.* ✗ (however ใช้ comma ตัวเดียวเชื่อมสองประโยคไม่ได้)
+- Subordinate conjunction
+  - Joins a dependent clause to a main clause
+  - Th: สันธานเชื่อมอนุประโยค (เชื่อมประโยคหลักกับประโยครอง)
+  - Form: main clause + conjunction + dependent clause
+  - Form: conjunction + dependent clause + , + main clause
+  - Dependent clause cannot stand alone
+    - Ex: *Because I was hungry.* ✗ (เป็นแค่ประโยครอง ขาดประโยคหลัก)
+    - Ex: *I ate **because** I was hungry.* ✓ (because = เชื่อมประโยครองกับประโยคหลัก I ate)
+  - Comma rule
+    - Ex: ***When** it rains, I stay home.* (When = ประโยครองขึ้นก่อน ใส่ comma คั่น)
+    - Ex: *I stay home **when** it rains.* (when = ประโยครองอยู่หลัง ไม่ต้องใส่ comma)
+  - Time
+    - Th: บอกเวลา
+    - Ex: *when, while, before, after, until, as soon as, since* (เมื่อ, ขณะที่, ก่อน, หลังจาก, จนกระทั่ง, ทันทีที่, ตั้งแต่)
+    - Ex: *Call me **as soon as** you arrive.* (as soon as = ทันทีที่)
+    - Ex: *She was cooking **while** I was reading.* (while = ขณะที่ สองเหตุการณ์เกิดพร้อมกัน)
+    - No will after time words
+      - Ex: *I'll call you when I will arrive.* ✗ (หลังสันธานบอกเวลา ใช้ present simple แทน will)
+      - Ex: *I'll call you **when** I arrive.* ✓ (arrive = present simple แต่หมายถึงอนาคต)
+  - Reason
+    - Th: บอกเหตุผล
+    - Ex: *because, since, as* (เพราะ, เนื่องจาก, เพราะว่า)
+    - Ex: ***Since** you're here, let's start.* (Since = เนื่องจาก บอกเหตุผลที่ทั้งสองฝ่ายรู้อยู่แล้ว)
+    - because vs because of
+      - Ex: *I stayed home **because** it rained.* (because = ตามด้วยประโยค S + V)
+      - Ex: *I stayed home **because of** the rain.* (because of = บุพบท ตามด้วยคำนาม)
+  - Condition
+    - Th: บอกเงื่อนไข
+    - Ex: *if, unless, as long as, in case* (ถ้า, ถ้าไม่, ตราบใดที่, เผื่อว่า)
+    - Ex: ***If** it rains, we'll stay home.* (If = ถ้า ดูหัวข้อ Conditional)
+    - Ex: *You'll fail **unless** you study.* (unless = ถ้าไม่ = if not)
+    - Ex: *You'll fail unless you don't study.* ✗ (unless มีความหมายปฏิเสธอยู่แล้ว ห้ามใช้ซ้อนกับ not)
+  - Contrast
+    - Th: บอกความขัดแย้ง
+    - Ex: *although, though, even though, while, whereas* (แม้ว่า, แม้ว่า, ถึงแม้ว่า, ในขณะที่, ในขณะที่)
+    - Ex: ***Although** it was cold, she didn't wear a coat.* (Although = แม้ว่า สองความคิดขัดแย้งกัน)
+    - Ex: *Although it was cold, but she didn't wear a coat.* ✗ (ใช้ although แล้วห้ามใช้ but ซ้ำ)
+    - although vs despite
+      - Ex: ***Although** it rained, we went out.* (although = ตามด้วยประโยค S + V)
+      - Ex: ***Despite** the rain, we went out.* (despite = บุพบท ตามด้วยคำนามหรือ V-ing)
+  - Purpose
+    - Th: บอกจุดประสงค์
+    - Ex: *so that, in order that* (เพื่อที่จะ, เพื่อว่า)
+    - Ex: *I left early **so that** I could catch the bus.* (so that = เพื่อที่จะ มักตามด้วย can / could / will)
+    - so vs so that
+      - Ex: *I left early, **so** I caught the bus.* (so = ดังนั้น บอกผลที่เกิดขึ้นแล้ว)
+      - Ex: *I left early **so that** I could catch the bus.* (so that = เพื่อที่จะ บอกจุดประสงค์)
+  - Result
+    - Th: บอกผลลัพธ์
+    - Form: so + adjective / adverb + that / such + (a) + adjective + noun + that
+    - Ex: *It was **so** hot **that** we stayed inside.* (so ... that = ร้อนมากจนกระทั่ง)
+    - Ex: *It was **such** a hot day **that** we stayed inside.* (such ... that = ใช้เมื่อมีคำนาม day)
+  - Place
+    - Th: บอกสถานที่
+    - Ex: *where, wherever* (ที่ซึ่ง, ไม่ว่าที่ไหน)
+    - Ex: *Sit **wherever** you like.* (wherever = นั่งที่ไหนก็ได้ที่ชอบ)
+  - Comparison / manner
+    - Th: บอกการเปรียบเทียบหรืออาการ
+    - Ex: *as, than, as if, as though* (อย่างที่, กว่า, ราวกับว่า, ราวกับว่า)
+    - Ex: *He is taller **than** I am.* (than = เปรียบเทียบสองสิ่ง)
+    - Ex: *She talks **as if** she knows everything.* (as if = ราวกับว่า)
+  - Introduce a noun clause
+    - Ex: *that, whether, if* (ว่า, ว่า...หรือไม่, ว่า...หรือไม่)
+    - Ex: *I know **that** he is right.* (that = นำประโยคที่ทำหน้าที่เป็นกรรมของ know)
+    - Ex: *I'm not sure **whether** she will come.* (whether = ว่าจะ...หรือไม่)
