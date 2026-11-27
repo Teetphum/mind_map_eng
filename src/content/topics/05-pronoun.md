@@ -1,0 +1,156 @@
+---
+title: Pronoun
+order: 5
+description: The 7 types of pronouns
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Pronoun
+
+- What is a pronoun
+  - A word used instead of a noun, so you don't repeat it
+  - Th: คำสรรพนาม คำที่ใช้แทนคำนาม
+  - Ex: *Sarah is my friend. **She** is kind.* (She = ใช้แทน Sarah ไม่ต้องพูดชื่อซ้ำ)
+  - Antecedent
+    - The noun that a pronoun refers to
+    - Ex: *The **dog** wagged its tail.* (dog = คำนามที่ its อ้างถึง)
+  - Summary by person
+    - Form: subject / object / possessive adj / possessive pronoun / reflexive
+    - I / me / my / mine / myself
+    - you / you / your / yours / yourself
+    - he / him / his / his / himself
+    - she / her / her / hers / herself
+    - it / it / its / — / itself
+    - we / us / our / ours / ourselves
+    - you / you / your / yours / yourselves
+    - they / them / their / theirs / themselves
+- Personal pronoun
+  - Refers to a person or thing by person (1st, 2nd, 3rd)
+  - Th: บุรุษสรรพนาม
+  - Persons
+    - Ex: *I, we* (บุรุษที่ 1 = ผู้พูด)
+    - Ex: *you* (บุรุษที่ 2 = ผู้ฟัง)
+    - Ex: *he, she, it, they* (บุรุษที่ 3 = ผู้หรือสิ่งที่ถูกพูดถึง)
+  - Subject form
+    - Use: before the verb
+    - Ex: *I, you, he, she, it, we, they* (รูปประธาน: ฉัน, คุณ, เขา, เธอ, มัน, พวกเรา, พวกเขา)
+    - Ex: ***They** live in Phuket.* (They = ประธานของกริยา live)
+  - Object form
+    - Use: after a verb or a preposition
+    - Ex: *me, you, him, her, it, us, them* (รูปกรรมของสรรพนามประธานแต่ละตัว)
+    - Ex: *Can you help **me**?* (me = กรรมของกริยา help)
+    - Ex: *This gift is for **her**.* (her = กรรมของบุพบท for)
+  - Common mistake
+    - Ex: *Me and John went home.* ✗ (ใช้รูปกรรม me เป็นประธานไม่ได้)
+    - Ex: ***John and I** went home.* ✓ (I = รูปประธาน และนิยมวางตัวเองไว้หลังคนอื่น)
+- Possessive pronoun
+  - Shows ownership and stands alone, with no noun after it
+  - Th: สรรพนามแสดงความเป็นเจ้าของ
+  - Ex: *mine, yours, his, hers, ours, theirs* (ของฉัน, ของคุณ, ของเขา, ของเธอ, ของพวกเรา, ของพวกเขา)
+  - Ex: *This phone is **mine**.* (mine = ของฉัน ใช้แทน my phone)
+  - vs Possessive adjective
+    - Form: possessive adjective + noun / possessive pronoun alone
+    - Ex: *This is **my** book.* (my = คุณศัพท์แสดงความเป็นเจ้าของ ต้องมีคำนามตามหลัง)
+    - Ex: *This book is **mine**.* (mine = สรรพนาม ใช้เดี่ยวๆ ไม่มีคำนามตามหลัง)
+    - Ex: *my → mine, your → yours, her → hers, our → ours, their → theirs* (คุณศัพท์ → สรรพนามแสดงความเป็นเจ้าของ)
+  - Common mistake
+    - Ex: *This is your's.* ✗ (สรรพนามแสดงความเป็นเจ้าของไม่มีเครื่องหมาย ')
+    - Ex: *This is **yours**.* ✓ (yours = เขียนติดกัน ไม่มี ')
+- Reflexive pronoun
+  - Refers back to the subject of the sentence
+  - Th: สรรพนามสะท้อน (สรรพนามที่สะท้อนกลับไปหาประธาน)
+  - Form: -self (singular) / -selves (plural)
+  - Ex: *myself, yourself, himself, herself, itself, ourselves, yourselves, themselves* (ตัวฉันเอง, ตัวคุณเอง, ตัวเขาเอง, ตัวเธอเอง, ตัวมันเอง, พวกเราเอง, พวกคุณเอง, พวกเขาเอง)
+  - Reflexive use
+    - Use: the subject and the object are the same person
+    - Ex: *She cut **herself**.* (herself = ผู้ที่ถูกบาดคือตัวประธาน She เอง)
+  - Emphatic use
+    - Use: to stress that the person did it, not someone else
+    - Ex: *I made this cake **myself**.* (myself = เน้นว่าฉันทำเองกับมือ)
+  - by + reflexive
+    - Use: means "alone" or "without help"
+    - Ex: *He lives **by himself**.* (by himself = อยู่คนเดียวตามลำพัง)
+  - Common mistake
+    - Ex: *Please send it to myself.* ✗ (ไม่มีประธาน I ให้สะท้อนกลับ)
+    - Ex: *Please send it to **me**.* ✓ (me = ใช้รูปกรรมธรรมดาหลังบุพบท to)
+- Definite pronoun
+  - Points to a specific person or thing
+  - Also called demonstrative pronoun
+  - Th: นิยมสรรพนาม (สรรพนามชี้เฉพาะ)
+  - Ex: *this, that, these, those* (this = สิ่งนี้, that = สิ่งนั้น, these = สิ่งเหล่านี้, those = สิ่งเหล่านั้น)
+  - Near vs far
+    - Ex: ***This** is my car.* (This = ใกล้ผู้พูด เอกพจน์)
+    - Ex: ***Those** are my shoes.* (Those = ไกลผู้พูด พหูพจน์)
+  - Other definite pronouns
+    - Ex: *I'll have **the same**.* (the same = อย่างเดียวกัน ชี้เฉพาะสิ่งที่พูดถึงไปแล้ว)
+    - Ex: *I don't like this shirt. I want a blue **one**.* (one = ใช้แทนคำนาม shirt ที่พูดไปแล้ว)
+  - vs Demonstrative adjective
+    - Ex: ***This** is good.* (This = สรรพนาม ใช้เดี่ยวๆ แทนคำนาม)
+    - Ex: ***This** cake is good.* (This = คุณศัพท์ มีคำนาม cake ตามหลัง)
+- Indefinite pronoun
+  - Refers to people or things in general, not a specific one
+  - Th: อนิยมสรรพนาม (สรรพนามไม่เจาะจง)
+  - People: -one / -body
+    - Ex: *someone, anyone, everyone, no one* (ใครบางคน, ใครก็ได้, ทุกคน, ไม่มีใคร)
+    - Ex: *somebody, anybody, everybody, nobody* (ความหมายเหมือน -one แต่เป็นภาษาพูดมากกว่า)
+  - Things: -thing
+    - Ex: *something, anything, everything, nothing* (บางสิ่ง, อะไรก็ได้, ทุกสิ่ง, ไม่มีอะไร)
+  - Quantity
+    - Ex: *all, some, many, few, both, each, none* (ทั้งหมด, บางส่วน, หลาย, น้อย, ทั้งสอง, แต่ละ, ไม่มีเลย)
+  - some- vs any-
+    - Use: some- in positive sentences and offers / any- in negatives and questions
+    - Ex: *There's **something** in my bag.* (something = ใช้ในประโยคบอกเล่า)
+    - Ex: *I didn't see **anyone**.* (anyone = ใช้ในประโยคปฏิเสธ)
+    - Ex: *Is **anybody** home?* (anybody = ใช้ในประโยคคำถาม)
+  - Verb agreement
+    - Use: -one / -body / -thing take a singular verb
+    - Ex: ***Everyone** is here.* (Everyone = แม้หมายถึงหลายคน แต่ใช้กริยาเอกพจน์ is)
+    - Ex: *Everyone are here.* ✗ (ต้องใช้ is ไม่ใช่ are)
+  - Double negative
+    - Ex: *I don't know nothing.* ✗ (ปฏิเสธซ้อนสองครั้ง ผิดหลักไวยากรณ์)
+    - Ex: *I don't know **anything**.* ✓ (anything = ใช้คู่กับ don't)
+    - Ex: *I know **nothing**.* ✓ (nothing = มีความหมายปฏิเสธในตัวแล้ว)
+- Relative pronoun
+  - Starts a relative clause that describes a noun
+  - Th: ประพันธสรรพนาม (สรรพนามที่ใช้เชื่อมประโยค)
+  - who
+    - Use: people, as the subject
+    - Ex: *The girl **who** sings is my sister.* (who = แทนคน the girl และเป็นประธานของ sings)
+  - whom
+    - Use: people, as the object (formal)
+    - Ex: *The man **whom** I met was kind.* (whom = แทนคน the man และเป็นกรรมของ met)
+  - whose
+    - Use: shows possession
+    - Ex: *That's the boy **whose** dog bit me.* (whose = ของคนนั้น แสดงความเป็นเจ้าของ)
+  - which
+    - Use: things and animals
+    - Ex: *The book **which** I read was great.* (which = แทนสิ่งของ the book)
+  - that
+    - Use: people or things, in defining clauses only
+    - Ex: *The car **that** I bought is red.* (that = ใช้แทน who หรือ which ได้ เมื่อระบุเจาะจงว่าคันไหน)
+  - Extra information (with commas)
+    - Use: who / which only, never that
+    - Ex: *My brother, **who** lives in Japan, is a chef.* (who = ให้ข้อมูลเพิ่มเติม คั่นด้วยจุลภาค ใช้ that แทนไม่ได้)
+- Interrogative pronoun
+  - Used to ask a question
+  - Th: ปฤจฉาสรรพนาม (สรรพนามที่ใช้ถามคำถาม)
+  - who
+    - Use: asks about a person (subject)
+    - Ex: ***Who** called you?* (Who = ใคร ถามถึงคนที่เป็นประธาน)
+  - whom
+    - Use: asks about a person (object, formal)
+    - Ex: ***Whom** did you invite?* (Whom = ใคร ถามถึงคนที่เป็นกรรม ใช้ในภาษาทางการ)
+  - whose
+    - Use: asks about the owner
+    - Ex: ***Whose** is this bag?* (Whose = ของใคร ถามถึงเจ้าของ)
+  - what
+    - Use: asks about a thing, open choice
+    - Ex: ***What** happened?* (What = อะไร ถามโดยไม่มีตัวเลือกจำกัด)
+  - which
+    - Use: asks about a thing, limited choice
+    - Ex: ***Which** do you prefer, tea or coffee?* (Which = อันไหน ถามเมื่อมีตัวเลือกจำกัด)
+  - vs Relative pronoun
+    - Ex: ***Who** is she?* (Who = ปฤจฉาสรรพนาม ใช้ถามคำถาม)
+    - Ex: *The woman **who** called is my aunt.* (who = ประพันธสรรพนาม ใช้เชื่อมประโยค ไม่ได้ถาม)
