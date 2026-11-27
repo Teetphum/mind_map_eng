@@ -1,0 +1,125 @@
+---
+title: English Numeral
+order: 6
+description: Cardinal, ordinal, decimal, fraction, and negative numbers
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# English Numeral
+
+- What is a numeral
+  - A word or symbol that shows a number, an amount, or a position
+  - Th: คำบอกจำนวน / ตัวเลข
+  - Ex: *one, first, 0.5, ½, −3* (จำนวนนับ, เลขลำดับที่, ทศนิยม, เศษส่วน, จำนวนลบ)
+- Cardinal number
+  - Shows how many
+  - Th: จำนวนนับ
+  - Ex: *one, two, three, ten* (หนึ่ง, สอง, สาม, สิบ)
+  - Ex: *I have **three** brothers.* (three = บอกจำนวนว่ามีพี่น้องกี่คน)
+  - 1–12
+    - Ex: *one, two, three … eleven, twelve* (มีรูปเฉพาะ ต้องจำ)
+  - 13–19
+    - Form: number + -teen
+    - Ex: *thirteen, fifteen, eighteen* (ลงท้าย -teen สังเกตการสะกด thir-, fif-, eigh-)
+  - Tens
+    - Form: number + -ty
+    - Ex: *twenty, thirty, forty, fifty* (ลงท้าย -ty ระวัง forty ไม่มี u)
+  - -teen vs -ty
+    - Ex: *thirteen (13) vs thirty (30)* (-teen เน้นเสียงพยางค์หลัง "เธอ-ทีน", -ty เน้นเสียงพยางค์แรก "เธอ-ตี้")
+  - 21–99
+    - Form: tens + hyphen (-) + ones
+    - Ex: *twenty-one, forty-five, ninety-nine* (ใช้ขีด - เชื่อมหลักสิบกับหลักหน่วย)
+  - Large numbers
+    - Ex: *hundred, thousand, million, billion* (ร้อย, พัน, ล้าน, พันล้าน)
+    - Ex: *345 = three hundred **and** forty-five* (and = ใส่หลัง hundred ในแบบบริติช แบบอเมริกันมักไม่ใส่)
+    - Ex: *2,500,000 = two **million** five hundred thousand* (million = ไม่เติม -s เมื่อมีตัวเลขนำหน้า)
+    - Ex: *10,000 = **ten thousand**, 100,000 = **one hundred thousand*** (ภาษาอังกฤษไม่มีคำว่าหมื่นและแสน ต้องนับเป็นพัน)
+  - hundred vs hundreds
+    - Ex: *five hundreds people* ✗ (มีตัวเลขนำหน้า hundred ห้ามเติม -s)
+    - Ex: *five **hundred** people* ✓ (hundred = มีตัวเลข five นำหน้า ใช้รูปเอกพจน์)
+    - Ex: ***hundreds** of people* ✓ (hundreds of = หลายร้อย ไม่มีตัวเลขนำหน้า จึงเติม -s และตามด้วย of)
+  - Writing rules
+    - Use: in writing, spell out small numbers (one to nine), use digits for bigger ones
+    - Ex: ***Twenty** students came.* (Twenty = ขึ้นต้นประโยคต้องเขียนเป็นคำ ห้ามขึ้นต้นด้วยตัวเลข)
+  - Saying 0
+    - Ex: *zero, oh, nil, nought* (zero = ทั่วไป, oh = เบอร์โทรและปี, nil = ผลกีฬา, nought = คณิตศาสตร์แบบบริติช)
+- Ordinal number
+  - Shows position or order
+  - Th: เลขลำดับที่
+  - Ex: *first, second, third, fourth* (ที่หนึ่ง, ที่สอง, ที่สาม, ที่สี่)
+  - Ex: *She finished **first**.* (first = บอกลำดับว่าเข้าเส้นชัยเป็นคนแรก)
+  - Irregular
+    - Ex: *first (1st), second (2nd), third (3rd)* (รูปเฉพาะ ต้องจำ ไม่ได้เติม -th)
+  - Regular
+    - Form: number + -th
+    - Ex: *fourth, sixth, seventh, tenth* (เติม -th ท้ายจำนวนนับ)
+  - Spelling changes
+    - Ex: *fifth, eighth, ninth, twelfth* (เปลี่ยนตัวสะกดก่อนเติม -th: five → fifth, eight → eighth, nine → ninth, twelve → twelfth)
+    - Form: -ty → -tieth
+    - Ex: *twentieth, thirtieth, fortieth* (y เปลี่ยนเป็น ie แล้วเติม -th)
+  - Compound ordinals
+    - Use: only the last word becomes ordinal
+    - Ex: *the twenty-**first** century* (first = เปลี่ยนเฉพาะคำสุดท้ายเป็นเลขลำดับ twenty ยังเป็นจำนวนนับ)
+  - Short forms
+    - Form: 1st, 2nd, 3rd, 4th … 20th, 21st, 22nd, 23rd
+    - Ex: *11th, 12th, 13th* (11–13 ใช้ -th เสมอ ไม่ใช่ 11st, 12nd, 13rd)
+  - Common uses
+    - Ex: *My birthday is on May **5th**.* (5th = วันที่ อ่านว่า May the fifth หรือ May fifth)
+    - Ex: *I live on the **third** floor.* (third = ชั้นที่สาม)
+    - Ex: *the **21st** century* (21st = ศตวรรษที่ 21)
+    - Ex: *King Rama **IX*** (IX = เลขโรมัน แต่อ่านเป็นเลขลำดับว่า the Ninth)
+  - the + ordinal
+    - Ex: *She is **the** first in line.* (the = มักใช้นำหน้าเลขลำดับที่)
+- Decimal number
+  - A part of a whole, written with a point (.)
+  - Th: ทศนิยม
+  - Ex: *0.5, 3.14, 2.75* (ตัวเลขที่มีจุดทศนิยม)
+  - How to read
+    - Use: say "point", then read each digit one by one
+    - Ex: *3.14 = three **point** one four* (point = จุด อ่านตัวเลขหลังจุดทีละตัว ไม่อ่านว่า fourteen)
+    - Ex: *0.5 = zero point five / **point five*** (ตัด zero ข้างหน้าได้ในภาษาพูด)
+    - Ex: *2.05 = two point **oh** five* (oh = อ่านเลข 0 หลังจุดว่า oh หรือ zero ก็ได้)
+  - Money
+    - Ex: *$4.50 = four dollars **fifty*** (fifty = เงินไม่อ่านแบบทศนิยม แต่อ่านเป็นหน่วยเงิน: 4 ดอลลาร์ 50 เซนต์)
+  - Point vs comma
+    - Ex: *1,000 (one thousand) vs 1.5 (one point five)* (ภาษาอังกฤษใช้ , คั่นหลักพัน และใช้ . เป็นจุดทศนิยม)
+  - Percent
+    - Ex: *12.5% = twelve point five **percent*** (percent = เปอร์เซ็นต์ ไม่เติม -s)
+- Fraction number
+  - A part of a whole: numerator (top) / denominator (bottom)
+  - Th: เศษส่วน (ตัวเศษ / ตัวส่วน)
+  - Form: cardinal (top) + ordinal (bottom)
+  - Ex: *⅓ = one **third*** (third = ตัวส่วนอ่านเป็นเลขลำดับ ตัวเศษอ่านเป็นจำนวนนับ)
+  - Plural
+    - Use: top number more than 1 → add -s to the bottom
+    - Ex: *⅔ = two **thirds*** (thirds = ตัวเศษมากกว่า 1 จึงเติม -s ที่ตัวส่วน)
+  - Special names
+    - Ex: *½ = a **half*** (half = ครึ่ง ไม่ใช้ one second)
+    - Ex: *¼ = a **quarter**, ¾ = three **quarters*** (quarter = หนึ่งในสี่ แบบอเมริกันพูด one fourth ได้)
+  - Mixed numbers
+    - Form: whole number + and + fraction
+    - Ex: *2½ = two **and** a half* (and = เชื่อมจำนวนเต็มกับเศษส่วน)
+  - Complex fractions
+    - Ex: *7/25 = seven **over** twenty-five* (over = ส่วน ใช้กับเศษส่วนที่ตัวเลขซับซ้อน)
+  - Verb agreement
+    - Use: the verb agrees with the noun after "of"
+    - Ex: *Half of the cake **is** gone.* (is = cake เป็นเอกพจน์ จึงใช้กริยาเอกพจน์)
+    - Ex: *Half of the students **are** here.* (are = students เป็นพหูพจน์ จึงใช้กริยาพหูพจน์)
+  - As an adjective
+    - Ex: *a **two-thirds** majority* (two-thirds = ใส่ขีดเมื่อทำหน้าที่เป็นคุณศัพท์ขยายคำนาม)
+- Negative number
+  - A number less than zero, written with a minus sign (−)
+  - Th: จำนวนลบ
+  - Ex: *−5, −20, −0.5* (ตัวเลขที่น้อยกว่าศูนย์)
+  - How to read
+    - Ex: *−5 = **minus** five* (minus = ลบ ใช้ทั่วไป โดยเฉพาะอุณหภูมิ)
+    - Ex: *−5 = **negative** five* (negative = ติดลบ ใช้ในคณิตศาสตร์ โดยเฉพาะแบบอเมริกัน)
+  - Temperature
+    - Ex: *It's **minus** ten degrees today.* (minus = อุณหภูมิติดลบ −10°C)
+    - Ex: *It's ten degrees **below zero**.* (below zero = ต่ำกว่าศูนย์ ความหมายเดียวกับ minus)
+  - Math
+    - Ex: *5 − 8 = −3 → five **minus** eight equals **negative** three* (minus = เครื่องหมายลบ, negative three = จำนวนลบสาม)
+  - Idiom
+    - Ex: *My bank account is **in the red**.* (in the red = ติดลบ เงินในบัญชีไม่พอหรือขาดทุน)
