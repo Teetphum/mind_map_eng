@@ -1,0 +1,167 @@
+---
+title: Verb
+order: 8
+description: Finite, non-finite, and auxiliary verbs
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Verb
+
+- What is a verb
+  - A word that shows an action, a state, or something that happens
+  - Th: คำกริยา
+  - Ex: *run, be, happen* (การกระทำ: วิ่ง, สภาพ: เป็น/อยู่, เหตุการณ์: เกิดขึ้น)
+  - Ex: *She **runs** every morning.* (runs = กริยาบอกการกระทำของประธาน She)
+  - Finite vs non-finite
+    - Use: finite = changes with subject and tense / non-finite = never changes
+- Finite verb
+  - A verb that agrees with the subject and shows tense
+  - Th: กริยาแท้
+  - Use: every sentence needs at least one finite verb
+  - Changes with the subject
+    - Ex: *I **work** / She **works*** (works = เติม -s เมื่อประธานเป็นบุรุษที่ 3 เอกพจน์)
+  - Changes with tense
+    - Ex: *She **works** / She **worked*** (worked = เปลี่ยนรูปตามเวลา ปัจจุบัน → อดีต)
+  - Transitive verb
+    - Needs an object to complete its meaning
+    - Th: สกรรมกริยา (กริยาที่ต้องมีกรรม)
+    - Form: S + V + O
+    - Ex: *buy, make, love, need* (ซื้อ, ทำ, รัก, ต้องการ)
+    - Ex: *She **bought** a new phone.* (bought = ต้องมีกรรม a new phone มารับการกระทำ)
+    - Ex: *She bought.* ✗ (ขาดกรรม ความหมายไม่ครบ ซื้ออะไร?)
+    - Two objects
+      - Form: S + V + indirect object + direct object
+      - Ex: *He **gave** me a gift.* (gave = มีกรรมสองตัว: me = กรรมรอง, a gift = กรรมตรง)
+    - Passive
+      - Use: only transitive verbs can be passive
+      - Ex: *A new phone **was bought**.* (was bought = เปลี่ยนเป็น passive ได้ เพราะเป็นสกรรมกริยาที่มีกรรม)
+  - Intransitive verb
+    - Does not take an object
+    - Th: อกรรมกริยา (กริยาที่ไม่ต้องมีกรรม)
+    - Form: S + V (+ adverb)
+    - Ex: *sleep, arrive, cry, die* (นอน, มาถึง, ร้องไห้, ตาย)
+    - Ex: *The baby **slept** well.* (slept = ไม่มีกรรม ส่วน well เป็นกริยาวิเศษณ์ ไม่ใช่กรรม)
+    - Common mistake
+      - Ex: *She arrived the station.* ✗ (arrive เป็นอกรรมกริยา ใส่กรรมตรงๆ ไม่ได้)
+      - Ex: *She **arrived at** the station.* ✓ (arrived at = ต้องมีบุพบท at ก่อนสถานที่)
+    - Both types
+      - Use: many verbs can be transitive or intransitive
+      - Ex: *She **reads** books.* (reads = สกรรมกริยา มีกรรม books)
+      - Ex: *She **reads** every night.* (reads = อกรรมกริยา ไม่มีกรรม)
+  - Linking verb
+    - Connects the subject to a word that describes it
+    - Th: กริยาเชื่อม
+    - Form: S + linking verb + adjective / noun
+    - Ex: *be, become, seem* (เป็น/อยู่/คือ, กลายเป็น, ดูเหมือน)
+    - Ex: *look, feel, smell, taste, sound* (กริยาเกี่ยวกับประสาทสัมผัส: ดู, รู้สึก, มีกลิ่น, มีรส, ฟังดู)
+    - Ex: *The soup **tastes** good.* (tastes = กริยาเชื่อม ตามด้วยคุณศัพท์ good ไม่ใช่ well)
+    - Ex: *She **became** a doctor.* (became = เชื่อมประธาน She กับคำนาม a doctor)
+    - Quick test
+      - Use: replace it with is / am / are — if it still makes sense, it's a linking verb
+      - Ex: *The soup **is** good.* (is = แทน tastes แล้วยังมีความหมาย จึงเป็นกริยาเชื่อม)
+    - Linking vs action
+      - Ex: *She **looks** happy.* (looks = กริยาเชื่อม แปลว่า ดูเหมือน)
+      - Ex: *She **looks** at the sky.* (looks = กริยาแสดงการกระทำ แปลว่า มอง)
+- Non-finite verb
+  - Does not change with the subject or tense, and cannot be the main verb alone
+  - Th: กริยาไม่แท้
+  - Ex: *I want **to go**. / She wants **to go**.* (to go = ไม่เปลี่ยนรูปตามประธาน ส่วน want → wants เป็นกริยาแท้)
+  - Infinitive
+    - The base form of a verb
+    - Th: กริยารูปเดิม (to + กริยาช่อง 1)
+    - to-infinitive
+      - Form: to + V1
+      - Ex: *I want **to learn** English.* (to learn = ทำหน้าที่เป็นกรรมของ want)
+      - Ex: *I came here **to study**.* (to study = บอกจุดประสงค์ แปลว่า เพื่อ)
+      - Ex: ***To travel** is my dream.* (To travel = ทำหน้าที่เป็นประธาน)
+      - Ex: *want, decide, plan, hope, need* (กริยาที่ตามด้วย to + V1)
+    - Bare infinitive
+      - Form: V1 (no "to")
+      - Use: after modal verbs, make, let
+      - Ex: *You can **go** now.* (go = ไม่มี to หลังกริยาช่วย can)
+      - Ex: *She made me **laugh**.* (laugh = หลัง make + กรรม ไม่มี to)
+      - Ex: *She can to swim.* ✗ (ห้ามใช้ to หลัง modal verb)
+  - Gerund
+    - A verb + -ing used as a noun
+    - Th: กริยานาม (กริยาเติม -ing ที่ใช้เป็นคำนาม)
+    - Form: V + -ing
+    - As subject
+      - Ex: ***Swimming** is good exercise.* (Swimming = ทำหน้าที่เป็นประธาน)
+    - As object
+      - Ex: *I enjoy **reading**.* (reading = ทำหน้าที่เป็นกรรมของ enjoy)
+    - After a preposition
+      - Ex: *She is good at **cooking**.* (cooking = หลังบุพบท at ต้องใช้ V-ing)
+    - Verbs + gerund
+      - Ex: *enjoy, finish, avoid, mind, keep* (กริยาที่ตามด้วย V-ing)
+      - Ex: *I enjoy to read.* ✗ (enjoy ต้องตามด้วย V-ing)
+    - Gerund vs to-infinitive
+      - Use: some verbs change meaning
+      - Ex: *I **stopped smoking**.* (stopped smoking = เลิกสูบบุหรี่)
+      - Ex: *I **stopped to smoke**.* (stopped to smoke = หยุดสิ่งที่ทำอยู่เพื่อสูบบุหรี่)
+      - Ex: *I remember **meeting** her.* (meeting = จำได้ว่าเคยเจอ เป็นเรื่องในอดีต)
+      - Ex: *Remember **to call** her.* (to call = อย่าลืมโทรหา เป็นเรื่องที่ต้องทำ)
+      - Ex: *like, love, start, begin* (ตามด้วย to + V1 หรือ V-ing ได้ ความหมายใกล้เคียงกัน)
+  - Participle
+    - A verb form used in tenses, passive voice, or as an adjective
+    - Th: กริยาคุณศัพท์ (Participle)
+    - Present participle
+      - Form: V + -ing
+      - Use: continuous tenses, adjective with active meaning
+      - Ex: *She is **sleeping**.* (sleeping = ใช้ใน continuous tense แปลว่า กำลังนอน)
+      - Ex: *a **crying** baby* (crying = คุณศัพท์ ทารกที่กำลังร้องไห้ ความหมายเชิงกระทำ)
+    - Past participle
+      - Form: V3 (-ed or irregular)
+      - Use: perfect tenses, passive voice, adjective with passive meaning
+      - Ex: *I have **finished**.* (finished = V3 ใน perfect tense)
+      - Ex: *The window was **broken**.* (broken = V3 ใน passive voice แปลว่า ถูกทำให้แตก)
+      - Ex: *a **broken** window* (broken = คุณศัพท์ หน้าต่างที่แตกแล้ว ความหมายเชิงถูกกระทำ)
+      - Ex: *work → worked → worked, go → went → gone* (กริยาปกติเติม -ed, กริยาอปกติต้องจำ)
+    - Participle phrase
+      - Ex: ***Feeling** tired, she went to bed.* (Feeling = นำวลีบอกเหตุผล เพราะรู้สึกเหนื่อย)
+    - Gerund vs present participle
+      - Ex: ***Running** is fun.* (Running = gerund ทำหน้าที่เป็นคำนาม)
+      - Ex: *She is **running**.* (running = participle เป็นส่วนหนึ่งของกริยา)
+- Auxiliary verb (helping verb)
+  - Helps the main verb show tense, voice, questions, or negatives
+  - Th: กริยาช่วย
+  - Form: auxiliary + main verb
+  - Primary auxiliaries
+    - be
+      - Use: continuous tenses and passive voice
+      - Ex: *She **is** working.* (is = กริยาช่วยใน continuous tense)
+      - Ex: *The cake **was** made by Tom.* (was = กริยาช่วยใน passive voice)
+    - do
+      - Use: questions, negatives, and emphasis (simple tenses)
+      - Ex: ***Do** you like tea?* (Do = ใช้ตั้งคำถาม)
+      - Ex: *I **don't** like tea.* (don't = do + not ใช้ทำประโยคปฏิเสธ)
+      - Ex: *I **do** like it!* (do = เน้นย้ำว่าชอบจริงๆ)
+    - have
+      - Use: perfect tenses
+      - Ex: *I **have** eaten.* (have = กริยาช่วยใน perfect tense ตามด้วย V3)
+    - Also main verbs
+      - Ex: *I **have** a car.* (have = กริยาหลัก แปลว่า มี)
+      - Ex: *I **have** finished.* (have = กริยาช่วย ไม่มีความหมายว่า มี)
+  - Modal verbs
+    - Form: modal + V1 (no "to", no -s)
+    - Ex: *can, could, will, would, shall, should, may, might, must* (กริยาช่วยที่บอกความสามารถ ความเป็นไปได้ หน้าที่ หรือคำแนะนำ)
+    - Ability
+      - Ex: *I **can** swim.* (can = สามารถ)
+    - Permission
+      - Ex: ***May** I come in?* (May = ขออนุญาตอย่างสุภาพ)
+    - Possibility
+      - Ex: *It **might** rain.* (might = อาจจะ ความเป็นไปได้ไม่สูง)
+    - Advice
+      - Ex: *You **should** rest.* (should = ควร)
+    - Obligation
+      - Ex: *You **must** wear a seatbelt.* (must = ต้อง)
+    - Future
+      - Ex: *I **will** call you.* (will = จะ)
+    - Common mistake
+      - Ex: *She cans swim.* ✗ (modal verb ไม่เติม -s)
+      - Ex: *She **can** swim.* ✓ (can = รูปเดิมเสมอทุกประธาน)
+  - Questions and negatives
+    - Form: Aux + S + V ? / S + Aux + not + V
+    - Ex: ***Have** you eaten?* (Have = ย้ายกริยาช่วยไว้หน้าประธานเพื่อตั้งคำถาม)
+    - Ex: *She **isn't** coming.* (isn't = is + not ทำเป็นประโยคปฏิเสธ)
