@@ -1,0 +1,136 @@
+---
+title: Adverb
+order: 12
+description: What adverbs are, what they describe, and 5 types with their positions
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Adverb
+
+- What is it
+  - A word that describes a verb, an adjective, another adverb, or a whole sentence
+  - Th: คำกริยาวิเศษณ์ คำที่ใช้ขยายคำกริยา คำคุณศัพท์ กริยาวิเศษณ์ด้วยกัน หรือขยายทั้งประโยค
+  - Ex: *quickly, here, yesterday, always, very* (อย่างรวดเร็ว, ที่นี่, เมื่อวาน, เสมอ, มาก)
+  - Ex: *He runs **fast**.* (fast = ขยายกริยา runs ว่าวิ่งอย่างไร)
+  - Answers a question
+    - Use: How? When? Where? How often? How much?
+  - Common ending
+    - Form: adjective + -ly
+    - Ex: *quick → quickly, careful → carefully, happy → happily* (เติม -ly ท้ายคุณศัพท์ ถ้าลงท้าย y เปลี่ยนเป็น i ก่อน)
+    - Irregular
+      - Ex: *good → well, fast → fast, hard → hard, late → late* (รูปไม่ปกติ: well เปลี่ยนรูป, fast / hard / late ใช้รูปเดิม)
+    - Not every -ly word is an adverb
+      - Ex: *friendly, lovely, lonely, lively* (ลงท้าย -ly แต่เป็นคุณศัพท์ ขยายคำนาม)
+    - Same root, different meaning
+      - Ex: *He works **hard**.* (hard = อย่างหนัก)
+      - Ex: *He **hardly** works.* (hardly = แทบจะไม่ ความหมายเชิงปฏิเสธ)
+- Purpose
+  - Describe a verb
+    - Ex: *She sings **beautifully**.* (beautifully = ขยายกริยา sings ว่าร้องอย่างไร)
+  - Describe an adjective
+    - Ex: *The test was **very** easy.* (very = ขยายคุณศัพท์ easy ว่าง่ายแค่ไหน)
+  - Describe another adverb
+    - Ex: *He speaks **too** quickly.* (too = ขยายกริยาวิเศษณ์ quickly ว่าเร็วเกินไป)
+  - Describe a whole sentence
+    - Ex: ***Luckily**, nobody was hurt.* (Luckily = ขยายทั้งประโยค บอกความรู้สึกของผู้พูด)
+  - Adjective vs adverb
+    - Ex: *She is a **careful** driver.* (careful = คุณศัพท์ ขยายคำนาม driver)
+    - Ex: *She drives **carefully**.* (carefully = กริยาวิเศษณ์ ขยายกริยา drives)
+    - Ex: *She drives careful.* ✗ (ขยายกริยาต้องใช้กริยาวิเศษณ์ carefully)
+- Type
+  - 1\. Adverb of time
+    - Tells when something happens
+    - Th: กาลวิเศษณ์ (กริยาวิเศษณ์บอกเวลา)
+    - Use: answers "When?"
+    - Ex: *now, today, yesterday, tomorrow, soon, later, recently* (ตอนนี้, วันนี้, เมื่อวาน, พรุ่งนี้, เร็วๆ นี้, ทีหลัง, เมื่อเร็วๆ นี้)
+    - Position
+      - Use: usually at the end, or at the start for emphasis
+      - Ex: *I saw him **yesterday**.* (yesterday = วางท้ายประโยค)
+      - Ex: ***Tomorrow**, we will leave.* (Tomorrow = วางต้นประโยคเพื่อเน้นเวลา)
+    - already / yet / still
+      - Ex: *I have **already** eaten.* (already = แล้ว ใช้ในประโยคบอกเล่า วางหลังกริยาช่วย)
+      - Ex: *Have you eaten **yet**?* (yet = หรือยัง ใช้ในคำถามและปฏิเสธ วางท้ายประโยค)
+      - Ex: *She is **still** sleeping.* (still = ยังคง...อยู่ เรื่องที่ยังไม่จบ)
+    - ago
+      - Form: length of time + ago
+      - Ex: *I met her two years **ago**.* (ago = ที่แล้ว วางหลังช่วงเวลา ใช้กับ past simple)
+      - Ex: *I have met her two years ago.* ✗ (ago ใช้กับ present perfect ไม่ได้)
+  - 2\. Adverb of place
+    - Tells where something happens
+    - Th: สถานวิเศษณ์ (กริยาวิเศษณ์บอกสถานที่)
+    - Use: answers "Where?"
+    - Ex: *here, there, everywhere, inside, outside, upstairs, abroad, nearby* (ที่นี่, ที่นั่น, ทุกที่, ข้างใน, ข้างนอก, ชั้นบน, ต่างประเทศ, ใกล้ๆ)
+    - Position
+      - Use: usually after the verb, or after the object
+      - Ex: *The kids are playing **outside**.* (outside = วางหลังกริยา playing)
+      - Ex: *Put the box **here**.* (here = วางหลังกรรม the box)
+    - No preposition before it
+      - Ex: *I went to home.* ✗ (home เป็นกริยาวิเศษณ์อยู่แล้ว ไม่ต้องมี to)
+      - Ex: *I went **home**.* ✓ (home = กลับบ้าน ใช้แบบเดียวกับ abroad, upstairs, downtown)
+    - Here / There at the start
+      - Ex: ***Here** comes the bus!* (Here = ขึ้นต้นประโยค ประธานเป็นคำนาม กริยามาก่อนประธาน)
+      - Ex: ***Here** it comes!* (it = ประธานเป็นสรรพนาม ไม่ต้องสลับที่)
+  - 3\. Adverb of frequency
+    - Tells how often something happens
+    - Th: สังขยาวิเศษณ์ (กริยาวิเศษณ์บอกความถี่)
+    - Use: answers "How often?"
+    - Scale
+      - Form: always (100%) → usually → often → sometimes → rarely / seldom → never (0%)
+      - Ex: *always, usually, often, sometimes, rarely, seldom, never* (เสมอ, โดยปกติ, บ่อย, บางครั้ง, นานๆ ครั้ง, แทบไม่, ไม่เคย)
+    - Position
+      - Before the main verb
+        - Form: S + adverb + V
+        - Ex: *She **always** drinks coffee.* (always = วางหน้ากริยาแท้ drinks)
+      - After be
+        - Form: S + be + adverb
+        - Ex: *He is **often** late.* (often = วางหลัง is)
+      - After the first auxiliary
+        - Form: S + aux + adverb + V
+        - Ex: *I have **never** seen snow.* (never = วางหลังกริยาช่วย have)
+      - Ex: *She drinks always coffee.* ✗ (ห้ามวางคั่นระหว่างกริยากับกรรม)
+    - Definite frequency
+      - Use: exact number of times, usually at the end
+      - Ex: *once, twice, three times, every day, daily, weekly* (ครั้งเดียว, สองครั้ง, สามครั้ง, ทุกวัน, รายวัน, รายสัปดาห์)
+      - Ex: *I go to the gym **twice a week**.* (twice a week = บอกจำนวนครั้งแน่นอน วางท้ายประโยค)
+    - never is already negative
+      - Ex: *I don't never eat meat.* ✗ (never มีความหมายปฏิเสธอยู่แล้ว ห้ามใช้ซ้อนกับ not)
+      - Ex: *I **never** eat meat.* ✓ (never = ไม่เคยเลย ใช้ตัวเดียวพอ)
+  - 4\. Adverb of manner
+    - Tells how something happens
+    - Th: ลักษณวิเศษณ์ (กริยาวิเศษณ์บอกอาการ)
+    - Use: answers "How?"
+    - Ex: *quickly, slowly, carefully, loudly, well, hard, fast* (อย่างรวดเร็ว, อย่างช้าๆ, อย่างระมัดระวัง, เสียงดัง, ดี, อย่างหนัก, เร็ว)
+    - Position
+      - Use: after the verb, or after the object
+      - Ex: *She speaks **softly**.* (softly = วางหลังกริยา speaks)
+      - Ex: *He opened the door **slowly**.* (slowly = วางหลังกรรม the door)
+      - Ex: *He opened slowly the door.* ✗ (ห้ามวางคั่นระหว่างกริยากับกรรม)
+    - good vs well
+      - Ex: *She is a **good** singer.* (good = คุณศัพท์ ขยายคำนาม singer)
+      - Ex: *She sings **well**.* (well = กริยาวิเศษณ์ ขยายกริยา sings)
+    - After a linking verb, use an adjective
+      - Ex: *The soup smells **good**.* ✓ (good = smell เป็นกริยาเชื่อม จึงใช้คุณศัพท์)
+      - Ex: *The soup smells well.* ✗ (กริยาเชื่อมไม่ใช้กริยาวิเศษณ์ ดูหัวข้อ Verb)
+  - 5\. Adverb of degree
+    - Tells how much, or to what extent
+    - Th: ปริมาณวิเศษณ์ (กริยาวิเศษณ์บอกระดับ)
+    - Use: answers "How much?" / "To what extent?"
+    - Ex: *very, too, quite, almost, enough, extremely, really, so* (มาก, เกินไป, ค่อนข้าง, เกือบ, พอ, อย่างยิ่ง, จริงๆ, มาก)
+    - Position
+      - Use: before the adjective, adverb, or verb it describes
+      - Ex: *It is **extremely** hot.* (extremely = วางหน้าคุณศัพท์ hot)
+      - Ex: *I **almost** missed the train.* (almost = วางหน้ากริยา missed เกือบตกรถไฟ)
+    - enough comes after
+      - Form: adjective / adverb + enough
+      - Ex: *He is old **enough** to drive.* ✓ (enough = วางหลังคุณศัพท์ old)
+      - Ex: *He is enough old to drive.* ✗ (enough ขยายคุณศัพท์ต้องวางข้างหลัง)
+    - very vs too
+      - Ex: *The bag is **very** heavy, but I can carry it.* (very = มาก แต่ยังทำได้)
+      - Ex: *The bag is **too** heavy to carry.* (too = มากเกินไป จนทำไม่ได้ ความหมายเชิงลบ)
+  - Order of adverbs
+    - Two or more adverbs at the end of a sentence follow an order
+    - Form: Manner → Place → Time
+    - Ex: *She sang **beautifully** at the party **last night**.* (beautifully → at the party → last night: อาการ → สถานที่ → เวลา)
+    - Ex: *She sang last night beautifully.* ✗ (อาการต้องมาก่อนเวลา)
