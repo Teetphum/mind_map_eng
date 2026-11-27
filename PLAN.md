@@ -52,28 +52,53 @@ markmap:                     # optional markmap options
   colorFreezeLevel: 2
 ---
 
-# Part of Speech             # one H1 = root node
-- Noun                       # category: plain text
-  - Names a person, place... # definition / explanation: plain text
-  - Countable
-    - *a book, two apples*   # example words: *italic*
-    - *I have **two** cats.* # example sentence: *italic*, target word **bold**
+# Part of Speech                 # one H1 = root node
+- Verb                           # category: plain text
+  - Shows an action or a state   # definition / explanation: plain text
+  - Linking
+    - Form: S + be + C           # structure / formula
+    - Use: describe the subject  # when to use it
+    - Ex: *be, seem, become* (กริยาเชื่อม: เป็น, ดูเหมือน, กลายเป็น)
+    - Ex: *She **is** a teacher.* (is = กริยาเชื่อม She กับ a teacher)
+    - Th: เธอเป็นครู             # Thai translation of the concept / sentence
 ```
 
-| Write | Means | Renders as |
-|---|---|---|
-| `- Noun` | category / sub-category | normal text |
-| `- Names a person...` | definition or explanation | normal text |
-| `- *run, write, eat*` | example words | blue italic |
-| `- *She **is** a teacher.*` | example sentence, **bold** = target word | blue italic, target word underlined |
+### Labels
 
-Keep nesting by 2 spaces. One idea per node.
+Start a node with a label so the site can style each kind differently later.
+
+| Label | Meaning | Example |
+|---|---|---|
+| *(none)* | category, sub-category, definition | `- Countable` |
+| `Form:` | structure / formula | `- Form: S + Aux + not + V` |
+| `Use:` | when / why to use it | `- Use: habits, facts` |
+| `Ex:` | example words or sentence | `- Ex: *She **is** a teacher.* (...)` |
+| `Th:` | Thai translation | `- Th: เธอเป็นครู` |
+
+### Inside `Ex:`
+
+| Part | Write | Renders as |
+|---|---|---|
+| Example | `*italic*` | blue italic |
+| Target word | `**bold**` inside the italic | bold, underlined |
+| Thai note | `( ... )` after the example | normal text |
+
+Thai note rules:
+- Sentence example: explain the **bold** word: `(is = กริยาเชื่อม She กับ a teacher)`
+- Word-list example: name the group + translate: `(กริยาแสดงการกระทำ: วิ่ง, เขียน, กิน)`
+- Wrong / right example: mark with ✗ / ✓ and explain why: `✗ (ขาดประโยคหลัก)`
+
+### Gotchas
+
+- Indent with 2 spaces. One idea per node.
+- Bold on punctuation inside italic breaks: `*late**;** I'm*` ✗. Bold a word instead.
+- `<!-- ... -->` comments are ignored. Use them for drafts and templates.
 
 ## Roadmap
 
-1. [ ] Scaffold Astro + render Part of Speech map from `.md`
+1. [x] Scaffold Astro + render Part of Speech map from `.md`
 2. [ ] Multi-topic home page (sorted by `order`), styled
-3. [ ] Extras: dark mode, mobile, toolbar, search
+3. [ ] Extras: dark mode, mobile, toolbar, search, label styling (`Form:` / `Use:` / `Ex:` / `Th:`)
 4. [ ] Deploy: GitHub Actions → GitHub Pages from `main`
 5. [ ] Content: write the remaining topics (27 total)
 6. [ ] Improve: node interactions, styling, admin editor

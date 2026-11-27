@@ -1,0 +1,121 @@
+---
+title: Sentence
+order: 2
+description: Parts, patterns, and types of English sentences
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Sentence
+
+- What is a sentence
+  - A group of words that expresses a complete thought
+  - Has at least a subject and a verb
+  - Starts with a capital letter, ends with . ? or !
+  - Ex: ***Birds fly**.* (Birds = ประธาน, fly = กริยา แค่สองส่วนนี้ก็เป็นประโยคได้)
+- Parts of a sentence
+  - Subject (S)
+    - Who or what the sentence is about
+    - Ex: ***My brother** lives in Chiang Mai.* (My brother = ประธาน คนที่ประโยคพูดถึง)
+  - Verb (V)
+    - The action or state of the subject
+    - Ex: *My brother **lives** in Chiang Mai.* (lives = กริยา บอกสิ่งที่ประธานทำ เติม -s เพราะประธานเป็นเอกพจน์)
+  - Object (O)
+    - Receives the action of the verb
+    - Direct object
+      - Ex: *She bought **a book**.* (a book = กรรมตรง สิ่งที่ถูกซื้อ)
+    - Indirect object
+      - Ex: *She bought **me** a book.* (me = กรรมรอง ผู้ที่ได้รับหนังสือ)
+  - Complement (C)
+    - Completes the meaning of the subject or object
+    - Subject complement
+      - Ex: *He is **a doctor**.* (a doctor = ส่วนเติมเต็มของประธาน บอกว่า He เป็นอะไร)
+    - Object complement
+      - Ex: *They made him **captain**.* (captain = ส่วนเติมเต็มของกรรม บอกว่า him กลายเป็นอะไร)
+  - Adverbial (A)
+    - Tells when, where, how, or why
+    - Ex: *We met **at the station**.* (at the station = บอกสถานที่ ว่าเจอกัน "ที่ไหน")
+- Basic patterns
+  - S + V
+    - Ex: *The baby **slept**.* (slept = กริยาที่ไม่ต้องมีกรรม ความหมายครบในตัว)
+  - S + V + O
+    - Ex: *I **like** coffee.* (like = กริยาที่ต้องมีกรรม โดยมี coffee เป็นกรรม)
+  - S + V + C
+    - Ex: *She **is** happy.* (is = กริยาเชื่อม happy เป็นส่วนเติมเต็มที่อธิบาย She)
+  - S + V + O + O
+    - Ex: *He **gave** me a gift.* (gave = กริยาที่มีกรรมสองตัว: me = ผู้รับ, a gift = สิ่งที่ให้)
+  - S + V + O + C
+    - Ex: *We **painted** the wall white.* (painted = กริยา, the wall = กรรม, white = ส่วนเติมเต็มบอกสีของกรรม)
+  - S + V + A
+    - Ex: *They **are** in the garden.* (are = กริยา, in the garden = บอกสถานที่)
+- Types by purpose
+  - Declarative
+    - Makes a statement, ends with .
+    - Ex: *I **live** in Bangkok.* (live = กริยาในประโยคบอกเล่า ใช้แจ้งข้อเท็จจริง)
+  - Interrogative
+    - Asks a question, ends with ?
+    - Yes/No question
+      - Form: Aux + S + V ?
+      - Ex: ***Do** you like tea?* (Do = กริยาช่วย ขึ้นต้นประโยคคำถามที่ตอบ Yes/No)
+    - Wh- question
+      - Form: Wh- + Aux + S + V ?
+      - Ex: ***Where** do you work?* (Where = ที่ไหน คำแสดงคำถามที่ต้องการข้อมูล)
+  - Imperative
+    - Gives a command or request, subject "you" is hidden
+    - Ex: ***Close** the door, please.* (Close = กริยารูปฐาน ขึ้นต้นประโยคคำสั่ง ไม่มีประธาน)
+  - Exclamatory
+    - Shows strong feeling, ends with !
+    - Form: What + (a/an) + adj + noun ! / How + adj !
+    - Ex: ***What** a beautiful day!* (What = ช่าง...เสียจริง ใช้อุทานแสดงความรู้สึก)
+- Types by structure
+  - Simple
+    - One independent clause
+    - Ex: *I **drink** coffee.* (drink = มีกริยาเดียวในประโยคอิสระเดียว)
+  - Compound
+    - Two independent clauses joined by a coordinating conjunction
+    - Form: Clause, + and / but / or / so + Clause
+    - Ex: *I drink coffee, **but** she drinks tea.* (but = แต่ เชื่อมสองประโยคอิสระที่สำคัญเท่ากัน)
+  - Complex
+    - One independent clause + one or more dependent clauses
+    - Form: Clause + because / when / if / although + Clause
+    - Ex: *I drink coffee **because** I'm tired.* (because = เพราะว่า นำอนุประโยคที่ขึ้นกับประโยคหลัก บอกเหตุผล)
+  - Compound-complex
+    - Two or more independent clauses + at least one dependent clause
+    - Ex: *I drink coffee **when** I'm tired, **but** she drinks tea.* (when = เมื่อ นำอนุประโยคย่อย, but = แต่ เชื่อมสองประโยคอิสระ)
+- Clause
+  - A group of words with a subject and a verb
+  - Independent clause
+    - Can stand alone as a sentence
+    - Ex: ***She went home.*** (ประโยคอิสระ มีประธาน She และกริยา went อยู่ได้ด้วยตัวเอง)
+  - Dependent clause
+    - Cannot stand alone
+    - Noun clause
+      - Ex: *I know **that she is right**.* (that she is right = นามานุประโยค ทำหน้าที่เป็นกรรมของ know)
+    - Adjective (relative) clause
+      - Ex: *The man **who called you** is my uncle.* (who called you = คุณานุประโยค ขยายคำนาม The man)
+    - Adverb clause
+      - Ex: *I left **because it was late**.* (because it was late = วิเศษณานุประโยค บอกเหตุผลที่ออกไป)
+- Phrase
+  - A group of words without a subject + verb pair
+  - Ex: ***in the morning**, **a very tall man*** (วลี ไม่มีประธานและกริยา: ตอนเช้า, ผู้ชายที่สูงมาก)
+- Positive vs Negative
+  - Positive
+    - Ex: *She **likes** fish.* (likes = กริยาในประโยคบอกเล่า)
+  - Negative
+    - Form: S + Aux + not + V
+    - Ex: *She **doesn't like** fish.* (doesn't like = does + not + กริยารูปฐาน ทำให้เป็นปฏิเสธ)
+- Common mistakes
+  - Fragment
+    - Incomplete sentence
+    - Ex: *Because it was raining.* ✗ (มีแค่อนุประโยคย่อย ขาดประโยคหลัก)
+    - Ex: *We stayed home **because it was raining**.* ✓ (เติมประโยคหลัก We stayed home ให้ความหมายครบ)
+  - Run-on
+    - Two clauses joined with no punctuation
+    - Ex: *I was hungry I ate.* ✗ (สองประโยคติดกันโดยไม่มีเครื่องหมายหรือคำเชื่อม)
+    - Ex: *I was hungry, **so** I ate.* ✓ (so = ดังนั้น เชื่อมเหตุกับผล)
+  - Comma splice
+    - Two clauses joined with only a comma
+    - Ex: *It's late, I'm going home.* ✗ (ใช้แค่จุลภาคเชื่อมสองประโยค ซึ่งไม่ถูกต้อง)
+    - Ex: *It's late, **so** I'm going home.* ✓ (เพิ่มคำเชื่อม so หลังจุลภาค)
+    - Ex: *It's late. **I'm** going home.* ✓ (แยกเป็นสองประโยคด้วยจุด)
