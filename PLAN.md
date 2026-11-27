@@ -93,6 +93,7 @@ Thai note rules:
 - Indent with 2 spaces. One idea per node.
 - Bold on punctuation inside italic breaks: `*late**;** I'm*` ✗. Bold a word instead.
 - `<!-- ... -->` comments are ignored. Use them for drafts and templates.
+- A node starting with `number.` becomes a nested numbered list (empty node): `- 1. Negative` ✗. Escape the dot: `- 1\. Negative` ✓.
 
 ## Roadmap
 

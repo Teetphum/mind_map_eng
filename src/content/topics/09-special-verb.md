@@ -1,0 +1,101 @@
+---
+title: Special verb
+order: 9
+description: The 24 special (anomalous) verbs and how to use them
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Special verb
+
+- What is it
+  - Verbs that make questions and negatives by themselves, without do / does / did
+  - Also called anomalous verbs
+  - Th: กริยาพิเศษ มีทั้งหมด 24 ตัว
+  - The 24 special verbs
+    - be (5)
+      - Ex: *is, am, are, was, were* (กลุ่ม be: เป็น / อยู่ / คือ)
+    - have (3)
+      - Ex: *have, has, had* (กลุ่ม have: มี หรือใช้ช่วยใน perfect tense)
+    - do (3)
+      - Ex: *do, does, did* (กลุ่ม do: ใช้ช่วยกริยาธรรมดาตั้งคำถามและปฏิเสธ)
+    - Modal verbs (9)
+      - Ex: *shall, should, will, would, can, could, may, might, must* (กริยาช่วยบอกความสามารถ ความเป็นไปได้ หน้าที่ คำแนะนำ)
+    - Semi-modals (4)
+      - Ex: *ought (to), need, dare, used (to)* (กลุ่มพิเศษ: ควร, จำเป็น, กล้า, เคย)
+  - Special verb vs ordinary verb
+    - Ex: *She **is** a nurse. → **Is** she a nurse?* (is = กริยาพิเศษ ย้ายไปไว้หน้าประธานได้เลย)
+    - Ex: *She **works** here. → **Does** she work here?* (works = กริยาธรรมดา ต้องใช้ does ช่วยตั้งคำถาม)
+  - Main verb or helping verb
+    - Ex: *I **have** a car.* (have = กริยาหลัก แปลว่า มี)
+    - Ex: *I **have** seen it.* (have = กริยาช่วย ใน perfect tense)
+- How to use
+  - 1\. Negative
+    - Form: special verb + not
+    - Ex: *She **is not** here.* (is not = เติม not หลังกริยาพิเศษได้ทันที)
+    - Ex: *I **cannot** swim.* (cannot = can + not เขียนติดกันเป็นคำเดียว)
+    - Short forms
+      - Ex: *isn't, aren't, wasn't, weren't, haven't, doesn't, didn't, can't, mustn't* (รูปย่อ: กริยาพิเศษ + n't)
+      - Ex: ***won't**, **shan't*** (รูปย่อพิเศษ: will not = won't, shall not = shan't)
+      - Ex: *I amn't late.* ✗ (am not ไม่มีรูปย่อ amn't)
+      - Ex: ***I'm not** late.* ✓ (I'm not = ย่อ I am แทน)
+  - 2\. Question
+    - Form: special verb + S + … ?
+    - Ex: ***Are** you ready?* (Are = ย้ายมาไว้หน้าประธาน you)
+    - Ex: ***Can** she drive?* (Can = ขึ้นต้นประโยคคำถาม ไม่ต้องใช้ do)
+    - Wh- question
+      - Form: Wh- + special verb + S + … ?
+      - Ex: *Where **were** you last night?* (were = ตามหลังคำแสดงคำถาม Where และอยู่หน้าประธาน)
+  - 3\. Short answer
+    - Form: Yes, S + special verb. / No, S + special verb + not.
+    - Ex: *Can you swim? — Yes, I **can**.* (can = ตอบสั้นด้วยกริยาพิเศษตัวเดิม)
+    - Ex: *Is it raining? — No, it **isn't**.* (isn't = ตอบปฏิเสธสั้นๆ)
+    - Common mistake
+      - Ex: *Are you tired? — Yes, I'm.* ✗ (ห้ามใช้รูปย่อท้ายคำตอบเชิงบวก)
+      - Ex: *Are you tired? — Yes, I **am**.* ✓ (am = ใช้รูปเต็มในคำตอบสั้นเชิงบวก)
+  - 4\. Question tag
+    - Form: positive sentence + negative tag / negative sentence + positive tag
+    - Ex: *You are a student, **aren't you**?* (aren't you = ประโยคบอกเล่า → tag ปฏิเสธ)
+    - Ex: *She can't swim, **can she**?* (can she = ประโยคปฏิเสธ → tag บอกเล่า)
+    - Ex: *I am right, **aren't I**?* (aren't I = ข้อยกเว้น tag ของ I am คือ aren't I)
+  - 5\. So / Neither (agreeing)
+    - Form: So + special verb + S (positive) / Neither + special verb + S (negative)
+    - Ex: *I can swim. — **So can I**.* (So can I = ฉันก็ด้วย ใช้ตอบประโยคบอกเล่า)
+    - Ex: *She isn't hungry. — **Neither am I**.* (Neither am I = ฉันก็ไม่เหมือนกัน ใช้ตอบประโยคปฏิเสธ)
+  - 6\. Emphasis
+    - Use: stress the special verb to show strong feeling
+    - Ex: *I **do** love you.* (do = เน้นย้ำว่ารักจริงๆ)
+    - Ex: *She **is** coming, I promise.* (is = ลงเสียงหนักเพื่อยืนยัน)
+  - 7\. Avoid repeating the verb
+    - Ex: *She can't dance, but I **can**.* (can = ไม่ต้องพูด dance ซ้ำ)
+    - Ex: *He said he would come, and he **did**.* (did = แทน came ไม่ต้องพูดซ้ำ)
+  - By group
+    - be
+      - Form: be + noun / adjective / V-ing / V3
+      - Ex: *She **is** cooking.* (is + V-ing = กำลังทำ continuous tense)
+      - Ex: *The door **was** locked.* (was + V3 = ถูกกระทำ passive voice)
+    - have
+      - Form: have + V3
+      - Ex: *They **have** left.* (have + V3 = ได้ทำไปแล้ว perfect tense)
+    - do
+      - Form: do / does / did + V1
+      - Ex: *She **doesn't** eat meat.* (doesn't + V1 = ช่วยกริยาธรรมดาทำประโยคปฏิเสธ)
+    - Modal verbs
+      - Form: modal + V1
+      - Ex: *You **should** sleep early.* (should + V1 = ควร ไม่มี to และไม่เติม -s)
+    - ought to
+      - Form: ought to + V1
+      - Ex: *You **ought to** see a doctor.* (ought to = ควร ความหมายเหมือน should)
+    - need
+      - Use: special verb only in negatives and questions, mostly British
+      - Ex: *You **needn't** come.* (needn't = ไม่จำเป็นต้อง ใช้แบบกริยาพิเศษ)
+      - Ex: *You **don't need to** come.* (don't need to = ใช้แบบกริยาธรรมดา ความหมายเดียวกัน พบบ่อยกว่า)
+    - dare
+      - Use: special verb mainly in negatives and fixed phrases
+      - Ex: ***How dare** you!* (How dare = กล้าดียังไง แสดงความโกรธ)
+      - Ex: *I **daren't** ask her.* (daren't = ไม่กล้า ใช้แบบกริยาพิเศษ)
+    - used to
+      - Form: used to + V1
+      - Ex: *I **used to** live in Chiang Mai.* (used to = เคย... ในอดีต แต่ตอนนี้ไม่แล้ว)
+      - Ex: ***Did** you **use to** play football?* (Did … use to = ปัจจุบันนิยมใช้ did ช่วยตั้งคำถาม)
