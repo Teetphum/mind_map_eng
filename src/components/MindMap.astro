@@ -1,5 +1,5 @@
 ---
-import { Transformer } from 'markmap-lib';
+import { decorateMap, parseMap } from '../lib/mindmap';
 
 interface Props {
   /** Markdown body (without frontmatter). */
@@ -11,32 +11,168 @@ interface Props {
 const { markdown, options = {} } = Astro.props;
 
 // Parse markdown -> markmap tree at build time; the browser only renders it.
-const { root } = new Transformer().transform(markdown);
+const root = decorateMap(parseMap(markdown));
 
 // Escape "<" so the JSON can't close the <script> tag it lives in.
 const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
 ---
 
-<div class="mindmap">
-  <svg data-mindmap></svg>
+<div class="mindmap" data-mindmap>
+  <svg class="mm-themed" aria-label="Mind map"></svg>
   <script type="application/json" data-mindmap-data set:html={payload} />
 </div>
 
 <script>
   import { Markmap, deriveOptions } from 'markmap-view';
+  import { Toolbar } from 'markmap-toolbar';
+  import type { INode, IPureNode } from 'markmap-common';
 
-  const svg = document.querySelector<SVGSVGElement>('svg[data-mindmap]');
-  const dataEl = document.querySelector('script[data-mindmap-data]');
+  /** Branch colours: mid-tones that read on both the light and dark background. */
+  const PALETTE = ['#3b82f6', '#e8742a', '#3fa44f', '#e5534b', '#9a6fe0', '#16a3ab', '#d6609c', '#c49a1d'];
 
-  if (svg && dataEl?.textContent) {
-    const { root, options } = JSON.parse(dataEl.textContent);
-    const mm = Markmap.create(svg, deriveOptions(options), root);
-    mm.fit();
+  /** Wrap long nodes (Thai notes, full sentences) instead of one endless line. */
+  const NARROW = window.matchMedia('(max-width: 640px)');
 
+  /** The bit of d3's ZoomTransform used here (markmap doesn't re-export the type). */
+  interface ZoomTransform {
+    k: number;
+    x: number;
+    y: number;
+    scale(k: number): ZoomTransform;
+    translate(x: number, y: number): ZoomTransform;
+  }
+
+  const container = document.querySelector<HTMLElement>('[data-mindmap]');
+  const svg = container?.querySelector('svg');
+  const dataEl = container?.querySelector('script[data-mindmap-data]');
+
+  if (container && svg && dataEl?.textContent) init(container, svg, dataEl.textContent);
+
+  async function init(container: HTMLElement, svg: SVGSVGElement, json: string) {
+    const { root, options } = JSON.parse(json) as { root: IPureNode; options: Record<string, unknown> };
+    // markmap mutates the tree it renders; keep the original for "reset".
+    const pristine = JSON.stringify(root);
+    const fresh = () => JSON.parse(pristine) as IPureNode;
+
+    const mm = Markmap.create(
+      svg,
+      deriveOptions({ color: PALETTE, maxWidth: NARROW.matches ? 260 : 420, ...options }),
+    );
+    await mm.setData(fresh());
+    await mm.fit();
+
+    // ---- Toolbar ----
+
+    const toolbar = new Toolbar();
+    toolbar.showBrand = false;
+    toolbar.attach(mm);
+    toolbar.register({
+      id: 'expandAll',
+      title: 'Expand all',
+      content: Toolbar.icon('M10 2l4 4h-3v3h-2v-3h-3zM10 18l-4-4h3v-3h2v3h3z'),
+      onClick: expandAll,
+    });
+    toolbar.register({
+      id: 'reset',
+      title: 'Collapse to start',
+      content: Toolbar.icon('M10 9l-4-4h3v-3h2v3h3zM10 11l4 4h-3v3h-2v-3h-3z'),
+      onClick: reset,
+    });
+    toolbar.setItems(['zoomIn', 'zoomOut', 'fit', 'expandAll', 'reset']);
+
+    // markmap-toolbar renders clickable <div>s; make them real keyboard buttons.
+    toolbar.el.setAttribute('role', 'toolbar');
+    toolbar.el.setAttribute('aria-label', 'Map controls');
+    for (const item of toolbar.el.querySelectorAll<HTMLElement>('.mm-toolbar-item')) {
+      item.setAttribute('role', 'button');
+      item.setAttribute('tabindex', '0');
+      item.setAttribute('aria-label', item.title);
+      item.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          item.click();
+        }
+      });
+    }
+    container.append(toolbar.el);
+
+    async function expandAll() {
+      const walk = (node: INode) => {
+        if (node.payload?.fold) node.payload = { ...node.payload, fold: 0 };
+        node.children?.forEach(walk);
+      };
+      if (mm.state.data) walk(mm.state.data);
+      await mm.renderData();
+      await mm.fit();
+    }
+
+    async function reset() {
+      mm.state.highlight = undefined;
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      await mm.setData(fresh());
+      await mm.fit();
+    }
+
+    // ---- Reveal a node (search result, or #n=0.2.1 in the URL) ----
+
+    async function reveal(path: string) {
+      let node = mm.state.data;
+      for (const i of path.split('.').filter(Boolean).map(Number)) {
+        if (!node) return;
+        if (node.payload?.fold) node.payload = { ...node.payload, fold: 0 };
+        node = node.children?.[i];
+      }
+      if (!node) return;
+      // Open the found node one level too, so a category shows what's inside.
+      if (node.payload?.fold) node.payload = { ...node.payload, fold: 0 };
+      await mm.setHighlight(node);
+      await focus(node);
+    }
+
+    /** Centre the node, zooming in to at least 100% so its text is readable. */
+    function focus(node: INode) {
+      const svgEl = mm.svg.node() as SVGSVGElement & { __zoom?: ZoomTransform };
+      const current = svgEl.__zoom;
+      if (!current) return;
+      const { width: W, height: H } = svgEl.getBoundingClientRect();
+      const { x, y, width, height } = node.state.rect;
+      const k = Math.max(current.k, 1);
+      const pad = 16;
+      // Node wider than the screen: line its start up with the left edge instead.
+      const tx = width * k > W - 2 * pad ? pad - x * k : W / 2 - (x + width / 2) * k;
+      const ty = H / 2 - (y + height / 2) * k;
+      const target = current.scale(k / current.k).translate((tx - current.x) / k, (ty - current.y) / k);
+      return mm.transition(mm.svg).call(mm.zoom.transform, target).end().catch(() => {});
+    }
+
+    const hashPath = () => /^#n=([\d.]+)$/.exec(location.hash)?.[1];
+
+    window.addEventListener('mindmap:reveal', (e) => {
+      const path = (e as CustomEvent<string>).detail;
+      history.replaceState(null, '', `#n=${path}`);
+      reveal(path);
+    });
+    window.addEventListener('hashchange', () => {
+      const path = hashPath();
+      if (path) reveal(path);
+    });
+    const initial = hashPath();
+    if (initial) await reveal(initial);
+
+    // ---- Resize ----
+
+    // Re-fit only when the width changes: on phones the height changes every
+    // time the on-screen keyboard or the URL bar shows, and a re-fit would
+    // throw away the node the reader just jumped to.
+    let lastWidth = container.clientWidth;
     let resizeTimer: number | undefined;
     window.addEventListener('resize', () => {
       clearTimeout(resizeTimer);
-      resizeTimer = window.setTimeout(() => mm.fit(), 150);
+      resizeTimer = window.setTimeout(() => {
+        if (container.clientWidth === lastWidth) return;
+        lastWidth = container.clientWidth;
+        mm.fit();
+      }, 150);
     });
   }
 </script>
@@ -46,11 +182,66 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
     position: relative;
     width: 100%;
     height: 100%;
+    background: var(--bg);
   }
 
   svg {
     display: block;
     width: 100%;
     height: 100%;
+    /* Pinch and drag belong to the map, not the page */
+    touch-action: none;
+  }
+
+  /* ---- Toolbar (markmap-toolbar markup, styled here instead of its CSS) ---- */
+
+  .mindmap :global(.mm-toolbar) {
+    position: absolute;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    display: flex;
+    gap: 2px;
+    padding: 4px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface-raised);
+    box-shadow: var(--shadow);
+    user-select: none;
+  }
+
+  .mindmap :global(.mm-toolbar-item) {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 7px;
+    color: var(--muted);
+    cursor: pointer;
+    transition:
+      background-color 120ms ease,
+      color 120ms ease;
+  }
+
+  .mindmap :global(.mm-toolbar-item:hover) {
+    background: color-mix(in srgb, var(--fg) 8%, transparent);
+    color: var(--fg);
+  }
+
+  .mindmap :global(.mm-toolbar-item:active) {
+    background: color-mix(in srgb, var(--fg) 14%, transparent);
+  }
+
+  .mindmap :global(.mm-toolbar-item svg) {
+    display: block;
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Bigger targets for fingers */
+  @media (pointer: coarse) {
+    .mindmap :global(.mm-toolbar-item) {
+      width: 2.75rem;
+      height: 2.75rem;
+    }
   }
 </style>

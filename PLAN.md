@@ -17,7 +17,7 @@ Personal project → portfolio.
 | Framework | Astro + TypeScript (static output) |
 | Mind map | `markmap-lib` (build-time parse) + `markmap-view` (client render) + `markmap-toolbar` |
 | Search | Build-time JSON index of node paths + Fuse.js |
-| Dark mode | CSS variables + `prefers-color-scheme` + toggle |
+| Dark mode | CSS variables (`light-dark()`) + `prefers-color-scheme` + toggle (saved in `localStorage`) |
 | Hosting | GitHub Pages via GitHub Actions |
 | Admin editing (later) | Decap CMS or custom editor writing the same `.md` files |
 
@@ -30,11 +30,17 @@ src/
   pages/
     index.astro        # topic list
     topics/[slug].astro
+    search-index.json.ts # build-time search index (every node of every map)
   components/
-    MindMap.astro
+    MindMap.astro      # map + toolbar + reveal-a-node
+    Search.astro       # Fuse.js search box (home: all maps, topic: this map first)
+    ThemeToggle.astro
   layouts/Base.astro
-  lib/topics.ts
-  styles/global.css
+  lib/
+    mindmap.ts         # parse, walk, plain text, label decoration
+    search.ts          # search index types
+    topics.ts
+  styles/global.css    # theme variables + label styles
 ```
 
 ## Content rules (rule of thumb)
@@ -65,7 +71,8 @@ markmap:                     # optional markmap options
 
 ### Labels
 
-Start a node with a label so the site can style each kind differently later.
+Start a node with a label; the map shows it as a coloured tag (`FORM`, `USE`, `EX`, `TH`).
+`✗` / `✓` anywhere in a node are coloured red / green.
 
 | Label | Meaning | Example |
 |---|---|---|
@@ -95,6 +102,12 @@ Thai note rules:
 - `<!-- ... -->` comments are ignored. Use them for drafts and templates.
 - A node starting with `number.` becomes a nested numbered list (empty node): `- 1. Negative` ✗. Escape the dot: `- 1\. Negative` ✓.
 
+### Links to a node
+
+`/topics/<slug>/#n=2.1.0` opens the map with that node revealed, centred and
+highlighted. The number is the child-index path from the root (0-based). Search
+results use the same links.
+
 ## Content status
 
 | # | Topic | Status |
@@ -115,7 +128,7 @@ Thai note rules:
 
 1. [x] Scaffold Astro + render Part of Speech map from `.md`
 2. [x] Multi-topic home page (sorted by `order`), styled
-3. [ ] Extras: dark mode, mobile, toolbar, search, label styling (`Form:` / `Use:` / `Ex:` / `Th:`)
+3. [x] Extras: dark mode, mobile, toolbar, search, label styling (`Form:` / `Use:` / `Ex:` / `Th:`)
 4. [ ] Deploy: GitHub Actions → GitHub Pages from `main`
 5. [ ] Content: write the remaining topics (27 total)
 6. [ ] Improve: node interactions, styling, admin editor

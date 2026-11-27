@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import Search from '../components/Search.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
 import { getTopics, topicSlug, topicStats, withBase } from '../lib/topics';
 
 const MAX_BRANCHES = 4;
@@ -27,6 +29,9 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
 <Base title="English Mind Map">
   <div class="home">
     <div class="wrap">
+      <div class="theme">
+        <ThemeToggle />
+      </div>
       <header class="hero">
         <p class="eyebrow">English grammar, mapped</p>
         <h1>English Mind Map</h1>
@@ -39,8 +44,11 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
           <span aria-hidden="true">·</span>
           <span><strong>{totalNodes.toLocaleString('en-US')}</strong> nodes</span>
         </p>
+        <div class="home-search">
+          <Search />
+        </div>
       </header>
-  
+
       <main>
         <ol class="grid">
           {
@@ -81,9 +89,16 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
   }
 
   .wrap {
+    position: relative;
     max-width: 72rem;
     margin: 0 auto;
     padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1rem, 4vw, 2rem) 4rem;
+  }
+
+  .theme {
+    position: absolute;
+    top: clamp(1rem, 3vw, 1.5rem);
+    right: clamp(1rem, 4vw, 2rem);
   }
 
   /* ---- Hero ---- */
@@ -122,6 +137,11 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
     margin: 1.25rem 0 0;
     color: var(--muted);
     font-size: 0.9rem;
+  }
+
+  .home-search {
+    max-width: 32rem;
+    margin-top: 1.5rem;
   }
 
   .totals strong {

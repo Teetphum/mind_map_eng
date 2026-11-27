@@ -1,0 +1,412 @@
+---
+import { withBase } from '../lib/topics';
+
+interface Props {
+  /** Slug of the topic page this sits on: its own nodes are listed first and open in place. */
+  current?: string;
+}
+
+const { current } = Astro.props;
+---
+
+<div
+  class="search"
+  data-search
+  data-current={current}
+  data-index-url={withBase('/search-index.json')}
+  data-topics-url={withBase('/topics/')}
+>
+  <label class="visually-hidden" for="search-input">Search the mind maps</label>
+  <div class="field">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"></circle>
+      <path d="m20 20-3.5-3.5"></path>
+    </svg>
+    <input
+      id="search-input"
+      type="search"
+      role="combobox"
+      aria-expanded="false"
+      aria-controls="search-results"
+      aria-autocomplete="list"
+      autocomplete="off"
+      spellcheck="false"
+      enterkeyhint="search"
+      placeholder={current ? 'Search this map…' : 'Search all maps…'}
+    />
+    <kbd aria-hidden="true">/</kbd>
+  </div>
+  <div class="panel" hidden>
+    <ul id="search-results" role="listbox" aria-label="Search results"></ul>
+    <p class="status" aria-live="polite"></p>
+  </div>
+</div>
+
+<script>
+  import type Fuse from 'fuse.js';
+  import type { FuseResult, RangeTuple } from 'fuse.js';
+  import type { SearchIndex, SearchNode } from '../lib/search';
+
+  const LIMIT_HERE = 8;
+  const LIMIT_ELSEWHERE = 6;
+  const LIMIT_ALL = 12;
+  const SNIPPET = 120;
+
+  const el = document.querySelector<HTMLElement>('[data-search]');
+  if (el) setup(el);
+
+  function setup(el: HTMLElement) {
+    const input = el.querySelector('input')!;
+    const panel = el.querySelector<HTMLElement>('.panel')!;
+    const list = el.querySelector('ul')!;
+    const status = el.querySelector<HTMLElement>('.status')!;
+    const { current, indexUrl, topicsUrl } = el.dataset;
+
+    let index: SearchIndex | undefined;
+    let fuse: Promise<Fuse<SearchNode>> | undefined;
+    let results: SearchNode[] = [];
+    let active = -1;
+
+    // Fuse.js and the index (every node of every map) load on first use only.
+    const load = () =>
+      (fuse ??= Promise.all([import('fuse.js'), fetch(indexUrl!).then((r) => r.json())]).then(
+        ([{ default: FuseCtor }, data]: [{ default: typeof Fuse }, SearchIndex]) => {
+          index = data;
+          return new FuseCtor(data.nodes, {
+            keys: ['x'],
+            includeMatches: true,
+            ignoreLocation: true,
+            threshold: 0.3,
+            minMatchCharLength: 2,
+          });
+        },
+      ));
+
+    const currentTopic = () => (current ? index!.topics.findIndex((t) => t.slug === current) : -1);
+
+    const escape = (s: string) =>
+      s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+    /** The node text around the first match, with matched runs in <mark>. */
+    function snippet(text: string, ranges: readonly RangeTuple[], query: string) {
+      const minRun = Math.min(2, query.length);
+      const runs = ranges.filter(([a, b]) => b - a + 1 >= minRun);
+      let start = 0;
+      if (text.length > SNIPPET && runs.length) start = Math.max(0, runs[0][0] - 30);
+      const end = Math.min(text.length, start + SNIPPET);
+
+      let html = start > 0 ? '…' : '';
+      let at = start;
+      for (const [a, b] of runs) {
+        if (b < at || a >= end) continue;
+        const from = Math.max(a, at);
+        const to = Math.min(b + 1, end);
+        html += escape(text.slice(at, from)) + `<mark>${escape(text.slice(from, to))}</mark>`;
+        at = to;
+      }
+      html += escape(text.slice(at, end)) + (end < text.length ? '…' : '');
+      return html;
+    }
+
+    function option(result: FuseResult<SearchNode>, i: number, showTopic: boolean) {
+      const node = result.item;
+      const trail = [...(showTopic ? [index!.topics[node.t].title] : []), ...node.a].join(' › ');
+      const ranges = result.matches?.[0]?.indices ?? [];
+      return (
+        `<li role="option" id="search-option-${i}" data-i="${i}" aria-selected="false">` +
+        `<span class="text">${snippet(node.x, ranges, input.value.trim())}</span>` +
+        (trail ? `<span class="trail">${escape(trail)}</span>` : '') +
+        `</li>`
+      );
+    }
+
+    async function update() {
+      const query = input.value.trim();
+      if (query.length < 2) return close();
+      open();
+      if (!index) status.textContent = 'Loading…';
+      const engine = await load();
+      if (input.value.trim() !== query) return; // a newer keystroke wins
+
+      const found = engine.search(query, { limit: 60 });
+      const here = currentTopic();
+      let html = '';
+      let shown: FuseResult<SearchNode>[] = [];
+
+      if (here >= 0) {
+        const inMap = found.filter((r) => r.item.t === here).slice(0, LIMIT_HERE);
+        const others = found.filter((r) => r.item.t !== here).slice(0, LIMIT_ELSEWHERE);
+        if (inMap.length) html += '<li role="presentation" class="group">In this map</li>';
+        html += inMap.map((r, i) => option(r, i, false)).join('');
+        if (others.length) html += '<li role="presentation" class="group">Other topics</li>';
+        html += others.map((r, i) => option(r, inMap.length + i, true)).join('');
+        shown = [...inMap, ...others];
+      } else {
+        shown = found.slice(0, LIMIT_ALL);
+        html = shown.map((r, i) => option(r, i, true)).join('');
+      }
+
+      results = shown.map((r) => r.item);
+      list.innerHTML = html;
+      status.textContent = results.length
+        ? `${results.length} result${results.length === 1 ? '' : 's'}`
+        : `No nodes match “${query}”`;
+      setActive(results.length ? 0 : -1);
+    }
+
+    function setActive(i: number) {
+      active = i;
+      for (const li of list.querySelectorAll<HTMLElement>('[role="option"]')) {
+        const on = Number(li.dataset.i) === i;
+        li.setAttribute('aria-selected', String(on));
+        if (on) li.scrollIntoView({ block: 'nearest' });
+      }
+      if (i >= 0) input.setAttribute('aria-activedescendant', `search-option-${i}`);
+      else input.removeAttribute('aria-activedescendant');
+    }
+
+    function open() {
+      panel.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+    }
+
+    function close() {
+      panel.hidden = true;
+      input.setAttribute('aria-expanded', 'false');
+      input.removeAttribute('aria-activedescendant');
+      active = -1;
+    }
+
+    function choose(i: number) {
+      const node = results[i];
+      if (!node || !index) return;
+      if (node.t === currentTopic()) {
+        close();
+        input.blur(); // hides the phone keyboard so the map gets the whole screen
+        window.dispatchEvent(new CustomEvent('mindmap:reveal', { detail: node.p }));
+      } else {
+        location.href = `${topicsUrl}${index.topics[node.t].slug}/#n=${node.p}`;
+      }
+    }
+
+    let timer: number | undefined;
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = window.setTimeout(update, 80);
+    });
+    input.addEventListener('focus', () => {
+      load(); // start fetching while the reader types
+      if (input.value.trim().length >= 2) update();
+    });
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (panel.hidden) return void update();
+        if (!results.length) return;
+        const step = e.key === 'ArrowDown' ? 1 : -1;
+        setActive((active + step + results.length) % results.length);
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        if (active >= 0) choose(active);
+      } else if (e.key === 'Escape') {
+        if (!panel.hidden) close();
+        else input.blur();
+      }
+    });
+
+    // mousedown keeps focus in the input, so the panel doesn't close mid-click.
+    list.addEventListener('mousedown', (e) => e.preventDefault());
+    list.addEventListener('click', (e) => {
+      const li = (e.target as Element).closest<HTMLElement>('[role="option"]');
+      if (li) choose(Number(li.dataset.i));
+    });
+    list.addEventListener('mousemove', (e) => {
+      const li = (e.target as Element).closest<HTMLElement>('[role="option"]');
+      if (li && Number(li.dataset.i) !== active) setActive(Number(li.dataset.i));
+    });
+
+    el.addEventListener('focusout', (e) => {
+      if (!el.contains(e.relatedTarget as Node | null)) close();
+    });
+
+    // "/" or Ctrl/⌘+K focuses search from anywhere on the page.
+    document.addEventListener('keydown', (e) => {
+      const target = e.target as HTMLElement;
+      const typing = target.closest('input, textarea, select, [contenteditable="true"]');
+      if ((e.key === '/' && !typing) || (e.key === 'k' && (e.ctrlKey || e.metaKey))) {
+        e.preventDefault();
+        input.focus();
+        input.select();
+      }
+    });
+  }
+</script>
+
+<style>
+  .search {
+    position: relative;
+    width: 100%;
+  }
+
+  .field {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .icon {
+    position: absolute;
+    left: 0.75rem;
+    width: 1rem;
+    height: 1rem;
+    fill: none;
+    stroke: var(--muted);
+    stroke-width: 2;
+    stroke-linecap: round;
+    pointer-events: none;
+  }
+
+  input {
+    width: 100%;
+    height: 2.5rem;
+    padding: 0 2.5rem 0 2.25rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+    font-size: 16px; /* < 16px makes iOS zoom the page on focus */
+    transition: border-color 150ms ease;
+  }
+
+  input::placeholder {
+    color: var(--muted);
+  }
+
+  input:hover {
+    border-color: color-mix(in srgb, var(--fg) 30%, var(--border));
+  }
+
+  input:focus {
+    border-color: var(--focus);
+    outline: 2px solid color-mix(in srgb, var(--focus) 35%, transparent);
+    outline-offset: 0;
+  }
+
+  /* The browser's own clear button collides with the shortcut hint */
+  input::-webkit-search-cancel-button {
+    display: none;
+  }
+
+  kbd {
+    position: absolute;
+    right: 0.75rem;
+    min-width: 1.4rem;
+    padding: 0 0.3rem;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.75rem;
+    line-height: 1.3rem;
+    text-align: center;
+    pointer-events: none;
+  }
+
+  input:focus ~ kbd,
+  input:not(:placeholder-shown) ~ kbd {
+    display: none;
+  }
+
+  @media (hover: none) {
+    kbd {
+      display: none;
+    }
+  }
+
+  /* ---- Results ---- */
+
+  .panel {
+    position: absolute;
+    z-index: 20;
+    top: calc(100% + 0.4rem);
+    right: 0;
+    /* At least 28rem when the field is narrower, growing leftwards */
+    width: max(100%, min(28rem, calc(100vw - 2rem)));
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface-raised);
+    box-shadow: var(--shadow);
+  }
+
+  .panel[hidden] {
+    display: none;
+  }
+
+  ul {
+    max-height: min(26rem, 60dvh);
+    margin: 0;
+    padding: 0.35rem;
+    overflow-y: auto;
+    list-style: none;
+    overscroll-behavior: contain;
+  }
+
+  ul:empty {
+    display: none;
+  }
+
+  ul :global(.group) {
+    padding: 0.5rem 0.6rem 0.25rem;
+    color: var(--muted);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  ul :global([role='option']) {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.5rem 0.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  ul :global([aria-selected='true']) {
+    background: color-mix(in srgb, var(--accent-1) 12%, transparent);
+  }
+
+  ul :global(.text) {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  ul :global(mark) {
+    border-radius: 2px;
+    background: var(--highlight);
+    color: inherit;
+  }
+
+  ul :global(.trail) {
+    overflow: hidden;
+    color: var(--muted);
+    font-size: 0.75rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .status {
+    margin: 0;
+    padding: 0.5rem 0.95rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.75rem;
+  }
+
+  ul:empty + .status {
+    border-top: 0;
+  }
+</style>

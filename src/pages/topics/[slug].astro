@@ -2,6 +2,8 @@
 import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import MindMap from '../../components/MindMap.astro';
+import Search from '../../components/Search.astro';
+import ThemeToggle from '../../components/ThemeToggle.astro';
 import { getTopics, topicSlug, withBase, type Topic } from '../../lib/topics';
 
 export const getStaticPaths = (async () => {
@@ -23,8 +25,15 @@ const { title, description, markmap } = topic.data;
 <Base title={`${title} · English Mind Map`} description={description}>
   <div class="page">
     <header>
-      <a href={withBase('/')}>← All topics</a>
+      <a class="back" href={withBase('/')} aria-label="All topics">
+        <span aria-hidden="true">←</span>
+        <span class="back-label">All topics</span>
+      </a>
       <h1>{title}</h1>
+      <div class="search">
+        <Search current={topicSlug(topic)} />
+      </div>
+      <ThemeToggle />
     </header>
     <main>
       <MindMap markdown={topic.body ?? ''} options={markmap} />
@@ -40,26 +49,71 @@ const { title, description, markmap } = topic.data;
   }
 
   header {
+    position: relative;
+    z-index: 10;
     display: flex;
-    align-items: baseline;
-    gap: 1rem;
-    padding: 0.75rem 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    padding: 0.6rem max(1rem, env(safe-area-inset-right)) 0.6rem max(1rem, env(safe-area-inset-left));
     border-bottom: 1px solid var(--border);
+    background: var(--surface);
   }
 
-  header a {
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex: none;
+    min-height: 2.5rem;
+    padding: 0 0.25rem;
     color: var(--muted);
-    text-decoration: none;
     font-size: 0.9rem;
+    text-decoration: none;
+  }
+
+  .back:hover {
+    color: var(--fg);
   }
 
   h1 {
+    flex: 1;
+    min-width: 0;
     margin: 0;
+    overflow: hidden;
     font-size: 1.1rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .search {
+    flex: 0 1 20rem;
   }
 
   main {
     flex: 1;
     min-height: 0;
+  }
+
+  /* Phones: title row on top, full-width search below */
+  @media (max-width: 640px) {
+    header {
+      padding-top: max(0.5rem, env(safe-area-inset-top));
+    }
+
+    .back-label {
+      display: none;
+    }
+
+    .back {
+      justify-content: center;
+      width: 2.5rem;
+      font-size: 1.2rem;
+    }
+
+    .search {
+      flex-basis: 100%;
+      order: 1;
+    }
   }
 </style>

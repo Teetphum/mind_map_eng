@@ -1,9 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { Transformer } from 'markmap-lib';
+import { parseMap, plainText, type MapNode } from './mindmap';
 
 export type Topic = CollectionEntry<'topics'>;
-
-type MapNode = ReturnType<Transformer['transform']>['root'];
 
 export interface TopicStats {
   /** Plain-text labels of the root's direct children. */
@@ -12,26 +10,17 @@ export interface TopicStats {
   nodeCount: number;
 }
 
-const transformer = new Transformer();
-
 const countNodes = (node: MapNode): number =>
   node.children.reduce((sum, child) => sum + 1 + countNodes(child), 0);
 
-const stripHtml = (html: string) =>
-  html
-    .replace(/<[^>]*>/g, '')
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .trim();
+/** The topic's mind map tree, exactly as the page renders it (before decoration). */
+export const topicMap = (topic: Topic) => parseMap(topic.body ?? '');
 
 /** Shape of a topic's mind map, read from the same tree the map renders. */
 export function topicStats(topic: Topic): TopicStats {
-  const { root } = transformer.transform(topic.body ?? '');
+  const root = topicMap(topic);
   return {
-    branches: root.children.map((child) => stripHtml(child.content)),
+    branches: root.children.map((child) => plainText(child.content)),
     nodeCount: countNodes(root),
   };
 }
