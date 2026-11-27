@@ -18,7 +18,6 @@ Personal project → portfolio.
 | Mind map | `markmap-lib` (build-time parse) + `markmap-view` (client render) + `markmap-toolbar` |
 | Search | Build-time JSON index of node paths + Fuse.js |
 | Dark mode | CSS variables + `prefers-color-scheme` + toggle |
-| Export | SVG → canvas → PNG; PDF via print stylesheet |
 | Hosting | GitHub Pages via GitHub Actions |
 | Admin editing (later) | Decap CMS or custom editor writing the same `.md` files |
 
@@ -74,7 +73,7 @@ Keep nesting by 2 spaces. One idea per node.
 
 1. [ ] Scaffold Astro + render Part of Speech map from `.md`
 2. [ ] Multi-topic home page (sorted by `order`), styled
-3. [ ] Extras: dark mode, mobile, toolbar, search, PNG/PDF export
+3. [ ] Extras: dark mode, mobile, toolbar, search
 4. [ ] Deploy: GitHub Actions → GitHub Pages from `main`
 5. [ ] Content: write the remaining topics (27 total)
 6. [ ] Improve: node interactions, styling, admin editor

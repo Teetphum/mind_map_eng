@@ -12,66 +12,72 @@ markmap:
 - Noun
   - Names a person, place, thing, or idea
   - Countable
-    - *a book, two apples*
+    - Ex: *a book, two apples*
   - Uncountable
-    - *water, information, advice*
+    - Ex: *water, information, advice*
   - Proper
-    - *Bangkok, Sarah, Monday*
+    - Ex: *Bangkok, Sarah, Monday*
 - Pronoun
   - Replaces a noun
   - Subject
-    - *I, you, he, she, it, we, they*
-    - ***She** works here.*
+    - Ex: *I, you, he, she, it, we, they*
+    - Ex: ***She** works here.*
   - Object
-    - *me, you, him, her, it, us, them*
-    - *I called **him**.*
+    - Ex: *me, you, him, her, it, us, them*
+    - Ex: *I called **him**.*
   - Possessive
-    - *mine, yours, his, hers, ours, theirs*
-    - *This bag is **mine**.*
+    - Ex: *mine, yours, his, hers, ours, theirs*
+    - Ex: *This bag is **mine**.*
 - Verb
   - Shows an action or a state
   - Action
-    - *run, write, eat*
-    - *They **play** football.*
+    - Ex: *run, write, eat*
+    - Ex: *They **play** football.*
   - Linking
-    - *be, seem, become*
-    - *She **is** a teacher.*
+    - Ex: *be, seem, become*
+    - Ex: *She **is** a teacher.*
   - Auxiliary
-    - *do, have, will, can*
-    - *I **can** swim.*
+    - Ex: *do, have, will, can*
+    - Ex: *I **can** swim.*
 - Adjective
-  - Describes a noun or pronoun
+  - Describes(ใช้ขยาย) a noun or pronoun เชิงลักษณะ คุณภาพ ปริมาณ
   - Before a noun
-    - *a **red** car*
+    - Ex: *a **red** car*
   - After a linking verb
-    - *The soup is **hot**.*
+    - Ex: *The soup is **hot**.*
 - Adverb
-  - Describes a verb, adjective, or another adverb
+  - Describes(ใช้ขยาย) a verb, adjective, or another adverb
   - Manner
-    - *She sings **beautifully**.*
+    - Ex: *She sings **beautifully**.*
   - Time
-    - *I'll call you **later**.*
+    - Ex: *I'll call you **later**.*
   - Frequency
-    - *He **always** arrives early.*
+    - Ex: *He **always** arrives early.*
   - Degree
-    - *It's **very** cold.*
+    - Ex: *It's **very** cold.*
 - Preposition
   - Shows the relation between a noun and other words
   - Place
-    - *in, on, under, between*
-    - *The keys are **on** the table.*
+    - Ex: *in, on, under, between*
+    - Ex: *The keys are **on** the table.*
   - Time
-    - *at, on, in, before, after*
-    - *See you **at** 7 p.m.*
+    - Ex: *at, on, in, before, after*
+    - Ex: *See you **at** 7 p.m.*
 - Conjunction
   - Connects words, phrases, or clauses
   - Coordinating
-    - *and, but, or, so*
-    - *I was tired, **but** I finished.*
+    - Ex: *and, but, or, so*
+    - Ex: *I was tired, **but** I finished.*
   - Subordinating
-    - *because, although, when, if*
-    - *I stayed home **because** it rained.*
+    - Ex: *because, although, when, if*
+    - Ex: *I stayed home **because** it rained.*
 - Interjection
   - Expresses a sudden feeling
-  - *Wow! Oops! Ouch!*
-  - ***Oh**, I forgot my phone.*
+  - Ex: *Wow! Oops! Ouch!*
+  - Ex: ***Oh**, I forgot my phone.*
+
+<!-- - Simple
+    - Form: S + V(s/es)
+    - Use: habits, facts
+    - Ex: "She **drinks** coffee every morning."
+    - Th: "ภาษาไทย" -->
