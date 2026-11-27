@@ -1,35 +1,271 @@
 ---
 import Base from '../layouts/Base.astro';
-import { getTopics, topicSlug, withBase } from '../lib/topics';
+import { getTopics, topicSlug, topicStats, withBase } from '../lib/topics';
 
-// Bare-bones list for now; the real home page is step 2.
-const topics = await getTopics();
+const MAX_BRANCHES = 4;
+// Intro branches ("What is a noun", "What is it") say nothing about the topic.
+const isIntro = (label: string) => /^what is\b/i.test(label);
+
+const topics = (await getTopics()).map((topic, i) => {
+  const { branches, nodeCount } = topicStats(topic);
+  const shown = branches.filter((b) => !isIntro(b));
+  return {
+    href: withBase(`/topics/${topicSlug(topic)}/`),
+    number: String(topic.data.order).padStart(2, '0'),
+    title: topic.data.title,
+    description: topic.data.description,
+    branches: shown.slice(0, MAX_BRANCHES),
+    moreBranches: Math.max(0, shown.length - MAX_BRANCHES),
+    nodeCount,
+    accent: `var(--accent-${(i % 6) + 1})`,
+  };
+});
+
+const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
 ---
 
 <Base title="English Mind Map">
-  <main>
-    <h1>English Mind Map</h1>
-    <ol>
-      {
-        topics.map((topic) => (
-          <li>
-            <a href={withBase(`/topics/${topicSlug(topic)}/`)}>{topic.data.title}</a>
-            {topic.data.description && <span> — {topic.data.description}</span>}
-          </li>
-        ))
-      }
-    </ol>
-  </main>
+  <div class="home">
+    <div class="wrap">
+      <header class="hero">
+        <p class="eyebrow">English grammar, mapped</p>
+        <h1>English Mind Map</h1>
+        <p class="lead">
+          One interactive mind map per topic. Open a map, expand the branches, and follow each rule
+          down to its form, usage, examples, and Thai translation.
+        </p>
+        <p class="totals">
+          <span><strong>{topics.length}</strong> topics</span>
+          <span aria-hidden="true">·</span>
+          <span><strong>{totalNodes.toLocaleString('en-US')}</strong> nodes</span>
+        </p>
+      </header>
+  
+      <main>
+        <ol class="grid">
+          {
+            topics.map((t) => (
+              <li style={`--accent: ${t.accent}`}>
+                <a class="card" href={t.href}>
+                  <div class="card-top">
+                    <span class="number">{t.number}</span>
+                    <span class="count">{t.nodeCount} nodes</span>
+                  </div>
+                  <h2>{t.title}</h2>
+                  {t.description && <p class="description">{t.description}</p>}
+                  {t.branches.length > 0 && (
+                    <ul class="branches" aria-label="Main branches">
+                      {t.branches.map((b) => (
+                        <li>{b}</li>
+                      ))}
+                      {t.moreBranches > 0 && <li class="more">+{t.moreBranches} more</li>}
+                    </ul>
+                  )}
+                  <span class="open" aria-hidden="true">
+                    Open map <span class="arrow">→</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ol>
+      </main>
+    </div>
+  </div>
 </Base>
 
 <style>
-  main {
-    max-width: 40rem;
-    margin: 0 auto;
-    padding: 2rem 1rem;
+  .home {
+    min-height: 100dvh;
+    background: var(--bg-subtle);
   }
 
-  span {
+  .wrap {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1rem, 4vw, 2rem) 4rem;
+  }
+
+  /* ---- Hero ---- */
+
+  .hero {
+    max-width: 42rem;
+    margin-bottom: clamp(2rem, 5vw, 3rem);
+  }
+
+  .eyebrow {
+    margin: 0 0 0.5rem;
+    color: var(--accent-1);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .lead {
+    margin: 1rem 0 0;
     color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+
+  .totals {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1.25rem 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  .totals strong {
+    color: var(--fg);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---- Topic grid ---- */
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .grid > li {
+    display: flex;
+  }
+
+  .card {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 1.25rem 1.25rem 1.1rem;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: inherit;
+    text-decoration: none;
+    transition:
+      border-color 150ms ease,
+      box-shadow 150ms ease,
+      transform 150ms ease;
+  }
+
+  /* Accent bar, echoing the branch colours inside the map */
+  .card::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto;
+    height: 3px;
+    background: var(--accent);
+    opacity: 0.85;
+  }
+
+  .card:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+  }
+
+  .card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .card-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .number {
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+  }
+
+  .count {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  .description {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .branches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0.2rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .branches li {
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+    color: color-mix(in srgb, var(--accent) 70%, var(--fg));
+    font-size: 0.75rem;
+    line-height: 1.5;
+  }
+
+  .branches .more {
+    background: none;
+    color: var(--muted);
+  }
+
+  .open {
+    margin-top: auto;
+    padding-top: 0.6rem;
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .arrow {
+    display: inline-block;
+    transition: transform 150ms ease;
+  }
+
+  .card:hover .arrow {
+    transform: translateX(3px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card,
+    .arrow {
+      transition: none;
+    }
+
+    .card:hover {
+      transform: none;
+    }
   }
 </style>

@@ -114,7 +114,7 @@ Thai note rules:
 ## Roadmap
 
 1. [x] Scaffold Astro + render Part of Speech map from `.md`
-2. [ ] Multi-topic home page (sorted by `order`), styled
+2. [x] Multi-topic home page (sorted by `order`), styled
 3. [ ] Extras: dark mode, mobile, toolbar, search, label styling (`Form:` / `Use:` / `Ex:` / `Th:`)
 4. [ ] Deploy: GitHub Actions → GitHub Pages from `main`
 5. [ ] Content: write the remaining topics (27 total)
