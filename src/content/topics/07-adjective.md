@@ -1,0 +1,167 @@
+---
+title: Adjective
+order: 7
+description: What adjectives are, how to use them, 8 types, order, and compounds
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Adjective
+
+- What is it
+  - A word that describes or gives more information about a noun or pronoun
+  - Th: คำคุณศัพท์ คำที่ใช้ขยายคำนามหรือคำสรรพนาม
+  - Ex: *big, happy, red, three* (ใหญ่, มีความสุข, สีแดง, สาม)
+  - Ex: *She has a **beautiful** voice.* (beautiful = ขยายคำนาม voice ว่าเป็นเสียงแบบไหน)
+- Purpose of it
+  - What kind
+    - Ex: *a **wooden** table* (wooden = บอกชนิดว่าเป็นโต๊ะไม้)
+  - Which one
+    - Ex: ***this** book* (this = บอกว่าเล่มไหน)
+  - How many / how much
+    - Ex: ***five** apples, **some** water* (five, some = บอกจำนวนหรือปริมาณ)
+  - Whose
+    - Ex: ***my** car* (my = บอกว่าเป็นของใคร)
+  - Make a picture clearer
+    - Ex: *a dog → a **small, fluffy** dog* (small, fluffy = ทำให้ภาพในหัวชัดเจนขึ้น)
+- How to use
+  - Before a noun (attributive)
+    - Form: adjective + noun
+    - Ex: *a **tall** man* (tall = วางหน้าคำนาม man)
+  - After a linking verb (predicative)
+    - Form: S + be / seem / look / feel / become + adjective
+    - Ex: *The man is **tall**.* (tall = วางหลังกริยาเชื่อม is)
+    - Ex: *You look **tired**.* (tired = หลังกริยาเชื่อม look ใช้คุณศัพท์ ไม่ใช้ tiredly)
+  - After something / someone
+    - Ex: *something **new**, someone **special*** (new, special = วางหลัง something / someone ไม่ใช่ข้างหน้า)
+  - No plural form
+    - Ex: *two reds cars* ✗ (คุณศัพท์ไม่เติม -s ตามคำนาม)
+    - Ex: *two **red** cars* ✓ (red = ใช้รูปเดิมเสมอ แม้คำนามเป็นพหูพจน์)
+  - Adjective vs adverb
+    - Ex: *She is a **careful** driver.* (careful = คุณศัพท์ ขยายคำนาม driver)
+    - Ex: *She drives **carefully**.* (carefully = กริยาวิเศษณ์ ขยายกริยา drives)
+  - -ed vs -ing
+    - Ex: *I am **bored**.* (bored = -ed บอกความรู้สึกของคน)
+    - Ex: *The movie is **boring**.* (boring = -ing บอกลักษณะของสิ่งที่ทำให้รู้สึกแบบนั้น)
+  - Common endings
+    - Form: -ful / -less / -ous / -ive / -able / -al / -y / -ic
+    - Ex: *useful, careless, famous, active, comfortable, natural, sunny, classic* (คำที่ลงท้ายแบบนี้มักเป็นคุณศัพท์)
+- Type
+  - Demonstrative adjective
+    - Points to a specific noun
+    - Th: นิยมคุณศัพท์ (คุณศัพท์ชี้เฉพาะ)
+    - Use: this / that + singular noun, these / those + plural noun
+    - Ex: *this, that, these, those* (นี้, นั้น, เหล่านี้, เหล่านั้น)
+    - Ex: ***These** shoes are new.* (These = ชี้ว่ารองเท้าคู่ไหน และต้องมีคำนามตามหลัง)
+    - vs Definite pronoun
+      - Ex: ***This** is mine.* (This = สรรพนาม ไม่มีคำนามตามหลัง ดูหัวข้อ Pronoun)
+  - Possessive adjective
+    - Shows who owns the noun
+    - Th: สามีคุณศัพท์ (คุณศัพท์แสดงความเป็นเจ้าของ)
+    - Ex: *my, your, his, her, its, our, their* (ของฉัน, ของคุณ, ของเขา, ของเธอ, ของมัน, ของพวกเรา, ของพวกเขา)
+    - Ex: *This is **our** house.* (our = บอกว่าบ้านเป็นของพวกเรา)
+    - its vs it's
+      - Ex: *The dog wagged **its** tail.* (its = ของมัน ไม่มีเครื่องหมาย ')
+      - Ex: ***It's** cold today.* (It's = It is ไม่ใช่คุณศัพท์แสดงความเป็นเจ้าของ)
+  - Distributive adjective
+    - Refers to members of a group one by one
+    - Th: วิภาคคุณศัพท์ (คุณศัพท์แยกแจก)
+    - Use: + singular noun + singular verb
+    - Ex: *each, every, either, neither* (แต่ละ, ทุกๆ, อันใดอันหนึ่งในสอง, ไม่ใช่ทั้งสอง)
+    - Ex: ***Each** student has a book.* (Each = นักเรียนแต่ละคน ใช้นามเอกพจน์และกริยาเอกพจน์ has)
+    - Ex: *I go there **every** day.* (every = ทุกๆ วัน)
+    - Ex: *You can take **either** seat.* (either = ที่นั่งใดที่นั่งหนึ่งจากสองที่)
+    - Ex: ***Neither** answer is correct.* (Neither = ไม่ถูกทั้งสองคำตอบ)
+    - each vs every
+      - Use: each = one by one (2 or more) / every = all as a group (3 or more)
+      - Ex: *She held a bag in **each** hand.* (each = มือแต่ละข้าง มีแค่สองจึงใช้ every ไม่ได้)
+  - Descriptive adjective
+    - Describes quality, size, color, shape, or feeling
+    - The most common type
+    - Th: ลักษณะคุณศัพท์ (คุณศัพท์บอกลักษณะ)
+    - Ex: *big, beautiful, round, blue, angry* (ใหญ่, สวย, กลม, สีฟ้า, โกรธ)
+    - Ex: *She wore a **long** dress.* (long = บอกลักษณะของชุดว่ายาว)
+  - Numeral adjective
+    - Shows number or order (see English Numeral)
+    - Th: สังขยาคุณศัพท์ (คุณศัพท์บอกจำนวนนับ)
+    - Definite number
+      - Ex: *I have **two** cats.* (two = จำนวนนับที่แน่นอน)
+    - Order
+      - Ex: *This is my **first** trip.* (first = บอกลำดับที่)
+    - Indefinite number
+      - Ex: ***Many** people came.* (Many = จำนวนไม่แน่นอน ใช้กับนามนับได้)
+  - Quantitative adjective
+    - Shows how much (amount), usually with uncountable nouns
+    - Th: ปริมาณคุณศัพท์ (คุณศัพท์บอกปริมาณ)
+    - Ex: *much, little, some, enough, whole* (มาก, น้อย, บ้าง, พอ, ทั้งหมด)
+    - Ex: *We have **enough** time.* (enough = ปริมาณพอเพียง ใช้กับนามนับไม่ได้ time)
+    - Numeral vs Quantitative
+      - Ex: ***many** books vs **much** water* (many = กับนามนับได้ จัดเป็น numeral, much = กับนามนับไม่ได้ จัดเป็น quantitative)
+    - little vs a little
+      - Ex: *I have **a little** money.* (a little = มีบ้าง พอใช้ได้ ความหมายเชิงบวก)
+      - Ex: *I have **little** money.* (little = แทบไม่มีเลย ความหมายเชิงลบ)
+  - Proper adjective
+    - Made from a proper noun
+    - Th: วิสามานยคุณศัพท์ (คุณศัพท์ที่มาจากนามเฉพาะ)
+    - Use: always starts with a capital letter
+    - Ex: *Thailand → Thai, Japan → Japanese, Shakespeare → Shakespearean* (เปลี่ยนนามเฉพาะเป็นคุณศัพท์ ขึ้นต้นด้วยตัวพิมพ์ใหญ่เสมอ)
+    - Ex: *I love **Thai** food.* (Thai = ขยายคำนาม food บอกว่าเป็นอาหารไทย)
+  - Interrogative adjective
+    - Asks a question about a noun
+    - Th: ปฤจฉาคุณศัพท์ (คุณศัพท์ที่ใช้ถามคำถาม)
+    - Use: always followed by a noun
+    - Ex: *which, what, whose* (อันไหน, อะไร, ของใคร)
+    - Ex: ***Which** color do you like?* (Which = ถามว่าสีไหน มีคำนาม color ตามหลัง)
+    - Ex: ***Whose** phone is this?* (Whose = ถามว่าโทรศัพท์ของใคร)
+    - vs Interrogative pronoun
+      - Ex: ***Which** do you like?* (Which = สรรพนาม ไม่มีคำนามตามหลัง ดูหัวข้อ Pronoun)
+- Adjective Order
+  - Two or more adjectives before a noun follow a fixed order
+  - Th: ลำดับคำคุณศัพท์
+  - Form: Opinion → Size → Age → Shape → Color → Origin → Material → Purpose + noun
+  - Use: memory trick "OSASCOMP"
+  - Opinion
+    - Ex: *beautiful, ugly, nice* (ความคิดเห็น: สวย, น่าเกลียด, ดี)
+  - Size
+    - Ex: *big, small, tall* (ขนาด: ใหญ่, เล็ก, สูง)
+  - Age
+    - Ex: *old, new, young* (อายุ: เก่า, ใหม่, อายุน้อย)
+  - Shape
+    - Ex: *round, square, flat* (รูปร่าง: กลม, สี่เหลี่ยม, แบน)
+  - Color
+    - Ex: *red, blue, white* (สี: แดง, ฟ้า, ขาว)
+  - Origin
+    - Ex: *Thai, Japanese, Italian* (ที่มาหรือสัญชาติ: ไทย, ญี่ปุ่น, อิตาลี)
+  - Material
+    - Ex: *wooden, silk, metal* (วัสดุ: ไม้, ผ้าไหม, โลหะ)
+  - Purpose
+    - Ex: *sleeping (bag), cooking (pot), running (shoes)* (จุดประสงค์ อยู่ติดคำนามมากที่สุด: ถุงนอน, หม้อทำอาหาร, รองเท้าวิ่ง)
+  - Examples
+    - Ex: *a **beautiful old Italian** car* (Opinion → Age → Origin: ความคิดเห็น → อายุ → ที่มา)
+    - Ex: *a **big round wooden** table* (Size → Shape → Material: ขนาด → รูปร่าง → วัสดุ)
+    - Ex: *a wooden big table* ✗ (วัสดุต้องอยู่หลังขนาด)
+  - Tip
+    - Use: in real life, use 2–3 adjectives at most
+- Compound adjective
+  - Two or more words joined to act as one adjective
+  - Th: คุณศัพท์ประสม
+  - Use: add a hyphen (-) when it comes before the noun
+  - number + noun
+    - Ex: *a **five-year-old** boy* (five-year-old = อายุห้าขวบ ใช้ year ไม่เติม -s)
+  - adjective + noun-ed
+    - Ex: *a **blue-eyed** girl* (blue-eyed = ตาสีฟ้า)
+  - noun + adjective
+    - Ex: *a **world-famous** singer* (world-famous = มีชื่อเสียงระดับโลก)
+  - adverb + past participle
+    - Ex: *a **well-known** writer* (well-known = เป็นที่รู้จักดี)
+  - noun + -ing
+    - Ex: *a **time-consuming** job* (time-consuming = ใช้เวลามาก)
+  - adjective + -ing
+    - Ex: *a **good-looking** man* (good-looking = หน้าตาดี)
+  - Before vs after the noun
+    - Ex: *a **well-known** writer* (มีขีดเพราะอยู่หน้าคำนาม)
+    - Ex: *The writer is **well known**.* (ไม่ต้องมีขีดเมื่ออยู่หลังกริยา)
+  - Common mistake
+    - Ex: *a five-years-old boy* ✗ (ห้ามเติม -s ในคุณศัพท์ประสม)
+    - Ex: *The boy is five **years** old.* ✓ (years = เติม -s ได้ เพราะไม่ได้เป็นคุณศัพท์ประสมหน้าคำนาม)
