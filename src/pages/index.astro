@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import HeroArt from '../components/HeroArt.astro';
+import LineWave from '../components/LineWave.astro';
 import Search from '../components/Search.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import { getTopics, topicSlug, topicStats, withBase } from '../lib/topics';
@@ -28,9 +30,13 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
 
 <Base title="English Mind Map">
   <div class="home">
+    <LineWave />
     <div class="wrap">
       <div class="theme">
         <ThemeToggle />
+      </div>
+      <div class="art">
+        <HeroArt />
       </div>
       <header class="hero">
         <p class="eyebrow">English grammar, mapped</p>
@@ -84,8 +90,28 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
 
 <style>
   .home {
+    position: relative;
     min-height: 100dvh;
+    overflow-x: clip; /* the art pokes past the right edge on phones */
     background: var(--bg-subtle);
+    isolation: isolate;
+  }
+
+  /* Faint dot grid behind the hero, fading out towards the cards */
+  .home::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 auto;
+    height: 38rem;
+    background-image: radial-gradient(
+      circle,
+      color-mix(in srgb, var(--fg) 14%, transparent) 1px,
+      transparent 1.5px
+    );
+    background-size: 22px 22px;
+    mask-image: linear-gradient(to bottom, black 20%, transparent);
+    pointer-events: none;
   }
 
   .wrap {
@@ -97,13 +123,36 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
 
   .theme {
     position: absolute;
+    z-index: 2;
     top: clamp(1rem, 3vw, 1.5rem);
     right: clamp(1rem, 4vw, 2rem);
+  }
+
+  /* Decorative map in the empty space right of the hero text */
+  .art {
+    position: absolute;
+    top: clamp(2rem, 4vw, 3rem);
+    right: clamp(1rem, 4vw, 2rem);
+    width: min(28rem, 40%);
+    pointer-events: none;
+  }
+
+  /* Narrow screens: no free space beside the text, so it sits faintly behind it */
+  @media (max-width: 900px) {
+    .art {
+      top: 1rem;
+      right: -12%;
+      width: min(34rem, 95%);
+      opacity: 0.35;
+      mask-image: linear-gradient(to right, transparent, black 45%);
+    }
   }
 
   /* ---- Hero ---- */
 
   .hero {
+    position: relative;
+    z-index: 1;
     max-width: 42rem;
     margin-bottom: clamp(2rem, 5vw, 3rem);
   }
@@ -151,6 +200,11 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
 
   /* ---- Topic grid ---- */
 
+  main {
+    position: relative;
+    z-index: 1;
+  }
+
   .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
@@ -174,7 +228,9 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
     overflow: hidden;
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    background: var(--surface);
+    /* Frosted: the line wave behind the page shows through softly */
+    background: color-mix(in srgb, var(--surface) 80%, transparent);
+    backdrop-filter: blur(6px);
     color: inherit;
     text-decoration: none;
     transition:

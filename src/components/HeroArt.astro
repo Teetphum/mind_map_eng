@@ -1,0 +1,162 @@
+---
+/**
+ * Decorative mind map for the home page hero: a root, five branches and
+ * a few leaves, drawn in the topic accent colours. Pills stand in for text.
+ * Pure SVG + CSS variables, so it follows the light / dark theme.
+ */
+
+interface Leaf {
+  y: number;
+  w: number;
+}
+
+interface Branch extends Leaf {
+  accent: number;
+  leaves: Leaf[];
+}
+
+const ROOT = { x: 60, y: 190 };
+const X1 = 240; // branch nodes
+const X2 = 450; // leaf nodes
+const PILL_GAP = 12;
+
+const branches: Branch[] = [
+  { accent: 1, y: 50, w: 92, leaves: [{ y: 22, w: 72 }, { y: 70, w: 104 }] },
+  { accent: 2, y: 125, w: 70, leaves: [{ y: 128, w: 118 }] },
+  { accent: 3, y: 195, w: 112, leaves: [{ y: 178, w: 84 }, { y: 218, w: 60 }] },
+  { accent: 5, y: 270, w: 82, leaves: [{ y: 272, w: 108 }] },
+  { accent: 6, y: 340, w: 96, leaves: [{ y: 322, w: 70 }, { y: 360, w: 92 }] },
+];
+
+const curve = (x1: number, y1: number, x2: number, y2: number) => {
+  const mid = (x1 + x2) / 2;
+  return `M${x1} ${y1}C${mid} ${y1} ${mid} ${y2} ${x2} ${y2}`;
+};
+
+// Stagger the draw-in: root first, then branches, then leaves.
+let step = 0;
+const delay = () => `animation-delay: ${(step++ * 0.07).toFixed(2)}s`;
+---
+
+<svg class="hero-art" viewBox="0 0 600 390" aria-hidden="true" focusable="false">
+  <circle class="glow" cx={ROOT.x + 40} cy={ROOT.y} r="170"></circle>
+
+  {
+    branches.map((b) => {
+      const end = X1 + PILL_GAP + b.w + 8;
+      return (
+        <g style={`--c: var(--accent-${b.accent})`}>
+          <path class="link" d={curve(ROOT.x, ROOT.y, X1, b.y)} pathLength="1" style={delay()} />
+          <circle class="dot" cx={X1} cy={b.y} r="5.5" style={delay()} />
+          <rect class="pill" x={X1 + PILL_GAP} y={b.y - 7} width={b.w} height="14" rx="7" style={delay()} />
+          {b.leaves.map((leaf) => (
+            <>
+              <path class="link leaf" d={curve(end, b.y, X2, leaf.y)} pathLength="1" style={delay()} />
+              <circle class="dot leaf" cx={X2} cy={leaf.y} r="4" style={delay()} />
+              <rect
+                class="pill leaf"
+                x={X2 + PILL_GAP - 2}
+                y={leaf.y - 5}
+                width={leaf.w}
+                height="10"
+                rx="5"
+                style={delay()}
+              />
+            </>
+          ))}
+        </g>
+      );
+    })
+  }
+
+  <circle class="root-ring" cx={ROOT.x} cy={ROOT.y} r="15"></circle>
+  <circle class="root" cx={ROOT.x} cy={ROOT.y} r="9"></circle>
+</svg>
+
+<style>
+  .hero-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .glow {
+    fill: var(--accent-1);
+    opacity: 0.06;
+    filter: blur(40px);
+  }
+
+  .link {
+    fill: none;
+    stroke: var(--c);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-opacity: 0.55;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw 0.9s cubic-bezier(0.3, 0.7, 0.2, 1) forwards;
+  }
+
+  .link.leaf {
+    stroke-width: 1.75;
+    stroke-opacity: 0.4;
+  }
+
+  .dot,
+  .pill {
+    opacity: 0;
+    animation: appear 0.5s ease forwards;
+  }
+
+  .dot {
+    fill: var(--c);
+    --to: 0.75;
+  }
+
+  .dot.leaf {
+    --to: 0.55;
+  }
+
+  .pill {
+    fill: var(--c);
+    --to: 0.16;
+  }
+
+  .pill.leaf {
+    --to: 0.11;
+  }
+
+  .root {
+    fill: var(--fg);
+    opacity: 0.7;
+  }
+
+  .root-ring {
+    fill: none;
+    stroke: var(--fg);
+    stroke-width: 1.5;
+    opacity: 0.18;
+  }
+
+  @keyframes draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes appear {
+    to {
+      opacity: var(--to);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .link,
+    .dot,
+    .pill {
+      animation-duration: 1ms;
+      animation-delay: 0s !important;
+    }
+  }
+</style>

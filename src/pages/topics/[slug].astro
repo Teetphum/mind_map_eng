@@ -25,9 +25,11 @@ const { title, description, markmap } = topic.data;
 <Base title={`${title} · English Mind Map`} description={description}>
   <div class="page">
     <header>
-      <a class="back" href={withBase('/')} aria-label="All topics">
-        <span aria-hidden="true">←</span>
-        <span class="back-label">All topics</span>
+      <a class="back" href={withBase('/')}>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15 18l-6-6 6-6"></path>
+        </svg>
+        All topics
       </a>
       <h1>{title}</h1>
       <div class="search">
@@ -60,20 +62,44 @@ const { title, description, markmap } = topic.data;
     background: var(--surface);
   }
 
+  /* A real button: bordered pill, same height as the search and theme toggle */
   .back {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 0.3rem;
     flex: none;
-    min-height: 2.5rem;
-    padding: 0 0.25rem;
-    color: var(--muted);
+    height: 2.5rem;
+    padding: 0 0.95rem 0 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--fg);
     font-size: 0.9rem;
+    font-weight: 600;
     text-decoration: none;
+    white-space: nowrap;
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease;
   }
 
   .back:hover {
-    color: var(--fg);
+    border-color: color-mix(in srgb, var(--accent-1) 50%, var(--border));
+    background: color-mix(in srgb, var(--accent-1) 10%, var(--surface));
+  }
+
+  .back:active {
+    background: color-mix(in srgb, var(--accent-1) 18%, var(--surface));
+  }
+
+  .back svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
 
   h1 {
@@ -99,16 +125,6 @@ const { title, description, markmap } = topic.data;
   @media (max-width: 640px) {
     header {
       padding-top: max(0.5rem, env(safe-area-inset-top));
-    }
-
-    .back-label {
-      display: none;
-    }
-
-    .back {
-      justify-content: center;
-      width: 2.5rem;
-      font-size: 1.2rem;
     }
 
     .search {
