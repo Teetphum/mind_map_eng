@@ -1,0 +1,125 @@
+---
+title: Question
+order: 11
+description: Yes/No questions and detail (Wh-) questions
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Question
+
+- What is it
+  - A sentence that asks for information and ends with ?
+  - Th: ประโยคคำถาม
+  - Ex: ***Are** you hungry? / **What** do you want?* (Are = คำถาม Yes/No, What = คำถามที่ต้องการรายละเอียด)
+  - Two main types
+    - Yes/No question → answer yes or no
+    - Detail question → answer with information
+- Yes/No question
+  - Th: คำถามที่ตอบด้วย Yes หรือ No
+  - Form: Aux / special verb + S + V … ?
+  - Use: rising intonation at the end ↗
+  - With be
+    - Form: Am / Is / Are / Was / Were + S + … ?
+    - Ex: ***Is** she a teacher?* (Is = ย้าย be ไปไว้หน้าประธาน)
+    - Ex: ***Were** they at home?* (Were = be รูปอดีต ขึ้นต้นคำถาม)
+  - With do / does / did
+    - Form: Do / Does / Did + S + V1 … ?
+    - Ex: ***Does** he play football?* (Does = ใช้กับประธานเอกพจน์ กริยาหลักกลับเป็น V1 play)
+    - Ex: ***Did** you see the movie?* (Did = อดีต กริยาหลักใช้ V1 see ไม่ใช่ saw)
+    - Ex: *Does he plays football?* ✗ (หลัง does ต้องใช้ V1 ไม่เติม -s)
+  - With have (perfect)
+    - Form: Have / Has + S + V3 … ?
+    - Ex: ***Have** you finished?* (Have = perfect tense ตามด้วย V3)
+  - With modal verbs
+    - Form: Modal + S + V1 … ?
+    - Ex: ***Can** you help me?* (Can = modal ขึ้นต้นคำถาม ตามด้วย V1)
+  - Short answers
+    - Form: Yes, S + aux. / No, S + aux + not.
+    - Ex: *Is she a teacher? — Yes, she **is**.* (is = ตอบด้วยกริยาช่วยตัวเดิมจากคำถาม)
+    - Ex: *Did you see it? — No, I **didn't**.* (didn't = ตอบปฏิเสธด้วย did + not)
+  - Negative questions
+    - Use: to show surprise, or when you expect "yes"
+    - Ex: ***Isn't** she coming?* (Isn't = แปลกใจที่เธอไม่มา หรือคิดว่าเธอน่าจะมา)
+    - Answering
+      - Use: answer by the fact, not by the form of the question
+      - Ex: *Don't you like coffee? — **No**, I don't.* (No = ไม่ชอบ ภาษาไทยตอบว่า "ใช่ ไม่ชอบ" แต่ภาษาอังกฤษตอบ No ตามความจริง)
+      - Ex: *Don't you like coffee? — **Yes**, I do.* (Yes = ชอบ ตอบตามความจริงว่าชอบ)
+  - Or question
+    - Ex: *Do you want tea **or** coffee?* (or = ให้เลือก ตอบด้วยตัวเลือก ไม่ใช่ yes / no)
+  - Question tag
+    - Ex: *You're Thai, **aren't you**?* (aren't you = คำถามท้ายประโยค ดูหัวข้อ Special verb)
+- Detail question
+  - Also called Wh- question
+  - Th: คำถามที่ต้องการรายละเอียด (ขึ้นต้นด้วยคำแสดงคำถาม)
+  - Form: Wh- + Aux + S + V … ?
+  - Use: falling intonation at the end ↘
+  - who
+    - Use: asks about a person
+    - Ex: ***Who** is your teacher?* (Who = ใคร ถามถึงคน)
+    - Subject question
+      - Form: Who + V … ? (no do / does / did)
+      - Ex: ***Who** called you?* (Who = เป็นประธาน ไม่ต้องใช้ did กริยาใช้รูปอดีต called)
+      - Ex: *Who did call you?* ✗ (เมื่อ who เป็นประธาน ไม่ต้องใช้ did)
+    - Object question
+      - Form: Who + aux + S + V … ?
+      - Ex: ***Who** did you call?* (Who = เป็นกรรม ต้องใช้ did ภาษาพูดใช้ who แทน whom ได้)
+  - whom
+    - Use: asks about a person as the object (formal)
+    - Ex: ***Whom** did you meet?* (Whom = ใคร เป็นกรรมของ meet ใช้ในภาษาทางการ)
+    - Ex: *To **whom** should I send it?* (whom = ใช้หลังบุพบท to ในภาษาทางการ)
+  - what
+    - Use: asks about things, actions, or information (open choice)
+    - Ex: ***What** is your name?* (What = อะไร ถามข้อมูล)
+    - Ex: ***What** are you doing?* (What = ถามถึงการกระทำ)
+    - What + noun
+      - Ex: ***What time** is it?* (What time = กี่โมง)
+      - Ex: ***What kind** of music do you like?* (What kind of = ประเภทไหน)
+    - What … like?
+      - Ex: ***What** is the weather **like**?* (What … like = เป็นอย่างไร ถามลักษณะ)
+  - which
+    - Use: asks to choose from a limited set
+    - Ex: ***Which** one do you want, red or blue?* (Which = อันไหน มีตัวเลือกจำกัด)
+    - what vs which
+      - Ex: ***What** color do you like?* (What = ถามแบบไม่จำกัดตัวเลือก)
+      - Ex: ***Which** color do you like, red or blue?* (Which = ให้เลือกจากตัวเลือกที่มี)
+  - when
+    - Use: asks about time
+    - Ex: ***When** is your birthday?* (When = เมื่อไร)
+    - Ex: ***When** did you arrive?* (When = ถามเวลาที่เกิดเหตุการณ์ในอดีต)
+  - where
+    - Use: asks about place
+    - Ex: ***Where** do you live?* (Where = ที่ไหน)
+    - Ex: ***Where** are you **from**?* (Where … from = มาจากไหน บุพบท from อยู่ท้ายประโยค)
+  - why
+    - Use: asks about reason
+    - Ex: ***Why** are you late?* (Why = ทำไม ถามเหตุผล)
+    - Ex: ***Because** the traffic was bad.* (Because = ตอบคำถาม why ด้วยเหตุผล)
+    - Why don't …?
+      - Use: making a suggestion
+      - Ex: ***Why don't** we go out tonight?* (Why don't we = ทำไมเราไม่… ใช้ชวนหรือเสนอแนะ)
+  - how
+    - Use: asks about manner, method, or condition
+    - Ex: ***How** are you?* (How = เป็นอย่างไร ถามสภาพ)
+    - Ex: ***How** do you go to work?* (How = อย่างไร ถามวิธีการ)
+    - How + adjective / adverb
+      - Ex: ***How much** is this?* (How much = เท่าไร ถามราคาหรือปริมาณนามนับไม่ได้)
+      - Ex: ***How many** brothers do you have?* (How many = กี่… ถามจำนวนนามนับได้)
+      - Ex: ***How old** are you?* (How old = อายุเท่าไร)
+      - Ex: ***How long** have you lived here?* (How long = นานเท่าไร ถามระยะเวลา)
+      - Ex: ***How often** do you exercise?* (How often = บ่อยแค่ไหน)
+      - Ex: ***How far** is the station?* (How far = ไกลแค่ไหน)
+  - Common mistakes
+    - Ex: *Where you live?* ✗ (ขาดกริยาช่วย do)
+    - Ex: *Where **do** you live?* ✓ (do = ต้องมีกริยาช่วยหน้าประธาน)
+    - Ex: *What you are doing?* ✗ (ต้องสลับ are ไปไว้หน้าประธาน)
+    - Ex: *What **are** you doing?* ✓ (are = อยู่หน้าประธาน you)
+- Indirect question
+  - A polite question inside another sentence
+  - Th: คำถามทางอ้อม (สุภาพกว่าคำถามตรง)
+  - Form: Can you tell me / Do you know + Wh- / if + S + V (normal order)
+  - Ex: *Where **is** the station?* (คำถามตรง: is อยู่หน้าประธาน)
+  - Ex: *Can you tell me where the station **is**?* (คำถามทางอ้อม: is กลับไปอยู่หลังประธานแบบประโยคบอกเล่า)
+  - Ex: *Do you know **if** she is coming?* (if = ใช้แทนคำถาม Yes/No ในคำถามทางอ้อม)
+  - Ex: *Can you tell me where is the station?* ✗ (คำถามทางอ้อมห้ามสลับกริยาไว้หน้าประธาน)

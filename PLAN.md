@@ -95,6 +95,22 @@ Thai note rules:
 - `<!-- ... -->` comments are ignored. Use them for drafts and templates.
 - A node starting with `number.` becomes a nested numbered list (empty node): `- 1. Negative` ✗. Escape the dot: `- 1\. Negative` ✓.
 
+## Content status
+
+| # | Topic | Status |
+|---|---|---|
+| 1 | Part of Speech | Draft |
+| 2 | Sentence | Draft |
+| 3 | Noun | Draft |
+| 4 | Article | Draft |
+| 5 | Pronoun | Draft |
+| 6 | English Numeral | Draft |
+| 7 | Adjective | Draft |
+| 8 | Verb | Draft |
+| 9 | Special verb | Draft |
+| 10 | Agreement of subject and verb | ⚠️ **Needs refine + in-depth review** |
+| 11 | Question | Draft |
+
 ## Roadmap
 
 1. [x] Scaffold Astro + render Part of Speech map from `.md`
