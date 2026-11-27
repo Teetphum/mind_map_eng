@@ -1,0 +1,206 @@
+---
+title: Preposition
+order: 13
+description: Prepositions of place, position, time, direction, motion, manner, and relationship
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Preposition
+
+- What is it
+  - A word placed before a noun or pronoun to show how it relates to another word in the sentence
+  - Th: คำบุพบท คำที่วางหน้าคำนามหรือสรรพนาม เพื่อบอกความสัมพันธ์กับคำอื่นในประโยค
+  - Form: preposition + noun / pronoun / V-ing
+  - Ex: *in, on, at, under, to, by, with, of* (ใน, บน, ที่, ใต้, ไปยัง, โดย, กับ, ของ)
+  - Ex: *The book is **on** the table.* (on = บอกว่าหนังสืออยู่ตรงไหนเมื่อเทียบกับโต๊ะ)
+  - After a preposition
+    - Use: object pronoun or V-ing, not subject pronoun or base verb
+    - Ex: *This gift is for **me**.* ✓ (me = หลังบุพบทใช้สรรพนามกรรม)
+    - Ex: *This gift is for I.* ✗ (I เป็นสรรพนามประธาน ใช้หลังบุพบทไม่ได้)
+    - Ex: *She is good at **swimming**.* ✓ (swimming = หลังบุพบทใช้ V-ing)
+    - Ex: *She is good at swim.* ✗ (หลังบุพบทห้ามใช้กริยารูปเดิม)
+- Preposition of place
+  - Tells where something is: in / on / at
+  - Th: บุพบทบอกสถานที่
+  - Use: answers "Where?"
+  - in
+    - Use: inside a space, or a big area (room, city, country)
+    - Ex: *in the box, in the room, in Bangkok, in Thailand* (ใน: ภายในพื้นที่ปิด เมือง ประเทศ)
+    - Ex: *She lives **in** Chiang Mai.* (in = อยู่ในเมือง)
+  - on
+    - Use: on a surface, a floor, a street, or public transport
+    - Ex: *on the wall, on the second floor, on Sukhumvit Road, on the bus* (บน: ติดอยู่บนพื้นผิว ชั้น ถนน รถโดยสาร)
+    - Ex: *There is a picture **on** the wall.* (on = แปะติดอยู่บนผนัง)
+  - at
+    - Use: a point, an exact address, or a place where something happens
+    - Ex: *at the door, at 25 Silom Road, at school, at the party* (ที่: จุดเฉพาะ บ้านเลขที่ สถานที่ทำกิจกรรม)
+    - Ex: *I'll meet you **at** the station.* (at = ที่จุดนัดพบ สถานี)
+  - Big → small
+    - Form: in (country, city) → on (street) → at (address, point)
+    - Ex: *He lives **in** Bangkok, **on** Rama 4 Road, **at** number 12.* (จากพื้นที่ใหญ่ไปเล็ก: in → on → at)
+  - in a car vs on a bus
+    - Ex: *I'm **in** the car.* (in = รถเล็ก ยืนไม่ได้ ใช้ in)
+    - Ex: *I'm **on** the bus.* (on = รถโดยสาร เรือ เครื่องบิน รถไฟ ใช้ on)
+  - Common mistake
+    - Ex: *I live at Thailand.* ✗ (ประเทศเป็นพื้นที่ใหญ่ต้องใช้ in)
+    - Ex: *I live **in** Thailand.* ✓ (in = ใช้กับประเทศ)
+- Preposition of position
+  - Tells where something is compared with another thing
+  - Th: บุพบทบอกตำแหน่ง
+  - Use: answers "Where exactly?"
+  - Ex: *above, below, over, under, next to, beside, between, among, behind, in front of, opposite, near* (เหนือ, ต่ำกว่า, เหนือ / คลุม, ใต้, ถัดจาก, ข้างๆ, ระหว่างสอง, ท่ามกลาง, ข้างหลัง, ข้างหน้า, ตรงข้าม, ใกล้)
+  - above vs over
+    - Ex: *The lamp hangs **above** the table.* (above = อยู่สูงกว่า ไม่สัมผัส)
+    - Ex: *Put a blanket **over** the baby.* (over = คลุมทับอยู่ด้านบน สัมผัสได้)
+  - below vs under
+    - Ex: *The temperature is **below** zero.* (below = ต่ำกว่าระดับหนึ่ง)
+    - Ex: *The cat is **under** the bed.* (under = อยู่ข้างใต้ มีบางอย่างปิดอยู่ด้านบน)
+  - between vs among
+    - Ex: *I sat **between** Tom and Anna.* (between = ระหว่างสองสิ่ง แยกกันชัดเจน)
+    - Ex: *She was **among** her friends.* (among = ท่ามกลางกลุ่ม ตั้งแต่สามขึ้นไป)
+  - in front of vs opposite
+    - Ex: *The car is **in front of** the house.* (in front of = อยู่ด้านหน้า หันไปทางเดียวกัน)
+    - Ex: *The bank is **opposite** the school.* (opposite = อยู่ตรงข้าม หันหน้าเข้าหากัน มักมีถนนคั่น)
+  - next to / beside / near
+    - Ex: *Sit **next to** me.* (next to = ติดกัน ข้างๆ เหมือน beside)
+    - Ex: *We live **near** the sea.* (near = ใกล้ แต่ไม่ได้อยู่ติดกัน)
+  - Common mistake
+    - Ex: *The shop is in front the bank.* ✗ (in front ต้องตามด้วย of)
+    - Ex: *The shop is **in front of** the bank.* ✓ (in front of = ข้างหน้า ใช้ครบสามคำ)
+- Preposition of time
+  - Tells when something happens
+  - Th: บุพบทบอกเวลา
+  - Use: answers "When?"
+  - in / on / at
+    - in
+      - Use: months, years, seasons, centuries, parts of the day
+      - Ex: *in May, in 2025, in summer, in the 21st century, in the morning* (in = ช่วงเวลายาว เดือน ปี ฤดู ศตวรรษ ช่วงของวัน)
+    - on
+      - Use: days and dates
+      - Ex: *on Monday, on 5 May, on my birthday, on Christmas Day* (on = วัน และวันที่)
+    - at
+      - Use: clock times and exact points
+      - Ex: *at 7 o'clock, at noon, at night, at the weekend* (at = เวลาบนนาฬิกา จุดเวลาเจาะจง)
+    - Big → small
+      - Form: in (year, month) → on (day, date) → at (clock time)
+      - Ex: *The meeting is **on** Friday **at** 9 a.m.* (on = วัน, at = เวลา)
+    - in the morning vs on Monday morning
+      - Ex: *I work **in** the morning.* (in = ช่วงของวันทั่วไป)
+      - Ex: *I work **on** Monday morning.* (on = มีชื่อวันมาด้วย เปลี่ยนเป็น on)
+    - No preposition
+      - Use: before this, next, last, every, today, tomorrow, yesterday
+      - Ex: *I'll see you on next week.* ✗ (หน้า next ไม่ต้องมีบุพบท)
+      - Ex: *I'll see you **next week**.* ✓ (next week = ใช้ได้เลยไม่มีบุพบท)
+  - for vs since
+    - Ex: *I have lived here **for** five years.* (for = ตามด้วยช่วงระยะเวลา)
+    - Ex: *I have lived here **since** 2020.* (since = ตามด้วยจุดเริ่มต้นของเวลา)
+  - before / after / during
+    - Ex: *Wash your hands **before** dinner.* (before = ก่อน)
+    - Ex: *We went out **after** the class.* (after = หลังจาก)
+    - Ex: *He slept **during** the movie.* (during = ระหว่างช่วงเวลานั้น ตามด้วยคำนาม)
+  - by vs until
+    - Ex: *Finish it **by** Friday.* (by = ภายใน ไม่เกินวันนั้น ทำเสร็จครั้งเดียว)
+    - Ex: *I'll wait **until** Friday.* (until = จนถึง ทำต่อเนื่องไปจนถึงวันนั้น)
+  - from ... to
+    - Form: from + start + to / until + end
+    - Ex: *The shop opens **from** 9 **to** 5.* (from ... to = ตั้งแต่ ... ถึง)
+- Preposition of direction
+  - Tells where something is going, or which way it points
+  - Th: บุพบทบอกทิศทาง
+  - Use: answers "Where to?" / "Which way?"
+  - Ex: *to, towards, into, onto, out of, from, at* (ไปยัง, ไปทาง, เข้าไปใน, ขึ้นไปบน, ออกจาก, จาก, ไปที่)
+  - to vs towards
+    - Ex: *She walked **to** the shop.* (to = ไปถึงจุดหมาย)
+    - Ex: *She walked **towards** the shop.* (towards = มุ่งไปทางนั้น ยังไม่ถึงก็ได้)
+  - in vs into
+    - Ex: *The cat is **in** the box.* (in = อยู่ข้างใน ไม่มีการเคลื่อนที่)
+    - Ex: *The cat jumped **into** the box.* (into = เคลื่อนจากข้างนอกเข้าไปข้างใน)
+  - on vs onto
+    - Ex: *The book is **on** the shelf.* (on = อยู่บน ไม่เคลื่อนที่)
+    - Ex: *He climbed **onto** the roof.* (onto = เคลื่อนขึ้นไปอยู่บน)
+  - from / out of
+    - Ex: *I came **from** Phuket.* (from = มาจากจุดเริ่มต้น)
+    - Ex: *She ran **out of** the room.* (out of = ออกจากข้างในสู่ข้างนอก ตรงข้ามกับ into)
+  - at vs to
+    - Ex: *He threw the ball **at** me.* (at = ปาใส่เป็นเป้า)
+    - Ex: *He threw the ball **to** me.* (to = โยนส่งให้รับ)
+  - No to before home
+    - Ex: *Let's go to home.* ✗ (home ไม่ต้องมี to ดูหัวข้อ Adverb)
+    - Ex: *Let's go **home**.* ✓ (home = ใช้ได้เลย)
+- Preposition of motion
+  - Tells the path of a movement
+  - Th: บุพบทบอกการเคลื่อนที่
+  - Use: answers "Which way did it go?" with a movement verb (walk, run, drive, fly)
+  - Ex: *across, along, through, past, over, around, up, down* (ข้าม, ไปตาม, ทะลุผ่าน, ผ่านเลย, ข้ามเหนือ, รอบ, ขึ้น, ลง)
+  - across vs through
+    - Ex: *We walked **across** the street.* (across = ข้ามจากฝั่งหนึ่งไปอีกฝั่ง บนพื้นผิว)
+    - Ex: *The train went **through** the tunnel.* (through = ทะลุผ่านเข้าไปข้างในแล้วออกอีกด้าน)
+  - along
+    - Ex: *They ran **along** the beach.* (along = ไปตามแนวยาวของสิ่งนั้น)
+  - past
+    - Ex: *He drove **past** my house.* (past = ผ่านเลยไป ไม่ได้หยุด)
+  - over
+    - Ex: *The dog jumped **over** the fence.* (over = ข้ามไปเหนือสิ่งนั้น)
+  - around
+    - Ex: *The earth moves **around** the sun.* (around = รอบๆ เป็นวง)
+  - up / down
+    - Ex: *She ran **up** the stairs.* (up = ขึ้นไป)
+    - Ex: *The ball rolled **down** the hill.* (down = ลงมา)
+  - Direction vs motion
+    - Use: direction = where it ends up / motion = the path it takes
+    - Ex: *She walked **into** the park.* (into = ทิศทาง บอกว่าไปจบที่ข้างในสวน)
+    - Ex: *She walked **through** the park.* (through = การเคลื่อนที่ บอกเส้นทางที่ผ่าน)
+- Preposition of manner
+  - Tells how something is done
+  - Th: บุพบทบอกวิธีการหรืออาการ
+  - Use: answers "How?"
+  - Ex: *by, with, in, on, like* (โดย, ด้วย, ใน, ด้วย / โดย, เหมือน)
+  - by
+    - Use: transport, or the way something happens (no article)
+    - Ex: *I go to work **by** bus.* (by = โดยรถเมล์ ไม่มี a / the)
+    - Ex: *I paid **by** card.* (by = ด้วยวิธีจ่ายบัตร)
+    - Ex: *I go to work by the bus.* ✗ (หลัง by ที่บอกพาหนะไม่ใช้ the)
+  - on foot
+    - Ex: *She goes to school **on** foot.* (on foot = เดินไป ใช้ on ไม่ใช้ by)
+    - Ex: *She goes to school by foot.* ✗ (เดินเท้าต้องใช้ on foot)
+  - with
+    - Use: a tool or a body part
+    - Ex: *Cut it **with** a knife.* (with = ใช้มีดเป็นเครื่องมือ)
+    - by vs with
+      - Ex: *She wrote it **by** hand.* (by hand = ทำด้วยมือ ไม่ใช้เครื่อง)
+      - Ex: *She wrote it **with** a pen.* (with = ใช้ปากกาเป็นเครื่องมือ)
+  - in
+    - Use: a feeling, a language, or a style
+    - Ex: *He spoke **in** English.* (in = พูดเป็นภาษาอังกฤษ)
+    - Ex: *They waited **in** silence.* (in silence = อย่างเงียบๆ)
+  - like
+    - Use: in the same way as
+    - Ex: *He sings **like** a bird.* (like = เหมือน ตามด้วยคำนาม)
+- Preposition of relationship
+  - Shows how two things are connected (owner, partner, reason, topic, purpose)
+  - Th: บุพบทบอกความสัมพันธ์
+  - Ex: *of, with, without, for, about, against, except* (ของ, กับ, ปราศจาก, สำหรับ, เกี่ยวกับ, ต่อต้าน, ยกเว้น)
+  - of
+    - Use: belonging, part of, or amount
+    - Ex: *the roof **of** the house* (of = หลังคาของบ้าน ความเป็นเจ้าของ)
+    - Ex: *a cup **of** tea* (of = ชาหนึ่งถ้วย บอกปริมาณ)
+  - with / without
+    - Ex: *I went **with** my sister.* (with = ไปพร้อมกับ)
+    - Ex: *I drink coffee **without** sugar.* (without = ไม่มี ปราศจาก)
+  - for
+    - Use: purpose, or the person who receives
+    - Ex: *This cake is **for** you.* (for = สำหรับ ผู้รับ)
+    - Ex: *We went out **for** lunch.* (for = เพื่อ จุดประสงค์)
+  - about
+    - Ex: *a book **about** history* (about = เกี่ยวกับ หัวเรื่อง)
+  - against
+    - Ex: *Ten people voted **against** the plan.* (against = ไม่เห็นด้วย ต่อต้าน)
+  - except
+    - Ex: *Everyone came **except** Tom.* (except = ยกเว้น)
+  - Adjective + preposition
+    - Use: some adjectives always take a fixed preposition, learn them together
+    - Ex: *afraid **of**, interested **in**, good **at**, angry **with**, different **from*** (กลัว, สนใจใน, เก่ง, โกรธ, แตกต่างจาก: คุณศัพท์คู่กับบุพบทเฉพาะ)
+    - Ex: *I'm interested on music.* ✗ (interested ต้องใช้คู่กับ in)
+    - Ex: *I'm interested **in** music.* ✓ (in = ใช้คู่กับ interested เสมอ)
