@@ -1,0 +1,65 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../layouts/Base.astro';
+import MindMap from '../../components/MindMap.astro';
+import { getTopics, topicSlug, withBase, type Topic } from '../../lib/topics';
+
+export const getStaticPaths = (async () => {
+  const topics = await getTopics();
+  return topics.map((topic) => ({
+    params: { slug: topicSlug(topic) },
+    props: { topic },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  topic: Topic;
+}
+
+const { topic } = Astro.props;
+const { title, description, markmap } = topic.data;
+---
+
+<Base title={`${title} · English Mind Map`} description={description}>
+  <div class="page">
+    <header>
+      <a href={withBase('/')}>← All topics</a>
+      <h1>{title}</h1>
+    </header>
+    <main>
+      <MindMap markdown={topic.body ?? ''} options={markmap} />
+    </main>
+  </div>
+</Base>
+
+<style>
+  .page {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+  }
+
+  header {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  header a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  main {
+    flex: 1;
+    min-height: 0;
+  }
+</style>

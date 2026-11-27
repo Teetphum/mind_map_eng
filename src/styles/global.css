@@ -1,0 +1,43 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1f2328;
+  --muted: #59636e;
+  --example: #0b6bcb; /* rule of thumb: *italic* = example */
+  --border: #d1d9e0;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+/* ---- Mind map node content conventions ---- */
+
+/* Examples are written in *italic* */
+.markmap-foreign em {
+  color: var(--example);
+}
+
+/* The target word inside an example is **bold** */
+.markmap-foreign em strong,
+.markmap-foreign strong em {
+  color: var(--fg);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--example);
+  text-underline-offset: 2px;
+}

@@ -1,0 +1,56 @@
+---
+import { Transformer } from 'markmap-lib';
+
+interface Props {
+  /** Markdown body (without frontmatter). */
+  markdown: string;
+  /** markmap JSON options from the topic's frontmatter. */
+  options?: Record<string, unknown>;
+}
+
+const { markdown, options = {} } = Astro.props;
+
+// Parse markdown -> markmap tree at build time; the browser only renders it.
+const { root } = new Transformer().transform(markdown);
+
+// Escape "<" so the JSON can't close the <script> tag it lives in.
+const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
+---
+
+<div class="mindmap">
+  <svg data-mindmap></svg>
+  <script type="application/json" data-mindmap-data set:html={payload} />
+</div>
+
+<script>
+  import { Markmap, deriveOptions } from 'markmap-view';
+
+  const svg = document.querySelector<SVGSVGElement>('svg[data-mindmap]');
+  const dataEl = document.querySelector('script[data-mindmap-data]');
+
+  if (svg && dataEl?.textContent) {
+    const { root, options } = JSON.parse(dataEl.textContent);
+    const mm = Markmap.create(svg, deriveOptions(options), root);
+    mm.fit();
+
+    let resizeTimer: number | undefined;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => mm.fit(), 150);
+    });
+  }
+</script>
+
+<style>
+  .mindmap {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+</style>

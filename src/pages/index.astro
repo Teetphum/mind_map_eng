@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { getTopics, topicSlug, withBase } from '../lib/topics';
+
+// Bare-bones list for now; the real home page is step 2.
+const topics = await getTopics();
+---
+
+<Base title="English Mind Map">
+  <main>
+    <h1>English Mind Map</h1>
+    <ol>
+      {
+        topics.map((topic) => (
+          <li>
+            <a href={withBase(`/topics/${topicSlug(topic)}/`)}>{topic.data.title}</a>
+            {topic.data.description && <span> — {topic.data.description}</span>}
+          </li>
+        ))
+      }
+    </ol>
+  </main>
+</Base>
+
+<style>
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+  }
+
+  span {
+    color: var(--muted);
+  }
+</style>
