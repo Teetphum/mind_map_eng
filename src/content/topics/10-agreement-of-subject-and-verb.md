@@ -1,0 +1,115 @@
+---
+title: Agreement of subject and verb
+order: 10
+description: Using a singular or plural verb to match the subject
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Agreement of subject and verb
+
+- What is it
+  - The verb must match the subject in number (singular or plural)
+  - Th: การใช้รูปกริยาเอกพจน์หรือพหูพจน์ให้สอดคล้องกับประธาน
+  - Ex: *She **works**. / They **work**.* (works = ประธานเอกพจน์, work = ประธานพหูพจน์)
+  - Basic rule
+    - Form: singular subject + singular verb / plural subject + plural verb
+    - Ex: *works, is, was, has, does* (กริยาเอกพจน์: present simple เติม -s / -es)
+    - Ex: *work, are, were, have, do* (กริยาพหูพจน์: ไม่เติม -s)
+  - I and you
+    - Use: always take the plural form, even though they are singular
+    - Ex: *I **have** a cat. / You **are** late.* (have, are = I และ you ใช้กริยารูปไม่เติม -s เสมอ ยกเว้น I am และ I was)
+  - The -s trick
+    - Use: -s on the noun = plural / -s on the verb = singular
+    - Ex: *The **dogs** bark. / The dog **barks**.* (dogs = นามเติม -s กริยาไม่เติม, barks = นามไม่เติม -s กริยาเติม)
+  - Which tenses change
+    - Use: present simple and be (is / are, was / were) change; most other forms don't
+    - Ex: *She **worked**. / They **worked**.* (worked = อดีตกาลใช้รูปเดียวกันทุกประธาน ยกเว้น was / were)
+- Singular subjects
+  - each / every / either / neither + noun
+    - Ex: ***Each** student has a laptop.* (Each student = นักเรียนแต่ละคน เป็นเอกพจน์ ใช้ has)
+    - Ex: ***Every** boy and girl is welcome.* (Every = แม้มี and แต่ขึ้นต้นด้วย every จึงใช้ is)
+  - -one / -body / -thing
+    - Ex: ***Everyone** is happy.* (Everyone = แม้หมายถึงหลายคน แต่เป็นเอกพจน์ ใช้ is)
+    - Ex: ***Nothing** works today.* (Nothing = เอกพจน์ ใช้ works)
+  - Uncountable nouns
+    - Ex: *The **information** is correct.* (information = นามนับไม่ได้ ใช้กริยาเอกพจน์)
+  - Time, money, distance as one amount
+    - Ex: ***Ten years** is a long time.* (Ten years = มองเป็นช่วงเวลาก้อนเดียว ใช้ is)
+    - Ex: ***Five hundred baht** is enough.* (Five hundred baht = มองเป็นจำนวนเงินก้อนเดียว)
+    - Ex: ***Ten kilometers** is too far to walk.* (Ten kilometers = มองเป็นระยะทางเดียว)
+  - Nouns ending in -s but singular
+    - Ex: *news, mathematics, physics, economics* (ลงท้าย -s แต่เป็นเอกพจน์: ข่าว, คณิตศาสตร์, ฟิสิกส์, เศรษฐศาสตร์)
+    - Ex: *The **news** is good.* (news = เอกพจน์ ใช้ is ไม่ใช่ are)
+  - Titles and names
+    - Ex: ***The Avengers** is my favorite movie.* (The Avengers = ชื่อเรื่องเป็นสิ่งเดียว ใช้ is)
+    - Ex: ***The Philippines** is in Asia.* (The Philippines = ชื่อประเทศเดียว ใช้ is)
+  - Gerund / infinitive / clause as subject
+    - Ex: ***Swimming** is fun.* (Swimming = gerund เป็นประธาน ใช้กริยาเอกพจน์)
+    - Ex: ***What he said** is true.* (What he said = อนุประโยคเป็นประธาน ใช้กริยาเอกพจน์)
+  - the number of
+    - Form: The number of + plural noun + singular verb
+    - Ex: ***The number of** students is growing.* (The number of = จำนวนของ... ประธานคือ number จึงเป็นเอกพจน์)
+  - one of
+    - Form: One of + plural noun + singular verb
+    - Ex: ***One** of my friends lives in Japan.* (One = ประธานจริงคือ one ไม่ใช่ friends จึงใช้ lives)
+  - a pair of
+    - Ex: ***A pair** of shoes is expensive.* (A pair = หนึ่งคู่ เป็นเอกพจน์ ใช้ is)
+- Plural subjects
+  - A and B
+    - Ex: *Tom **and** Jerry are friends.* (and = ประธานสองคนรวมกัน เป็นพหูพจน์ ใช้ are)
+    - Exception: one idea
+      - Ex: ***Bread and butter** is my breakfast.* (Bread and butter = อาหารชุดเดียวกัน มองเป็นสิ่งเดียว ใช้ is)
+    - Exception: one person
+      - Ex: ***The singer and actor** is here.* (The ตัวเดียว = คนเดียวที่เป็นทั้งนักร้องและนักแสดง ใช้ is)
+  - both / few / many / several
+    - Ex: ***Both** answers are correct.* (Both = ทั้งสอง เป็นพหูพจน์ ใช้ are)
+    - Ex: ***Many** people were there.* (Many = หลายคน เป็นพหูพจน์ ใช้ were)
+  - a number of
+    - Form: A number of + plural noun + plural verb
+    - Ex: ***A number of** students are absent.* (A number of = หลาย... ความหมายเท่ากับ many จึงเป็นพหูพจน์)
+  - Plural-only nouns
+    - Ex: *people, police, cattle, trousers, glasses, scissors* (เป็นพหูพจน์เสมอ: ผู้คน, ตำรวจ, วัวควาย, กางเกง, แว่นตา, กรรไกร)
+    - Ex: *My **glasses** are on the table.* (glasses = แว่นตา เป็นพหูพจน์ ใช้ are)
+    - Ex: *The **police** are coming.* (police = ตำรวจ เป็นพหูพจน์เสมอ ใช้ are)
+  - the + adjective
+    - Ex: ***The rich** are not always happy.* (The rich = คนรวยทั้งกลุ่ม เป็นพหูพจน์ ใช้ are)
+- Closest subject rule
+  - Use: the verb agrees with the subject closest to it
+  - Form: Either A or B / Neither A nor B / Not only A but also B + verb (agrees with B)
+  - Ex: *Neither my parents nor my **sister** is here.* (sister = ประธานตัวใกล้กริยาเป็นเอกพจน์ จึงใช้ is)
+  - Ex: *Either you or **they** are wrong.* (they = ประธานตัวใกล้กริยาเป็นพหูพจน์ จึงใช้ are)
+  - Ex: *Not only the teacher but also the **students** are here.* (students = ตัวใกล้กริยาเป็นพหูพจน์ จึงใช้ are)
+  - There is / There are
+    - Use: the verb agrees with the noun after it
+    - Ex: *There **is** a book on the desk.* (is = ตามคำนาม a book ซึ่งเป็นเอกพจน์)
+    - Ex: *There **are** two books on the desk.* (are = ตามคำนาม two books ซึ่งเป็นพหูพจน์)
+- Words between subject and verb
+  - Use: ignore the words between the subject and the verb
+  - Prepositional phrase
+    - Ex: *The **box** of chocolates is on the table.* (box = ประธานจริง ไม่ใช่ chocolates จึงใช้ is)
+    - Ex: *The **quality** of the products is high.* (quality = ประธานจริงเป็นเอกพจน์)
+  - as well as / with / along with / together with
+    - Use: these do not make the subject plural
+    - Ex: *The **teacher**, as well as the students, is here.* (teacher = กริยาตามประธานตัวแรก ส่วน as well as the students เป็นแค่ส่วนเสริม)
+    - Ex: *The **manager**, with his team, is coming.* (manager = กริยาตามประธานตัวแรก ไม่นับ with his team)
+- Collective nouns
+  - Use: singular when the group acts as one unit / plural when the members act separately
+  - Ex: *The **team** is winning.* (team = มองเป็นหนึ่งหน่วย ใช้ is)
+  - Ex: *The **team** are arguing among themselves.* (team = มองสมาชิกแยกกัน ใช้ are พบในแบบบริติช)
+  - Use: American English usually uses a singular verb
+- some / all / most / half / none + of
+  - Use: the verb agrees with the noun after "of"
+  - Ex: *Some of the **water** is dirty.* (water = นามนับไม่ได้ ใช้ is)
+  - Ex: *Some of the **apples** are rotten.* (apples = นามพหูพจน์ ใช้ are)
+  - Ex: ***None** of the students is / are ready.* (None = ใช้ได้ทั้งสองแบบ is เป็นทางการกว่า)
+- Common mistakes
+  - Ex: *He don't like it.* ✗ (ประธาน He เป็นเอกพจน์ ต้องใช้ doesn't)
+  - Ex: *He **doesn't** like it.* ✓ (doesn't = ใช้กับประธานบุรุษที่ 3 เอกพจน์)
+  - Ex: *There is many people.* ✗ (many people เป็นพหูพจน์ ใช้ is ไม่ได้)
+  - Ex: *There **are** many people.* ✓ (are = ตามคำนามพหูพจน์ many people)
+  - Ex: *The people is kind.* ✗ (people เป็นพหูพจน์อยู่แล้ว)
+  - Ex: *The people **are** kind.* ✓ (are = ใช้กับ people ที่เป็นพหูพจน์)
+  - Ex: *Everybody have a phone.* ✗ (Everybody เป็นเอกพจน์)
+  - Ex: *Everybody **has** a phone.* ✓ (has = ใช้กับ everybody ที่เป็นเอกพจน์)
