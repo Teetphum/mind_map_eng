@@ -1,0 +1,189 @@
+---
+title: Active and Passive voice
+order: 17
+description: Changing active to passive — basic sentences, two objects, commands, and what cannot change
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Active and Passive voice
+
+- What is it
+  - Voice shows whether the subject does the action or receives it
+  - Th: วาจก (Voice) รูปประโยคที่บอกว่าประธานเป็นผู้กระทำ หรือเป็นผู้ถูกกระทำ
+  - Active voice
+    - The subject does the action
+    - Th: กรรตุวาจก (ประธานเป็นผู้กระทำ)
+    - Form: S + V + O
+    - Ex: *The cat **ate** the fish.* (ate = แมวเป็นผู้กระทำ คือเป็นคนกิน)
+  - Passive voice
+    - The subject receives the action
+    - Th: กรรมวาจก (ประธานเป็นผู้ถูกกระทำ)
+    - Form: S + be + V3 (+ by + doer)
+    - Ex: *The fish **was eaten** by the cat.* (was eaten = ปลาเป็นผู้ถูกกิน)
+  - When to use passive
+    - The doer is unknown
+      - Ex: *My bike **was stolen**.* (was stolen = ไม่รู้ว่าใครขโมย)
+    - The doer is obvious or not important
+      - Ex: *Rice **is grown** in Thailand.* (is grown = ไม่สำคัญว่าใครปลูก สนใจข้าว)
+    - Formal writing, news, science
+      - Ex: *The results **were checked** twice.* (were checked = ภาษาทางการ เน้นผลไม่เน้นคน)
+  - Thai vs English
+    - Use: Thai often uses ถูก / โดน only for bad things — English passive works for good and bad things
+    - Ex: *She **was given** an award.* (was given = ได้รับรางวัล ไม่ใช่ ถูกรางวัล แต่ยังเป็น passive)
+- Change active to passive
+  - Th: การเปลี่ยนประโยค active เป็น passive voice
+  - 4 steps
+    - 1\. Move the object to the front as the new subject
+      - Ex: *Tom wrote **the letter**. → **The letter** ...* (the letter = กรรมย้ายมาเป็นประธาน)
+    - 2\. Add be in the same tense as the active verb
+      - Ex: *wrote (past) → **was** ...* (was = be ต้องอยู่ใน tense เดียวกับกริยาเดิม wrote)
+    - 3\. Change the main verb to V3
+      - Ex: *write → **written*** (written = กริยาหลักเปลี่ยนเป็นช่อง 3 เสมอ)
+    - 4\. Add by + the old subject (only if needed)
+      - Ex: *The letter **was written** by Tom.* (by Tom = ประธานเดิมย้ายไปอยู่หลัง by)
+  - Be agrees with the new subject
+    - Ex: *Someone cleans **the rooms**. → The rooms **are** cleaned.* (are = ประธานใหม่ the rooms เป็นพหูพจน์)
+    - Ex: *The rooms is cleaned.* ✗ (ประธานพหูพจน์ต้องใช้ are)
+  - Pronouns change form
+    - Use: object pronoun → subject pronoun / subject pronoun → object pronoun after by
+    - Ex: *She helped **me**. → **I** was helped by **her**.* (me → I, She → her = สรรพนามเปลี่ยนรูปตามหน้าที่ใหม่)
+    - Ex: *Me was helped by she.* ✗ (ประธานต้องใช้ I และหลัง by ต้องใช้ her)
+  - Drop by + doer
+    - Use: when the doer is people, someone, they, or unknown
+    - Ex: *People speak English here. → English **is spoken** here.* (ตัด by people ทิ้ง เพราะไม่ได้ให้ข้อมูลอะไร)
+    - Ex: *English is spoken here by people.* ✗ (by people ไม่จำเป็น ฟังแปลก)
+  - Passive in each tense
+    - Use: keep the tense — only be changes, the main verb is always V3
+    - Present simple
+      - Form: am / is / are + V3
+      - Ex: *They **clean** the room. → The room **is cleaned**.* (clean → is cleaned)
+    - Present continuous
+      - Form: am / is / are + being + V3
+      - Ex: *They **are cleaning** the room. → The room **is being cleaned**.* (being = บอกว่ากำลังถูกทำอยู่)
+    - Present perfect
+      - Form: have / has + been + V3
+      - Ex: *They **have cleaned** the room. → The room **has been cleaned**.* (has been cleaned = ถูกทำความสะอาดเสร็จแล้ว)
+    - Past simple
+      - Form: was / were + V3
+      - Ex: *They **cleaned** the room. → The room **was cleaned**.* (cleaned → was cleaned)
+    - Past continuous
+      - Form: was / were + being + V3
+      - Ex: *They **were cleaning** the room. → The room **was being cleaned**.* (was being cleaned = กำลังถูกทำความสะอาดในอดีต)
+    - Past perfect
+      - Form: had + been + V3
+      - Ex: *They **had cleaned** the room. → The room **had been cleaned**.* (had been cleaned = ถูกทำเสร็จก่อนเหตุการณ์อื่นในอดีต)
+    - Future simple
+      - Form: will + be + V3
+      - Ex: *They **will clean** the room. → The room **will be cleaned**.* (will be cleaned = จะถูกทำความสะอาด)
+    - Future perfect
+      - Form: will + have + been + V3
+      - Ex: *They **will have cleaned** the room. → The room **will have been cleaned**.* (will have been cleaned = จะถูกทำเสร็จก่อนจุดเวลาหนึ่ง)
+    - be going to
+      - Form: am / is / are + going to + be + V3
+      - Ex: *They **are going to clean** the room. → The room **is going to be cleaned**.* (going to be cleaned = กำลังจะถูกทำความสะอาด)
+    - Modal verbs
+      - Form: modal + be + V3
+      - Ex: *You **must finish** the work. → The work **must be finished**.* (must be finished = ต้องถูกทำให้เสร็จ)
+      - Ex: *We **can solve** this problem. → This problem **can be solved**.* (can be solved = สามารถถูกแก้ได้)
+    - Perfect continuous tenses
+      - Use: almost never passive — use the perfect passive instead
+      - Ex: *The room has been being cleaned.* ✗ (ฟังแปลกมาก ไม่นิยมใช้)
+  - Negative and question
+    - Ex: *The room **wasn't cleaned**.* (wasn't cleaned = ปฏิเสธ เติม not หลัง be ตัวแรก)
+    - Ex: ***Was** the room **cleaned**?* (Was = ย้าย be ตัวแรกขึ้นต้นประโยค)
+    - Ex: ***Has** the room **been cleaned**?* (Has = มีกริยาช่วยหลายตัว ย้ายตัวแรกขึ้นหน้า)
+    - Wh- question
+      - Ex: *Who wrote this book? → **Who was** this book **written by**?* (Who ... by = ถามว่าใครเป็นผู้กระทำ)
+      - Ex: *Who wrote this book? → **By whom was** this book **written**?* (By whom = แบบทางการ)
+  - Common mistake
+    - Ex: *The letter was write by Tom.* ✗ (หลัง be ต้องใช้ V3 written)
+    - Ex: *The letter written by Tom.* ✗ (ขาด be ไม่เป็นประโยค passive)
+    - Ex: *The letter **was written** by Tom.* ✓ (was written = be + V3 ครบ)
+- Two objects
+  - Active sentences with an indirect object and a direct object
+  - Th: การเปลี่ยนประโยค active ที่มีกรรมตรงและกรรมรอง เป็น passive voice
+  - Direct vs indirect object
+    - Use: direct object = the thing / indirect object = the person who receives it
+    - Form: S + V + indirect object + direct object
+    - Ex: *Tom gave **me** **a book**.* (me = กรรมรอง คือผู้รับ, a book = กรรมตรง คือสิ่งของ)
+    - Ex: *give, send, show, tell, teach, offer, lend, buy, pay* (กริยาที่มักมีกรรมสองตัว)
+  - Two ways to change
+    - Use: either object can become the subject, so one active sentence gives two passive sentences
+    - 1\. Indirect object as subject (more common)
+      - Form: indirect object + be + V3 + direct object
+      - Ex: *Tom gave me a book. → **I was given** a book by Tom.* (I = กรรมรองขึ้นเป็นประธาน แบบนี้นิยมกว่า)
+      - Ex: *They offered her a job. → **She was offered** a job.* (She = ผู้รับขึ้นเป็นประธาน)
+    - 2\. Direct object as subject
+      - Form: direct object + be + V3 + to / for + indirect object
+      - Ex: *Tom gave me a book. → **A book was given to** me by Tom.* (to me = กรรมตรงขึ้นเป็นประธาน ต้องเติม to หน้าผู้รับ)
+      - Ex: *She bought me a cake. → **A cake was bought for** me.* (for me = กริยา buy ใช้ for แทน to)
+  - to or for?
+    - to
+      - Use: the thing moves to someone
+      - Ex: *give, send, show, tell, teach, lend, offer, pay* (ใช้ to: ให้ ส่ง แสดง บอก สอน ให้ยืม เสนอ จ่าย)
+    - for
+      - Use: you do something for someone's benefit
+      - Ex: *buy, make, cook, find, get, build* (ใช้ for: ซื้อ ทำ ทำอาหาร หา เอามา สร้าง)
+  - Common mistake
+    - Ex: *A book was given me.* ✗ (กรรมตรงขึ้นเป็นประธาน ต้องเติม to หน้าผู้รับ)
+    - Ex: *A book **was given to** me.* ✓ (to = บอกว่าให้แก่ใคร)
+    - Verbs that take only one way
+      - Use: explain, describe, suggest, say → only the thing can be the subject
+      - Ex: *I was explained the rule.* ✗ (explain ใช้ผู้รับเป็นประธานไม่ได้)
+      - Ex: *The rule **was explained to** me.* ✓ (The rule = สิ่งที่ถูกอธิบายขึ้นเป็นประธาน)
+- Commands
+  - Imperative sentences in the passive
+  - Th: การเปลี่ยนประโยคคำสั่ง active เป็น passive voice
+  - Positive command
+    - Form: Let + object + be + V3
+    - Ex: *Close the door. → **Let** the door **be closed**.* (Let ... be closed = ให้ประตูถูกปิด)
+    - Ex: *Do it now. → **Let** it **be done** now.* (Let it be done = ให้มันถูกทำเสียเดี๋ยวนี้)
+  - Negative command
+    - Form: Don't let + object + be + V3
+    - Form: Let + object + not be + V3
+    - Ex: *Don't open the box. → **Don't let** the box **be opened**.* (Don't let ... be opened = อย่าให้กล่องถูกเปิด)
+    - Ex: *Don't open the box. → **Let** the box **not be opened**.* (not be opened = อีกรูปหนึ่ง ความหมายเท่ากัน)
+  - Command with two objects
+    - Ex: *Give him the money. → **Let** him **be given** the money.* (him = ผู้รับขึ้นมาหลัง Let)
+    - Ex: *Give him the money. → **Let** the money **be given to** him.* (to him = สิ่งของขึ้นหลัง Let ต้องเติม to)
+  - Command without an object
+    - Form: You are requested / asked / ordered + to + V1
+    - Ex: *Please sit down. → You **are requested to** sit down.* (are requested to = ไม่มีกรรมให้ย้าย จึงใช้รูปขอร้อง)
+    - Ex: *Leave the room. → You **are ordered to** leave the room.* (are ordered to = คำสั่งที่เข้มงวด)
+  - Polite request with please / kindly
+    - Ex: *Please help me. → You **are requested to** help me.* (please = เปลี่ยนเป็น are requested to แบบสุภาพ)
+  - Use: formal and rare in daily English — learn it for exams and reading
+- Cannot be passive
+  - Sentences that cannot change from active to passive
+  - Th: ประโยคที่ไม่สามารถเปลี่ยนจาก active เป็น passive voice ได้
+  - No object (intransitive verbs)
+    - Use: no object = nothing can become the new subject
+    - Ex: *arrive, die, happen, sleep, go, come, cry, exist* (อกรรมกริยา ไม่มีกรรม ดูหัวข้อ Verb)
+    - Ex: *The accident **happened** at night.* ✓ (happened = ไม่มีกรรม ใช้ active เท่านั้น)
+    - Ex: *The accident was happened at night.* ✗ (happen เป็นอกรรมกริยา ทำเป็น passive ไม่ได้)
+    - Ex: *He was died in 2010.* ✗ (die ไม่มีกรรม ต้องใช้ He died)
+  - Linking verbs
+    - Use: the word after it is a complement, not an object
+    - Ex: *be, become, seem, appear, look, feel* (กริยาเชื่อม ตามด้วยส่วนเติมเต็ม ไม่ใช่กรรม)
+    - Ex: *She **became** a doctor.* ✓ (a doctor = ส่วนเติมเต็มของประธาน)
+    - Ex: *A doctor was become by her.* ✗ (become ไม่มีกรรม เปลี่ยนเป็น passive ไม่ได้)
+  - State verbs of having and fitting
+    - Use: have (own), own, lack, resemble, fit, suit, cost, weigh
+    - Ex: *She **has** a new car.* ✓ (has = มี ในความหมายเป็นเจ้าของ)
+    - Ex: *A new car is had by her.* ✗ (have ที่แปลว่า มี ไม่ใช้ passive)
+    - Ex: *This dress **suits** you.* ✓ (suits = เหมาะกับ ไม่ใช้ passive)
+    - Ex: *The book **costs** 300 baht.* ✓ (costs = 300 baht ไม่ใช่กรรม แต่เป็นราคา)
+  - Reflexive and reciprocal objects
+    - Use: object is myself / yourself / each other / one another
+    - Ex: *She **hurt herself**.* ✓ (herself = กรรมเป็นตัวเอง เปลี่ยนเป็น passive ไม่ได้)
+    - Ex: *They **love each other**.* ✓ (each other = ซึ่งกันและกัน)
+    - Ex: *Each other is loved by them.* ✗ (each other ขึ้นเป็นประธานไม่ได้)
+  - Object is a part of the subject's body
+    - Ex: *He **shook his head**.* ✓ (his head = เป็นของประธานเอง ไม่ทำเป็น passive)
+    - Ex: *His head was shaken by him.* ✗ (ฟังแปลก ไม่ใช้)
+  - Same verb, two meanings
+    - Ex: *He **has** breakfast at 7.* ✓ (have = กิน ยังใช้ active ได้ปกติ)
+    - Ex: *The meeting was had in Room 2.* ✗ (have ส่วนใหญ่ไม่ใช้ passive ใช้ was held แทน)
+    - Ex: *The meeting **was held** in Room 2.* ✓ (was held = ถูกจัดขึ้น ใช้ hold แทน have)
