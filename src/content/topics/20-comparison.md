@@ -1,0 +1,178 @@
+---
+title: Comparison
+order: 20
+description: Positive, comparative, and superlative degrees, how to form them, and using much and the
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Comparison
+
+- What is it
+  - Adjectives and adverbs change form to compare people or things
+  - Th: การเปรียบเทียบ (Degree of comparison) การเปลี่ยนรูปคุณศัพท์และกริยาวิเศษณ์เพื่อเปรียบเทียบ
+  - Three degrees
+    - Positive
+      - Use: equal, or the basic form
+      - Ex: *tall, as tall as* (ขั้นปกติ: เท่ากัน)
+    - Comparative
+      - Use: two things, one is more
+      - Ex: *taller than* (ขั้นกว่า: เปรียบเทียบสองสิ่ง)
+    - Superlative
+      - Use: three or more, one is the most
+      - Ex: *the tallest* (ขั้นสูงสุด: เปรียบเทียบสามสิ่งขึ้นไป)
+  - Ex: *Tom is **tall**. Ben is **taller**. Sam is **the tallest**.* (tall → taller → the tallest = สูง → สูงกว่า → สูงที่สุด)
+- Positive degree
+  - The basic form, or two things that are the same
+  - Th: ขั้นปกติ (ขั้นธรรมดา)
+  - Basic form
+    - Ex: *This bag is **heavy**.* (heavy = รูปเดิม ไม่ได้เปรียบเทียบกับอะไร)
+  - Equal
+    - Form: as + adjective / adverb + as
+    - Ex: *Anna is **as tall as** her mother.* (as tall as = สูงเท่ากับแม่)
+    - Ex: *He runs **as fast as** a horse.* (as fast as = วิ่งเร็วเท่ากับม้า ใช้กับกริยาวิเศษณ์)
+  - Not equal
+    - Form: not as / not so + adjective + as
+    - Ex: *This film is **not as good as** the book.* (not as good as = ไม่ดีเท่าหนังสือ)
+    - Ex: *It's **not so** cold **as** yesterday.* (not so ... as = ไม่หนาวเท่าเมื่อวาน)
+  - as ... as with nouns
+    - Form: as many + plural noun + as / as much + uncountable noun + as
+    - Ex: *I have **as many** books **as** you.* (as many = จำนวนนับได้เท่ากัน)
+    - Ex: *She drinks **as much** water **as** I do.* (as much = ปริมาณนับไม่ได้เท่ากัน)
+  - the same as / like
+    - Ex: *My phone is **the same as** yours.* (the same as = เหมือนกันทุกอย่าง)
+    - Ex: *My phone is **the same** size **as** yours.* (the same + noun + as = ขนาดเท่ากัน)
+    - Ex: *She looks **like** her sister.* (like = ดูเหมือน)
+  - Twice / three times as ... as
+    - Ex: *My house is **twice as big as** yours.* (twice as big as = ใหญ่เป็นสองเท่า)
+  - Common mistake
+    - Ex: *She is as taller as me.* ✗ (หลัง as ใช้รูปปกติ tall ไม่ใช่ taller)
+    - Ex: *She is as tall than me.* ✗ (as ... as ต้องคู่กัน ห้ามใช้ than)
+- Comparative degree
+  - Compares two people or things — one has more of a quality
+  - Th: ขั้นกว่า (เปรียบเทียบสองสิ่ง)
+  - Short words
+    - Form: adjective + -er + than
+    - Ex: *Tom is **taller than** Ben.* (taller than = สูงกว่า)
+  - Long words
+    - Form: more + adjective + than
+    - Ex: *This book is **more interesting than** that one.* (more interesting than = น่าสนใจกว่า)
+  - Less
+    - Form: less + adjective + than
+    - Ex: *This phone is **less expensive than** that one.* (less expensive than = แพงน้อยกว่า)
+    - Ex: *This phone is less cheap than that one.* ✗ (less มักใช้กับคำยาว คำสั้นใช้ not as cheap as)
+  - With adverbs
+    - Ex: *She drives **more carefully than** her husband.* (more carefully = กริยาวิเศษณ์ -ly ใช้ more)
+    - Ex: *He works **harder than** me.* (harder = กริยาวิเศษณ์คำสั้น เติม -er)
+  - than + pronoun
+    - Ex: *She is taller **than me**.* (than me = ภาษาพูดทั่วไป)
+    - Ex: *She is taller **than I am**.* (than I am = ภาษาทางการ ตามด้วยประโยค)
+  - Getting more and more
+    - Form: comparative + and + comparative
+    - Ex: *It's getting **colder and colder**.* (colder and colder = หนาวขึ้นเรื่อยๆ)
+    - Ex: *English is becoming **more and more** important.* (more and more = สำคัญขึ้นเรื่อยๆ)
+  - Common mistake
+    - Ex: *She is more taller than me.* ✗ (ห้ามใช้ more กับ -er พร้อมกัน)
+    - Ex: *He is more tall than me.* ✗ (คำพยางค์เดียวต้องเติม -er)
+    - Ex: *She is taller then me.* ✗ (เปรียบเทียบใช้ than ไม่ใช่ then)
+- Superlative degree
+  - Compares three or more — one has the most of a quality
+  - Th: ขั้นสูงสุด (เปรียบเทียบสามสิ่งขึ้นไป)
+  - Short words
+    - Form: the + adjective + -est
+    - Ex: *Sam is **the tallest** in the class.* (the tallest = สูงที่สุด)
+  - Long words
+    - Form: the most + adjective
+    - Ex: *This is **the most beautiful** beach in Thailand.* (the most beautiful = สวยที่สุด)
+  - Least
+    - Form: the least + adjective
+    - Ex: *This is **the least expensive** hotel.* (the least expensive = ถูกที่สุด แพงน้อยที่สุด)
+  - in or of?
+    - Use: in + place or group / of + a number or period
+    - Ex: *the best student **in** the class* (in = ในกลุ่ม หรือสถานที่)
+    - Ex: *the best day **of** my life* (of = ในช่วงเวลา หรือจำนวน)
+    - Ex: *the tallest **of** the three* (of = ในจำนวนสามคน)
+  - With present perfect
+    - Form: superlative + noun + I have ever + V3
+    - Ex: *It's **the best** film I **have ever seen**.* (have ever seen = ดีที่สุดเท่าที่เคยดูมา)
+  - one of the + superlative
+    - Form: one of the + superlative + plural noun
+    - Ex: *She is **one of the best players** in the team.* (players = หลัง one of the ต้องเป็นนามพหูพจน์)
+    - Ex: *She is one of the best player.* ✗ (ต้องเติม s ที่ player)
+  - Common mistake
+    - Ex: *He is tallest in the class.* ✗ (ขั้นสูงสุดต้องมี the)
+    - Ex: *She is the most kindest.* ✗ (ห้ามใช้ most กับ -est พร้อมกัน)
+- Forming comparative and superlative
+  - Changing adjectives and adverbs into the comparative and superlative
+  - Th: การเปลี่ยน adjective และ adverb ให้อยู่ในรูปขั้นกว่าและขั้นสูงสุด
+  - One syllable
+    - Form: + er / + est
+    - Ex: *tall → taller → tallest, fast → faster → fastest* (คำพยางค์เดียว เติม -er / -est)
+  - Ends in e
+    - Form: + r / + st
+    - Ex: *nice → nicer → nicest, large → larger → largest* (ลงท้าย e เติมแค่ -r / -st)
+  - Short vowel + one consonant
+    - Form: double the last letter + er / est
+    - Ex: *big → bigger → biggest, hot → hotter → hottest, thin → thinner → thinnest* (สระเสียงสั้น + พยัญชนะตัวเดียว เพิ่มตัวสะกดอีกตัว)
+    - Ex: *new → newer, slow → slower* (ลงท้าย w ไม่ต้องเพิ่มตัว)
+  - Ends in consonant + y
+    - Form: y → i + er / est
+    - Ex: *happy → happier → happiest, easy → easier → easiest, busy → busier → busiest* (เปลี่ยน y เป็น i แล้วเติม -er / -est)
+  - Two syllables or more
+    - Form: more + adjective / most + adjective
+    - Ex: *careful → more careful → most careful, expensive → more expensive → most expensive* (คำยาว ใช้ more / most)
+  - Two syllables, either way
+    - Ex: *clever → cleverer / more clever, quiet → quieter / more quiet, narrow → narrower / more narrow* (บางคำใช้ได้ทั้งสองแบบ)
+  - Adverbs ending in -ly
+    - Form: more / most + adverb
+    - Ex: *quickly → more quickly → most quickly* (กริยาวิเศษณ์ที่ลงท้าย -ly ใช้ more / most)
+    - Ex: *early → earlier → earliest* (early เป็นข้อยกเว้น เปลี่ยน y เป็น i)
+  - Irregular
+    - Use: these change completely — learn them by heart
+    - Ex: *good / well → better → best* (ดี)
+    - Ex: *bad / badly → worse → worst* (แย่)
+    - Ex: *many / much → more → most* (มาก)
+    - Ex: *little → less → least* (น้อย)
+    - Ex: *far → farther / further → farthest / furthest* (ไกล: further ใช้ได้กับความหมายว่า เพิ่มเติม ด้วย)
+  - Common mistake
+    - Ex: *gooder, badder, more good* ✗ (good / bad เป็นคำไม่ปกติ ต้องใช้ better / worse)
+    - Ex: *bigest, happyer* ✗ (ลืมกฎเพิ่มตัวสะกด และกฎเปลี่ยน y เป็น i)
+- much with comparatives
+  - Making a comparative stronger or weaker
+  - Th: การใช้ much ในขั้นกว่า
+  - A big difference
+    - Form: much / far / a lot + comparative
+    - Ex: *This car is **much faster** than that one.* (much faster = เร็วกว่ามาก)
+    - Ex: *She is **far more** experienced than me.* (far more = มีประสบการณ์มากกว่ามาก)
+    - Ex: *It's **a lot cheaper** online.* (a lot cheaper = ถูกกว่ามาก ภาษาพูด)
+  - A small difference
+    - Form: a bit / a little / slightly + comparative
+    - Ex: *I feel **a bit better** today.* (a bit better = ดีขึ้นนิดหน่อย)
+    - Ex: *Prices are **slightly higher** this year.* (slightly higher = สูงกว่าเล็กน้อย)
+  - No very before comparatives
+    - Ex: *This car is very faster.* ✗ (very ใช้กับขั้นปกติเท่านั้น)
+    - Ex: *This car is **much faster**.* ✓ (much = ใช้เน้นขั้นกว่าแทน very)
+    - Ex: *This car is **very fast**.* ✓ (very = ใช้กับขั้นปกติได้)
+  - much more / many more + noun
+    - Form: much more + uncountable noun / many more + plural noun
+    - Ex: *We need **much more** time.* (much more = เวลามากขึ้นอีกมาก นามนับไม่ได้)
+    - Ex: *We need **many more** chairs.* (many more = เก้าอี้อีกหลายตัว นามนับได้)
+  - Superlatives use by far
+    - Ex: *She is **by far the best** player.* (by far = ดีที่สุดแบบทิ้งห่าง)
+- the with comparatives
+  - Special patterns where the comes before a comparative
+  - Th: การใช้ the ในขั้นกว่า
+  - The more ..., the more ...
+    - Form: The + comparative + S + V, the + comparative + S + V
+    - Use: when one thing changes, another changes with it
+    - Ex: ***The more** you practise, **the better** you get.* (ยิ่งฝึกมาก ยิ่งเก่งขึ้น)
+    - Ex: ***The older** he gets, **the wiser** he becomes.* (ยิ่งแก่ ยิ่งฉลาด)
+    - Ex: ***The sooner**, **the better**.* (ยิ่งเร็วยิ่งดี รูปย่อที่ใช้บ่อย)
+    - Ex: *More you practise, better you get.* ✗ (ต้องมี the ทั้งสองส่วน)
+  - the + comparative + of the two
+    - Use: choosing one of exactly two — use the comparative, not the superlative
+    - Ex: *Tom is **the taller of the two** boys.* (the taller = มีแค่สองคน ใช้ขั้นกว่ากับ the)
+    - Ex: *Tom is the tallest of the two boys.* ✗ (มีแค่สองคน ใช้ขั้นสูงสุดไม่ได้)
+  - all the + comparative
+    - Ex: *I like him **all the more** for his honesty.* (all the more = ยิ่งชอบมากขึ้นไปอีก)

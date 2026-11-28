@@ -131,6 +131,7 @@ results use the same links.
 | 17 | Active and Passive voice | Draft |
 | 18 | If-Clause (Conditional sentence) | Draft |
 | 19 | Wish | Draft |
+| 20 | Comparison | Draft |
 
 ## Roadmap
 
