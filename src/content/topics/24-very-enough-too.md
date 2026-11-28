@@ -1,0 +1,120 @@
+---
+title: Very, enough, too
+order: 24
+description: How to use very, too, and enough — positions, patterns, and how they differ
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Very, enough, too
+
+- What is it
+  - Three words that show degree — how much of a quality something has
+  - Th: คำบอกระดับ very (มาก), too (เกินไป), enough (พอ)
+  - Use: they are adverbs of degree (see Adverb)
+  - Quick meaning
+    - very
+      - Use: a lot — neutral, no problem
+      - Ex: *The bag is **very** heavy.* (very = หนักมาก แต่ยังถือได้)
+    - too
+      - Use: more than you want — there is a problem
+      - Ex: *The bag is **too** heavy.* (too = หนักเกินไป จนถือไม่ไหว)
+    - enough
+      - Use: the right amount — as much as you need
+      - Ex: *I am strong **enough** to carry it.* (enough = แข็งแรงพอที่จะถือ)
+- Very
+  - Makes an adjective or adverb stronger
+  - Th: มาก
+  - Form: very + adjective / adverb
+  - Ex: *It's **very** cold today.* (very cold = หนาวมาก)
+  - Ex: *She speaks **very** quickly.* (very quickly = พูดเร็วมาก ขยายกริยาวิเศษณ์)
+  - not very
+    - Use: a polite way to say "a little" or the opposite
+    - Ex: *The film was**n't very** good.* (not very good = ไม่ค่อยดี สุภาพกว่าพูดว่า bad)
+  - very much with verbs
+    - Form: verb + object + very much
+    - Ex: *I like it **very much**.* (very much = ขยายกริยา like ต้องใช้ very much ไม่ใช่ very)
+    - Ex: *I very like it.* ✗ (very ขยายกริยาโดยตรงไม่ได้)
+    - Ex: *Thank you **very much**.* (very much = ขอบคุณมาก)
+  - No very with comparatives
+    - Ex: *This is very better.* ✗ (ขั้นกว่าใช้ much / far แทน very ดูหัวข้อ Comparison)
+    - Ex: *This is **much** better.* ✓ (much = เน้นขั้นกว่า)
+  - No very with strong adjectives
+    - Use: strong adjectives already mean "very" — use absolutely / really instead
+    - Ex: *freezing, boiling, starving, amazing, terrible, huge* (คุณศัพท์ที่มีความหมายว่ามากอยู่แล้ว)
+    - Ex: *It's very freezing.* ✗ (freezing = หนาวมากอยู่แล้ว)
+    - Ex: *It's **absolutely** freezing.* ✓ (absolutely = ใช้กับคุณศัพท์ที่มีความหมายเข้มข้น)
+  - the very + superlative / noun
+    - Ex: *This is **the very best** pizza.* (the very best = ดีที่สุดจริงๆ เน้นขั้นสูงสุด)
+    - Ex: *He left at **the very** end.* (the very end = ตอนท้ายสุดจริงๆ)
+- Too
+  - More than is good, needed, or possible — usually a problem
+  - Th: เกินไป (มีความหมายเชิงลบ)
+  - Form: too + adjective / adverb
+  - Ex: *This coffee is **too** hot.* (too hot = ร้อนเกินไป ดื่มไม่ได้)
+  - Ex: *You're driving **too** fast.* (too fast = ขับเร็วเกินไป อันตราย)
+  - too ... to
+    - Form: too + adjective + to + V1
+    - Use: so much that you cannot do something
+    - Ex: *He is **too** young **to** drive.* (too young to drive = อายุน้อยเกินกว่าจะขับรถได้ หมายความว่าขับไม่ได้)
+    - Ex: *It's **too** cold **to** swim.* (too cold to swim = หนาวเกินกว่าจะว่ายน้ำ)
+  - too ... for + person + to
+    - Form: too + adjective + for + person + to + V1
+    - Ex: *This box is **too** heavy **for me to** lift.* (for me = บอกว่าใครทำไม่ได้)
+    - Ex: *The question was **too** hard **for** the students.* (for the students = ไม่ต้องมี to ก็ได้)
+  - No object at the end
+    - Ex: *This box is too heavy for me to lift it.* ✗ (ห้ามใส่ it ซ้ำ เพราะ this box คือกรรมอยู่แล้ว)
+  - too much / too many
+    - Form: too much + uncountable noun / too many + plural noun
+    - Ex: *There is **too much** sugar in this tea.* (too much = น้ำตาลมากเกินไป นามนับไม่ได้)
+    - Ex: *There are **too many** people here.* (too many = คนมากเกินไป นามนับได้)
+    - Ex: *You talk **too much**.* (too much = หลังกริยา พูดมากเกินไป)
+  - too = also
+    - Use: at the end of a sentence, too means "also" (see Short response)
+    - Ex: *I like it **too**.* (too = ด้วย เหมือนกัน คนละความหมายกับ เกินไป)
+  - Common mistake
+    - Ex: *This shirt is too beautiful!* ✗ (too มีความหมายลบ ถ้าชมให้ใช้ very / so)
+    - Ex: *This shirt is **very** beautiful!* ✓ (very = ชมว่าสวยมาก)
+    - Ex: *He is too much young.* ✗ (หน้าคุณศัพท์ใช้ too ตัวเดียว)
+- Enough
+  - As much as is needed — the right amount
+  - Th: พอ, เพียงพอ
+  - After adjectives and adverbs
+    - Form: adjective / adverb + enough
+    - Ex: *She is old **enough** to vote.* (old enough = อายุถึงพอที่จะเลือกตั้งได้)
+    - Ex: *He didn't run fast **enough**.* (fast enough = วิ่งเร็วไม่พอ)
+    - Ex: *She is enough old to vote.* ✗ (enough ขยายคุณศัพท์ต้องวางข้างหลัง)
+  - Before nouns
+    - Form: enough + noun
+    - Ex: *We have **enough** time.* (enough time = มีเวลาพอ)
+    - Ex: *There are**n't enough** chairs.* (not enough chairs = เก้าอี้ไม่พอ)
+    - Ex: *We have time enough.* ✗ (ขยายคำนามต้องวาง enough ไว้ข้างหน้า)
+  - enough ... to
+    - Form: adjective + enough + to + V1 / enough + noun + to + V1
+    - Ex: *He is tall **enough to** reach the shelf.* (tall enough to reach = สูงพอที่จะเอื้อมถึง)
+    - Ex: *I have **enough** money **to** buy it.* (enough money to buy = มีเงินพอที่จะซื้อ)
+  - enough ... for + person + to
+    - Form: adjective + enough + for + person + to + V1
+    - Ex: *The water is warm **enough for us to** swim.* (for us = พวกเราว่ายได้)
+  - not ... enough
+    - Use: = too, from the other side
+    - Ex: *He is**n't** old **enough** to drive.* (not old enough = อายุไม่ถึง = too young)
+  - Alone, as a pronoun
+    - Ex: *Do you want more? — No, I've had **enough**.* (enough = พอแล้ว ใช้เดี่ยวๆ ได้)
+- Compare
+  - very vs too
+    - Ex: *It's **very** expensive, but I'll buy it.* (very = แพงมาก แต่ยังซื้อได้)
+    - Ex: *It's **too** expensive. I can't buy it.* (too = แพงเกินไป ซื้อไม่ได้)
+  - too vs enough
+    - Use: too + adjective = not + opposite adjective + enough
+    - Ex: *He is **too** short to play basketball.* (too short = เตี้ยเกินไป)
+    - Ex: *He is**n't** tall **enough** to play basketball.* (not tall enough = สูงไม่พอ ความหมายเดียวกัน)
+  - Position
+    - Form: very / too + adjective
+    - Form: adjective + enough / enough + noun
+  - Rewriting sentences
+    - Use: too ... to, not ... enough, and so ... that can say the same thing (see So ... that, such ... that)
+    - Ex: *He is **too** weak **to** lift it.* (too ... to = อ่อนแอเกินกว่าจะยก)
+    - Ex: *He is**n't** strong **enough to** lift it.* (not ... enough to = แข็งแรงไม่พอที่จะยก)
+    - Ex: *He is **so** weak **that** he can't lift it.* (so ... that = อ่อนแอมากจนยกไม่ได้)
