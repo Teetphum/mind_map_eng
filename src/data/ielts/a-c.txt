@@ -1,0 +1,136 @@
+# word | part of speech | Thai meaning | IPA (British) | Thai pronunciation | example sentence
+# One word per line. Lines starting with # and blank lines are ignored.
+
+abandon | v. | ละทิ้ง, เลิกล้ม | əˈbandən | อะ-แบน-เดิ่น | Many farmers abandoned their land during the drought.
+abolish | v. | ยกเลิก (กฎหมาย, ระบบ) | əˈbɒlɪʃ | อะ-บอล-ลิช | The government plans to abolish tuition fees.
+absorb | v. | ดูดซับ | əbˈzɔːb | เอิบ-ซอร์บ | Trees absorb carbon dioxide from the air.
+abstract | adj. | เป็นนามธรรม | ˈabstrakt | แอบ-สแตร็กท์ | Young children find abstract ideas difficult to understand.
+abundant | adj. | อุดมสมบูรณ์, มีมาก | əˈbʌndənt | อะ-บัน-เดิ่นท์ | The region has abundant natural resources.
+academic | adj. | เกี่ยวกับวิชาการ | ˌakəˈdemɪk | แอค-คะ-เด็ม-มิค | She has an excellent academic record.
+accelerate | v. | เร่ง, เพิ่มความเร็ว | əkˈseləreɪt | เอิค-เซล-เลอะ-เรท | Climate change is accelerating the melting of glaciers.
+accommodate | v. | รองรับ, จัดที่พักให้ | əˈkɒmədeɪt | อะ-คอม-มะ-เดท | The new stadium can accommodate 60,000 people.
+accompany | v. | ไปด้วย, มาพร้อมกับ | əˈkʌmpəni | อะ-คัม-พะ-นี | Children must be accompanied by an adult.
+accumulate | v. | สะสม | əˈkjuːmjəleɪt | อะ-คิว-เมียว-เลท | Plastic waste accumulates in the oceans.
+accurate | adj. | แม่นยำ, ถูกต้อง | ˈakjərət | แอค-เคียว-เริท | Weather forecasts are becoming more accurate.
+acknowledge | v. | ยอมรับ | əkˈnɒlɪdʒ | เอิค-นอล-ลิจ | The report acknowledges that mistakes were made.
+acquire | v. | ได้มา, ได้รับ | əˈkwaɪə | อะ-ไคว-เออะ | Children acquire language skills very quickly.
+adapt | v. | ปรับตัว | əˈdapt | อะ-แดพท์ | Animals must adapt to changes in their environment.
+adequate | adj. | เพียงพอ | ˈadɪkwət | แอด-ดิ-ควิท | Many schools lack adequate funding.
+adjacent | adj. | ติดกัน, ใกล้เคียง | əˈdʒeɪsnt | อะ-เจ-เซิ่นท์ | The hotel is adjacent to the train station.
+administer | v. | บริหาร, ดำเนินการ | ədˈmɪnɪstə | เอิด-มิน-นิส-เตอะ | The test is administered by trained examiners.
+adolescent | n. | วัยรุ่น | ˌadəˈlesnt | แอด-ดะ-เลส-เซิ่นท์ | Adolescents need about nine hours of sleep a night.
+adverse | adj. | ที่เป็นผลเสีย | ˈadvɜːs | แอด-เวิร์ส | The new drug has few adverse effects.
+advocate | v. | สนับสนุน, เรียกร้อง | ˈadvəkeɪt | แอด-วะ-เคท | Many doctors advocate a ban on junk food advertising.
+affluent | adj. | มั่งคั่ง, ร่ำรวย | ˈafluənt | แอฟ-ฟลู-เอิ่นท์ | Affluent countries produce more waste per person.
+aggravate | v. | ทำให้แย่ลง | ˈaɡrəveɪt | แอก-กระ-เวท | Air pollution can aggravate asthma.
+agriculture | n. | เกษตรกรรม | ˈaɡrɪkʌltʃə | แอก-กริ-คัล-เชอะ | Agriculture uses about 70% of the world's fresh water.
+allocate | v. | จัดสรร | ˈaləkeɪt | แอล-ละ-เคท | The city allocated more money to public transport.
+alleviate | v. | บรรเทา | əˈliːvieɪt | อะ-ลี-วี-เอท | New roads could alleviate traffic congestion.
+alter | v. | เปลี่ยนแปลง | ˈɔːltə | ออล-เทอะ | The internet has altered the way we communicate.
+alternative | n. | ทางเลือก | ɔːlˈtɜːnətɪv | ออล-เทอร์-นะ-ทิฟ | Solar power is a clean alternative to coal.
+ambiguous | adj. | กำกวม, คลุมเครือ | amˈbɪɡjuəs | แอม-บิก-กิว-เอิส | The question was ambiguous, so students answered it differently.
+ambitious | adj. | ทะเยอทะยาน | amˈbɪʃəs | แอม-บิช-เชิส | The city has an ambitious plan to plant a million trees.
+amend | v. | แก้ไข (กฎหมาย, เอกสาร) | əˈmend | อะ-เม็นด์ | The law was amended to protect workers' rights.
+analyse | v. | วิเคราะห์ | ˈanəlaɪz | แอน-นะ-ลายซ์ | Researchers analysed data from 2,000 patients.
+anticipate | v. | คาดการณ์ | anˈtɪsɪpeɪt | แอน-ทิส-ซิ-เพท | We anticipate a rise in student numbers next year.
+apparent | adj. | ชัดเจน, เห็นได้ชัด | əˈparənt | อะ-แพ-เริ่นท์ | It soon became apparent that the plan would fail.
+appreciate | v. | เห็นคุณค่า, ซาบซึ้ง | əˈpriːʃieɪt | อะ-พรี-ชี-เอท | People often appreciate nature more as they get older.
+approach | n. | วิธีการ, แนวทาง | əˈprəʊtʃ | อะ-โพรช | We need a new approach to reducing crime.
+appropriate | adj. | เหมาะสม | əˈprəʊpriət | อะ-โพร-พรี-เอิท | Jeans are not appropriate for a job interview.
+approximately | adv. | ประมาณ | əˈprɒksɪmətli | อะ-พรอค-ซิ-เมิท-ลี | Approximately half of the students live on campus.
+arbitrary | adj. | ตามอำเภอใจ | ˈɑːbɪtrəri | อา-บิ-เทรอะ-รี | The decision seemed arbitrary and unfair.
+aspect | n. | แง่มุม, ด้าน | ˈaspekt | แอส-เป็คท์ | Technology affects every aspect of modern life.
+assess | v. | ประเมิน | əˈses | อะ-เซส | Students are assessed on their coursework and exams.
+assign | v. | มอบหมาย | əˈsaɪn | อะ-ไซน์ | Each student was assigned a research topic.
+assume | v. | สันนิษฐาน, ทึกทักเอา | əˈsjuːm | อะ-ซูม | Many people assume that older workers are less productive.
+attain | v. | บรรลุ, ได้รับ | əˈteɪn | อะ-เทน | Few students attain a perfect score.
+attribute | v. | ถือว่าเป็นผลมาจาก | əˈtrɪbjuːt | อะ-ทริบ-บิวท์ | She attributes her success to hard work.
+authentic | adj. | แท้, ของจริง | ɔːˈθentɪk | ออ-เธ็น-ทิค | Tourists want an authentic local experience.
+authority | n. | ผู้มีอำนาจ, หน่วยงานรัฐ | ɔːˈθɒrəti | ออ-ธอ-เระ-ที | Local authorities are responsible for waste collection.
+available | adj. | ที่มีให้ใช้, หาได้ | əˈveɪləbl | อะ-เว-ละ-เบิ้ล | Free healthcare is available to all citizens.
+aware | adj. | ตระหนัก, รับรู้ | əˈweə | อะ-แวร์ | Most people are aware of the dangers of smoking.
+awareness | n. | ความตระหนัก | əˈweənəs | อะ-แวร์-เนิส | The campaign aims to raise awareness of mental health.
+
+ban | v. | ห้าม | ban | แบน | Smoking is banned in all public buildings.
+bankrupt | adj. | ล้มละลาย | ˈbaŋkrʌpt | แบงค์-ครัพท์ | The company went bankrupt after the financial crisis.
+barrier | n. | อุปสรรค, สิ่งกีดขวาง | ˈbariə | แบ-รี-เออะ | Language can be a barrier to finding work abroad.
+behaviour | n. | พฤติกรรม | bɪˈheɪvjə | บิ-เฮ-เวีย | Advertising can influence children's behaviour.
+benchmark | n. | เกณฑ์มาตรฐาน | ˈbentʃmɑːk | เบ็นช์-มาร์ค | The results set a new benchmark for the industry.
+beneficial | adj. | เป็นประโยชน์ | ˌbenɪˈfɪʃl | เบ็น-นิ-ฟิช-เชิ่ล | Regular exercise is beneficial to health.
+bias | n. | อคติ, ความลำเอียง | ˈbaɪəs | ไบ-เอิส | The study was criticised for gender bias.
+bilingual | adj. | ที่ใช้ได้สองภาษา | baɪˈlɪŋɡwəl | ไบ-ลิง-เกวิ่ล | Bilingual children often find it easier to learn a third language.
+biodiversity | n. | ความหลากหลายทางชีวภาพ | ˌbaɪəʊdaɪˈvɜːsəti | ไบ-โอ-ได-เวอร์-ซะ-ที | Rainforests have the highest biodiversity on Earth.
+blend | v. | ผสม, กลมกลืน | blend | เบล็นด์ | The new building blends well with its surroundings.
+bond | n. | ความผูกพัน | bɒnd | บอนด์ | There is a strong bond between mother and child.
+boom | n. | การเติบโตอย่างรวดเร็ว | buːm | บูม | The country experienced an economic boom in the 1990s.
+boost | v. | เพิ่ม, กระตุ้น | buːst | บูสท์ | The festival boosted tourism in the town.
+boundary | n. | ขอบเขต, เส้นแบ่ง | ˈbaʊndri | บาวน์-ดรี | The river forms a natural boundary between the two countries.
+breakthrough | n. | ความก้าวหน้าครั้งสำคัญ | ˈbreɪkθruː | เบรค-ธรู | Scientists have made a breakthrough in cancer research.
+brief | adj. | สั้น, กระชับ | briːf | บรีฟ | Please give a brief summary of the main points.
+budget | n. | งบประมาณ | ˈbʌdʒɪt | บัด-จิท | The education budget was cut by 10%.
+bulk | n. | ส่วนใหญ่ | bʌlk | บัลค์ | The bulk of the work is done by volunteers.
+bureaucracy | n. | ระบบราชการ, ขั้นตอนที่ยุ่งยาก | bjʊəˈrɒkrəsi | บิว-รอค-คระ-ซี | Small businesses complain about too much bureaucracy.
+burden | n. | ภาระ | ˈbɜːdn | เบอร์-เดิ่น | An ageing population puts a burden on the health system.
+
+calculate | v. | คำนวณ | ˈkalkjuleɪt | แคล-เคียว-เลท | It is difficult to calculate the true cost of pollution.
+capable | adj. | มีความสามารถ | ˈkeɪpəbl | เค-พะ-เบิ้ล | Most teenagers are capable of making their own decisions.
+capacity | n. | ความจุ, ขีดความสามารถ | kəˈpasəti | เคอะ-แพส-ซะ-ที | The hospital is already working at full capacity.
+catastrophe | n. | หายนะ | kəˈtastrəfi | เคอะ-แทส-เตรอะ-ฟี | Rising sea levels could be a catastrophe for coastal cities.
+cease | v. | หยุด, ยุติ | siːs | ซีส | The factory ceased production in 2019.
+challenge | n. | ความท้าทาย | ˈtʃalɪndʒ | แชล-ลินจ์ | Finding affordable housing is a major challenge for young people.
+characteristic | n. | ลักษณะเฉพาะ | ˌkarəktəˈrɪstɪk | แค-เริค-เทอะ-ริส-ติค | Patience is an important characteristic of a good teacher.
+circumstance | n. | สถานการณ์, สภาพแวดล้อม | ˈsɜːkəmstəns | เซอร์-เคิม-สแตนซ์ | Under no circumstances should you share your password.
+cite | v. | อ้างอิง, ยกตัวอย่าง | saɪt | ไซท์ | The author cites several studies to support her argument.
+civil | adj. | เกี่ยวกับพลเมือง, ทางแพ่ง | ˈsɪvl | ซิ-เวิ่ล | Civil rights must be protected by law.
+clarify | v. | ทำให้ชัดเจน | ˈklarəfaɪ | แคล-ระ-ฟาย | Could you clarify what you mean by "success"?
+coherent | adj. | สอดคล้อง, เป็นเหตุเป็นผล | kəʊˈhɪərənt | โค-เฮีย-เริ่นท์ | A good essay presents a coherent argument.
+coincide | v. | เกิดขึ้นพร้อมกัน | ˌkəʊɪnˈsaɪd | โค-อิน-ไซด์ | The festival coincides with the school holidays.
+collaborate | v. | ร่วมมือกัน | kəˈlabəreɪt | เคอะ-แลบ-บะ-เรท | Scientists from ten countries collaborated on the project.
+collapse | v. | พังทลาย, ล่มสลาย | kəˈlaps | เคอะ-แลพส์ | Several buildings collapsed during the earthquake.
+commence | v. | เริ่มต้น | kəˈmens | เคอะ-เม็นซ์ | The course will commence in September.
+commodity | n. | สินค้าโภคภัณฑ์ | kəˈmɒdəti | เคอะ-มอด-ดะ-ที | Water is becoming a valuable commodity.
+compatible | adj. | เข้ากันได้ | kəmˈpatəbl | เคิม-แพท-ทะ-เบิ้ล | The software is not compatible with older computers.
+compensate | v. | ชดเชย | ˈkɒmpenseɪt | คอม-เพ็น-เซท | Nothing can compensate for the loss of a family member.
+competent | adj. | มีความสามารถ, เชี่ยวชาญพอ | ˈkɒmpɪtənt | คอม-พิ-เทิ่นท์ | We need competent staff to run the new system.
+compile | v. | รวบรวม | kəmˈpaɪl | เคิม-ไพล์ | The data was compiled from hospital records.
+complement | v. | เสริมกัน | ˈkɒmplɪment | คอม-พลิ-เม็นท์ | Online lessons complement classroom teaching.
+complex | adj. | ซับซ้อน | ˈkɒmpleks | คอม-เพล็กซ์ | Climate change is a complex problem with no simple solution.
+comply | v. | ปฏิบัติตาม | kəmˈplaɪ | เคิม-พลาย | All factories must comply with safety regulations.
+component | n. | ส่วนประกอบ | kəmˈpəʊnənt | เคิม-โพ-เนิ่นท์ | Exercise is a key component of a healthy lifestyle.
+comprehensive | adj. | ครอบคลุม, ละเอียดถี่ถ้วน | ˌkɒmprɪˈhensɪv | คอม-พริ-เฮ็น-ซิฟ | The book gives a comprehensive history of the city.
+comprise | v. | ประกอบด้วย | kəmˈpraɪz | เคิม-พรายซ์ | The class comprises students from twelve countries.
+compulsory | adj. | ภาคบังคับ | kəmˈpʌlsəri | เคิม-พัล-เซอะ-รี | Education is compulsory until the age of sixteen.
+concentrate | v. | ตั้งใจ, มีสมาธิ | ˈkɒnsntreɪt | คอน-เซิน-เทรท | It is hard to concentrate in a noisy office.
+concept | n. | แนวคิด | ˈkɒnsept | คอน-เซ็พท์ | The concept of working from home is not new.
+concise | adj. | กระชับ, สั้นได้ใจความ | kənˈsaɪs | เคิน-ไซส์ | Your answer should be clear and concise.
+conclude | v. | สรุป | kənˈkluːd | เคิน-คลูด | The study concluded that sleep improves memory.
+concrete | adj. | เป็นรูปธรรม, ชัดเจน | ˈkɒŋkriːt | คอง-ครีท | We need concrete evidence before we can act.
+conduct | v. | ดำเนินการ, ทำ (การวิจัย) | kənˈdʌkt | เคิน-ดัคท์ | The survey was conducted in five cities.
+confine | v. | จำกัด, กักขัง | kənˈfaɪn | เคิน-ไฟน์ | The problem is not confined to big cities.
+conflict | n. | ความขัดแย้ง | ˈkɒnflɪkt | คอน-ฟลิคท์ | The conflict between the two groups lasted for years.
+conform | v. | ทำตาม, ปฏิบัติตาม (กฎ, ค่านิยม) | kənˈfɔːm | เคิน-ฟอร์ม | Teenagers often feel pressure to conform.
+consensus | n. | ความเห็นพ้อง, ฉันทามติ | kənˈsensəs | เคิน-เซ็น-เซิส | There is a scientific consensus that the climate is warming.
+consequence | n. | ผลที่ตามมา | ˈkɒnsɪkwəns | คอน-ซิ-เควินซ์ | Deforestation has serious consequences for wildlife.
+conserve | v. | อนุรักษ์, ประหยัด | kənˈsɜːv | เคิน-เซิร์ฟ | We must conserve water during the dry season.
+considerable | adj. | มาก, มากพอสมควร | kənˈsɪdərəbl | เคิน-ซิด-เดอะ-ระ-เบิ้ล | The project cost a considerable amount of money.
+consistent | adj. | สม่ำเสมอ, สอดคล้อง | kənˈsɪstənt | เคิน-ซิส-เทิ่นท์ | The results are consistent with earlier research.
+constitute | v. | ประกอบเป็น, ถือเป็น | ˈkɒnstɪtjuːt | คอน-สติ-ทิวท์ | Women constitute about half of the workforce.
+constraint | n. | ข้อจำกัด | kənˈstreɪnt | เคิน-สเตรนท์ | Time constraints mean we cannot interview everyone.
+consume | v. | บริโภค, ใช้ | kənˈsjuːm | เคิน-ซูม | Rich countries consume most of the world's energy.
+contemporary | adj. | ร่วมสมัย | kənˈtemprəri | เคิน-เท็ม-เพรอะ-รี | The museum is famous for its contemporary art.
+context | n. | บริบท | ˈkɒntekst | คอน-เท็กซ์ท์ | You can often guess a word's meaning from its context.
+contradict | v. | ขัดแย้ง, แย้ง | ˌkɒntrəˈdɪkt | คอน-ทระ-ดิคท์ | The new evidence contradicts the original theory.
+contribute | v. | มีส่วนช่วย, บริจาค | kənˈtrɪbjuːt | เคิน-ทริบ-บิวท์ | Cars contribute to air pollution in cities.
+controversial | adj. | เป็นที่ถกเถียง | ˌkɒntrəˈvɜːʃl | คอน-ทระ-เวอร์-เชิ่ล | Animal testing remains a controversial issue.
+convention | n. | ธรรมเนียม, การประชุมใหญ่ | kənˈvenʃn | เคิน-เว็น-ชั่น | By convention, the bride wears white.
+convert | v. | เปลี่ยน, แปลง | kənˈvɜːt | เคิน-เวิร์ท | The old factory was converted into flats.
+convince | v. | ทำให้เชื่อ, โน้มน้าว | kənˈvɪns | เคิน-วินซ์ | It is hard to convince people to change their habits.
+cooperate | v. | ร่วมมือ | kəʊˈɒpəreɪt | โค-ออพ-เพอะ-เรท | Countries must cooperate to fight climate change.
+coordinate | v. | ประสานงาน | kəʊˈɔːdɪneɪt | โค-ออร์-ดิ-เนท | A manager coordinates the work of the whole team.
+core | adj. | หลัก, แก่น | kɔː | คอร์ | Maths and English are core subjects in most schools.
+correspond | v. | สอดคล้อง, ตรงกัน | ˌkɒrəˈspɒnd | คอ-ระ-สปอนด์ | The figures correspond to those in last year's report.
+corruption | n. | การทุจริต, คอร์รัปชัน | kəˈrʌpʃn | เคอะ-รัพ-ชั่น | Corruption slows down economic development.
+criteria | n. | เกณฑ์ (พหูพจน์ของ criterion) | kraɪˈtɪəriə | ไคร-เทีย-รี-เออะ | Students are selected according to strict criteria.
+crucial | adj. | สำคัญมาก | ˈkruːʃl | ครู-เชิ่ล | Early diagnosis is crucial for successful treatment.
+cultivate | v. | เพาะปลูก, บ่มเพาะ | ˈkʌltɪveɪt | คัล-ทิ-เวท | Rice has been cultivated in Asia for thousands of years.
+curriculum | n. | หลักสูตร | kəˈrɪkjələm | เคอะ-ริค-เคียว-เลิ่ม | Coding is now part of the school curriculum.

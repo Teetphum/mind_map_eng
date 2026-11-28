@@ -1,0 +1,107 @@
+---
+/**
+ * Search-style text box for filtering a list on the page. "/" focuses it.
+ * The page listens for `input` events on `#id` and does the filtering.
+ */
+interface Props {
+  id: string;
+  label: string;
+  placeholder: string;
+}
+
+const { id, label, placeholder } = Astro.props;
+---
+
+<div class="field" data-filter-field>
+  <label class="visually-hidden" for={id}>{label}</label>
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle>
+    <path d="m20 20-3.5-3.5"></path>
+  </svg>
+  <input
+    id={id}
+    type="search"
+    autocomplete="off"
+    spellcheck="false"
+    enterkeyhint="search"
+    placeholder={placeholder}
+  />
+  <kbd aria-hidden="true">/</kbd>
+</div>
+
+<script>
+  // "/" jumps to the filter, as it does for the search on the other pages
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    const target = e.target as HTMLElement;
+    if (target.closest('input, textarea, [contenteditable], dialog[open]')) return;
+    const input = document.querySelector<HTMLInputElement>('[data-filter-field] input');
+    if (!input) return;
+    e.preventDefault();
+    input.focus();
+    input.select();
+  });
+</script>
+
+<style>
+  .field {
+    position: relative;
+    flex: 1 1 18rem;
+    max-width: 26rem;
+  }
+
+  .icon {
+    position: absolute;
+    top: 50%;
+    left: 0.85rem;
+    width: 1.05rem;
+    height: 1.05rem;
+    translate: 0 -50%;
+    fill: none;
+    stroke: var(--muted);
+    stroke-width: 2;
+    stroke-linecap: round;
+    pointer-events: none;
+  }
+
+  input {
+    width: 100%;
+    height: 2.5rem;
+    padding: 0 2.5rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+    font-size: 0.95rem;
+  }
+
+  input::placeholder {
+    color: var(--muted);
+  }
+
+  input:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 1px;
+  }
+
+  kbd {
+    position: absolute;
+    top: 50%;
+    right: 0.75rem;
+    translate: 0 -50%;
+    padding: 0 0.4rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    pointer-events: none;
+  }
+
+  input:focus ~ kbd,
+  input:not(:placeholder-shown) ~ kbd {
+    display: none;
+  }
+</style>

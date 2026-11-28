@@ -44,10 +44,15 @@ src/
     index.astro        # topic list
     topics/[slug].astro
     verbs.astro        # V1 / V2 / V3 irregular verb table (data: src/data/verbs.ts)
+    ielts.astro        # IELTS word list + guess-the-meaning quiz (data: src/data/ielts/)
     search-index.json.ts # build-time search index (every node of every map)
   data/verbs.ts        # irregular verbs (V1, V2, V3, Thai); pattern is computed
+  data/ielts/*.txt     # IELTS words: word | pos | Thai | IPA | Thai pronunciation | example
+  data/ielts.ts        # parses the .txt files (bad line or duplicate word = build error)
   components/
     BackLink.astro     # "All topics" pill
+    FilterField.astro  # filter box for list pages ("/" focuses it)
+    FilterChips.astro  # one-of-many filter buttons (fires `chipchange`)
     MindMap.astro      # map + toolbar + reveal-a-node
     Search.astro       # Fuse.js search box (home: all maps, topic: this map first)
     ThemeToggle.astro

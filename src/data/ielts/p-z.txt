@@ -1,0 +1,190 @@
+# word | part of speech | Thai meaning | IPA (British) | Thai pronunciation | example sentence
+
+paradigm | n. | กระบวนทัศน์, แบบแผน | ˈparədaɪm | แพ-ระ-ไดม์ | The discovery led to a paradigm shift in physics.
+parallel | adj. | ขนาน, คู่ขนาน | ˈparəlel | แพ-ระ-เล็ล | The road runs parallel to the river.
+parameter | n. | ตัวแปรกำหนด, ขอบเขต | pəˈramɪtə | เพอะ-แรม-มิ-เทอะ | We must work within the parameters of the budget.
+participate | v. | มีส่วนร่วม | pɑːˈtɪsɪpeɪt | พา-ทิส-ซิ-เพท | All students are encouraged to participate in sports.
+perceive | v. | รับรู้, มองว่า | pəˈsiːv | เพอะ-ซีฟ | Teaching is perceived as a low-paid job.
+percentage | n. | ร้อยละ, เปอร์เซ็นต์ | pəˈsentɪdʒ | เพอะ-เซ็น-ทิจ | A large percentage of the population lives in cities.
+perpetual | adj. | ต่อเนื่องไม่สิ้นสุด | pəˈpetʃuəl | เพอะ-เพ็ท-ชู-เอิ่ล | They live in perpetual fear of another flood.
+persist | v. | ยืนกราน, คงอยู่ต่อไป | pəˈsɪst | เพอะ-ซิสท์ | If the symptoms persist, see a doctor.
+perspective | n. | มุมมอง | pəˈspektɪv | เพอะ-สเป็ค-ทิฟ | Travel gives you a new perspective on your own country.
+phase | n. | ระยะ, ขั้นตอน | feɪz | เฟซ | The first phase of the project is now complete.
+phenomenon | n. | ปรากฏการณ์ | fəˈnɒmɪnən | เฟอะ-นอม-มิ-เนิ่น | Global warming is a worldwide phenomenon.
+philosophy | n. | ปรัชญา | fəˈlɒsəfi | เฟอะ-ลอส-เซอะ-ฟี | The company's philosophy is to put customers first.
+policy | n. | นโยบาย | ˈpɒləsi | พอล-ละ-ซี | The government has changed its policy on immigration.
+pollution | n. | มลพิษ | pəˈluːʃn | เพอะ-ลู-ชั่น | Air pollution is a serious problem in many cities.
+portion | n. | ส่วน, สัดส่วน | ˈpɔːʃn | พอร์-ชั่น | A large portion of the budget is spent on defence.
+pose | v. | ก่อให้เกิด (ปัญหา, ภัย) | pəʊz | โพซ | Rising sea levels pose a threat to coastal towns.
+potential | n. | ศักยภาพ | pəˈtenʃl | เพอะ-เท็น-เชิ่ล | Every child has the potential to succeed.
+poverty | n. | ความยากจน | ˈpɒvəti | พอฟ-เวอะ-ที | Millions of people still live in poverty.
+practitioner | n. | ผู้ประกอบวิชาชีพ | prakˈtɪʃənə | แพรค-ทิช-เชอะ-เนอะ | You should see a medical practitioner about the pain.
+precede | v. | มาก่อน, นำหน้า | prɪˈsiːd | พริ-ซีด | A period of calm often precedes a storm.
+precise | adj. | แม่นยำ, ชัดเจน | prɪˈsaɪs | พริ-ไซส์ | Scientists need precise measurements.
+predict | v. | ทำนาย, คาดการณ์ | prɪˈdɪkt | พริ-ดิคท์ | It is hard to predict how the economy will change.
+predominant | adj. | เด่น, เป็นส่วนใหญ่ | prɪˈdɒmɪnənt | พริ-ดอม-มิ-เนิ่นท์ | Rice is the predominant crop in the region.
+preliminary | adj. | เบื้องต้น | prɪˈlɪmɪnəri | พริ-ลิม-มิ-เนอะ-รี | The preliminary results look positive.
+preserve | v. | รักษา, อนุรักษ์ | prɪˈzɜːv | พริ-เซิร์ฟ | We must preserve old buildings for future generations.
+presume | v. | สันนิษฐาน, คาดว่า | prɪˈzjuːm | พริ-ซูม | I presume the meeting has been cancelled.
+prevalent | adj. | แพร่หลาย | ˈprevələnt | เพร็ฟ-วะ-เลิ่นท์ | Obesity is more prevalent in rich countries.
+previous | adj. | ก่อนหน้า | ˈpriːviəs | พรี-วี-เอิส | Sales were higher than in the previous year.
+primary | adj. | หลัก, ขั้นต้น | ˈpraɪməri | ไพร-เมอะ-รี | The primary aim of the law is to protect children.
+principle | n. | หลักการ | ˈprɪnsəpl | พริน-ซะ-เพิ่ล | Equality is a basic principle of democracy.
+prior | adj. | ก่อนหน้า (prior to = ก่อน) | ˈpraɪə | ไพร-เออะ | No prior experience is needed for this job.
+priority | n. | สิ่งที่สำคัญเป็นอันดับแรก | praɪˈɒrəti | ไพร-ออ-ระ-ที | Safety is our top priority.
+proceed | v. | ดำเนินต่อไป | prəˈsiːd | เพรอะ-ซีด | The project will proceed as planned.
+productive | adj. | มีประสิทธิผล | prəˈdʌktɪv | เพรอะ-ดัค-ทิฟ | Workers are more productive when they are happy.
+proficient | adj. | ชำนาญ, เชี่ยวชาญ | prəˈfɪʃnt | เพรอะ-ฟิช-เชิ่นท์ | Applicants must be proficient in English.
+profound | adj. | ลึกซึ้ง, อย่างมาก | prəˈfaʊnd | เพรอะ-ฟาวนด์ | The internet has had a profound effect on society.
+prohibit | v. | ห้าม | prəˈhɪbɪt | เพรอะ-ฮิบ-บิท | Smoking is prohibited inside the building.
+promote | v. | ส่งเสริม, เลื่อนตำแหน่ง | prəˈməʊt | เพรอะ-โมท | The campaign promotes healthy eating.
+proportion | n. | สัดส่วน | prəˈpɔːʃn | เพรอะ-พอร์-ชั่น | A high proportion of graduates find work quickly.
+prospect | n. | โอกาส, แนวโน้ม | ˈprɒspekt | พรอส-เป็คท์ | Job prospects for engineers are good.
+prosperity | n. | ความเจริญรุ่งเรือง | prɒˈsperəti | พรอส-เป-ระ-ที | Trade brought prosperity to the region.
+protocol | n. | ระเบียบปฏิบัติ | ˈprəʊtəkɒl | โพร-เทอะ-คอล | Hospitals follow strict safety protocols.
+psychology | n. | จิตวิทยา | saɪˈkɒlədʒi | ไซ-คอล-เลอะ-จี | She is studying child psychology.
+publication | n. | สิ่งพิมพ์, การตีพิมพ์ | ˌpʌblɪˈkeɪʃn | พับ-บลิ-เค-ชั่น | The report is ready for publication.
+pursue | v. | ติดตาม, ไล่ตาม (เป้าหมาย) | pəˈsjuː | เพอะ-ซู | She wants to pursue a career in medicine.
+
+qualitative | adj. | เชิงคุณภาพ | ˈkwɒlɪtətɪv | ควอล-ลิ-เทอะ-ทิฟ | The study uses qualitative methods such as interviews.
+quantitative | adj. | เชิงปริมาณ | ˈkwɒntɪtətɪv | ควอน-ทิ-เทอะ-ทิฟ | Quantitative data can be shown in a graph.
+questionnaire | n. | แบบสอบถาม | ˌkwestʃəˈneə | เคว็ส-เชอะ-แนร์ | Over 500 people completed the questionnaire.
+quota | n. | โควตา, จำนวนที่กำหนด | ˈkwəʊtə | โคว-เทอะ | The country has a quota on fish imports.
+
+radical | adj. | รุนแรง, ถึงรากถึงโคน | ˈradɪkl | แรด-ดิ-เคิ่ล | The education system needs radical change.
+random | adj. | สุ่ม | ˈrandəm | แรน-เดิ่ม | The participants were chosen at random.
+range | n. | ช่วง, ขอบเขต | reɪndʒ | เรนจ์ | The shop sells a wide range of products.
+rapid | adj. | รวดเร็ว | ˈrapɪd | แรพ-พิด | The city has seen rapid growth in recent years.
+ratio | n. | อัตราส่วน | ˈreɪʃiəʊ | เร-ชี-โอ | The ratio of teachers to students is one to twenty.
+rational | adj. | มีเหตุผล | ˈraʃnəl | แรช-เชอะ-เนิ่ล | There must be a rational explanation for this.
+recover | v. | ฟื้นตัว | rɪˈkʌvə | ริ-คัฟ-เวอะ | The economy is slowly recovering.
+recruit | v. | รับสมัคร (พนักงาน, สมาชิก) | rɪˈkruːt | ริ-ครูท | The company plans to recruit 200 new staff.
+refine | v. | ปรับปรุง, กลั่น | rɪˈfaɪn | ริ-ฟายน์ | Oil must be refined before it can be used.
+region | n. | ภูมิภาค | ˈriːdʒən | รี-เจิ่น | The northern region is mostly farmland.
+regulate | v. | ควบคุม, กำกับดูแล | ˈreɡjuleɪt | เร็ก-กิว-เลท | The government regulates the sale of medicines.
+reinforce | v. | เสริม, ทำให้แข็งแรงขึ้น | ˌriːɪnˈfɔːs | รี-อิน-ฟอร์ส | Advertising can reinforce gender stereotypes.
+reject | v. | ปฏิเสธ | rɪˈdʒekt | ริ-เจ็คท์ | The plan was rejected by local residents.
+relevant | adj. | เกี่ยวข้อง | ˈreləvənt | เร็ล-เลอะ-เวิ่นท์ | Make sure your examples are relevant to the question.
+reluctant | adj. | ไม่เต็มใจ | rɪˈlʌktənt | ริ-ลัค-เทิ่นท์ | Many people are reluctant to change their habits.
+rely | v. | พึ่งพา | rɪˈlaɪ | ริ-ลาย | Many countries rely on imported food.
+remedy | n. | วิธีแก้, ยารักษา | ˈremədi | เร็ม-เมอะ-ดี | There is no simple remedy for unemployment.
+remote | adj. | ห่างไกล | rɪˈməʊt | ริ-โมท | Many remote villages have no electricity.
+renewable | adj. | หมุนเวียนได้, ทดแทนได้ | rɪˈnjuːəbl | ริ-นิว-เออะ-เบิ้ล | Wind and solar are renewable sources of energy.
+reside | v. | อาศัยอยู่ | rɪˈzaɪd | ริ-ไซด์ | Most of the population resides in the capital.
+resolve | v. | แก้ไข (ปัญหา), ตั้งใจ | rɪˈzɒlv | ริ-ซอลฟ์ | The two sides met to resolve the dispute.
+resource | n. | ทรัพยากร | rɪˈzɔːs | ริ-ซอร์ส | Water is a precious natural resource.
+respond | v. | ตอบสนอง | rɪˈspɒnd | ริส-ปอนด์ | The government was slow to respond to the crisis.
+restore | v. | ฟื้นฟู, บูรณะ | rɪˈstɔː | ริส-ตอร์ | The old temple has been carefully restored.
+restrict | v. | จำกัด | rɪˈstrɪkt | ริส-ทริคท์ | The city restricts the number of cars in the centre.
+retain | v. | เก็บรักษา, คงไว้ | rɪˈteɪn | ริ-เทน | Companies need good pay to retain their staff.
+reveal | v. | เปิดเผย | rɪˈviːl | ริ-วีล | The survey revealed that most people sleep too little.
+revenue | n. | รายได้ | ˈrevənjuː | เร็ฟ-เวอะ-นิว | Tourism is the island's main source of revenue.
+reverse | v. | กลับทิศ, พลิกกลับ | rɪˈvɜːs | ริ-เวิร์ส | It may be too late to reverse the damage.
+revolution | n. | การปฏิวัติ | ˌrevəˈluːʃn | เร็ฟ-เวอะ-ลู-ชั่น | The Industrial Revolution began in Britain.
+rigid | adj. | แข็ง, เคร่งครัด | ˈrɪdʒɪd | ริจ-จิด | The school has very rigid rules.
+rural | adj. | ชนบท | ˈrʊərəl | รัว-เริ่ล | Rural areas often lack good hospitals.
+
+sanitation | n. | การสุขาภิบาล | ˌsanɪˈteɪʃn | แซน-นิ-เท-ชั่น | Poor sanitation leads to the spread of disease.
+scarce | adj. | ขาดแคลน, หายาก | skeəs | สแกร์ส | Water is scarce in many parts of Africa.
+scenario | n. | สถานการณ์ (ที่อาจเกิดขึ้น) | səˈnɑːriəʊ | เซอะ-นา-รี-โอ | In the worst-case scenario, the city could flood.
+sceptical | adj. | ไม่เชื่อ, สงสัย | ˈskeptɪkl | สเก็พ-ทิ-เคิ่ล | Many scientists are sceptical about the claim.
+scheme | n. | โครงการ, แผน | skiːm | สกีม | The government launched a scheme to help first-time buyers.
+scope | n. | ขอบเขต | skəʊp | สโกพ | The question is beyond the scope of this essay.
+sector | n. | ภาคส่วน | ˈsektə | เซ็ค-เทอะ | The public sector employs a third of the workforce.
+secure | adj. | มั่นคง, ปลอดภัย | sɪˈkjʊə | ซิ-เคียวร์ | Everyone wants a secure job.
+sedentary | adj. | ที่นั่งอยู่กับที่มาก | ˈsedntri | เซ็ด-เดิ่น-ทรี | A sedentary lifestyle can lead to heart disease.
+seek | v. | แสวงหา | siːk | ซีค | Many young people seek work in the city.
+segment | n. | ส่วน, ช่วง | ˈseɡmənt | เซ็ก-เมิ่นท์ | Older people are the fastest-growing segment of the population.
+select | v. | เลือก, คัดเลือก | sɪˈlekt | ซิ-เล็คท์ | Only ten students were selected for the programme.
+sequence | n. | ลำดับ | ˈsiːkwəns | ซี-เควินซ์ | Describe the process in the correct sequence.
+severe | adj. | รุนแรง | sɪˈvɪə | ซิ-เวีย | The region suffered severe flooding.
+shift | n. | การเปลี่ยนแปลง, กะ (การทำงาน) | ʃɪft | ชิฟท์ | There has been a shift towards online shopping.
+shortage | n. | การขาดแคลน | ˈʃɔːtɪdʒ | ชอร์-ทิจ | There is a shortage of nurses in many hospitals.
+significant | adj. | สำคัญ, มีนัยสำคัญ | sɪɡˈnɪfɪkənt | ซิก-นิฟ-ฟิ-เคิ่นท์ | There was a significant increase in sales.
+simulate | v. | จำลอง | ˈsɪmjuleɪt | ซิม-มิว-เลท | Pilots train on machines that simulate real flights.
+sole | adj. | เพียงหนึ่งเดียว | səʊl | โซล | Money was not the sole reason for her decision.
+specify | v. | ระบุ | ˈspesɪfaɪ | สเป็ส-ซิ-ฟาย | The contract specifies the hours of work.
+sphere | n. | ขอบเขต, ทรงกลม | sfɪə | สเฟีย | Women are now active in every sphere of public life.
+stable | adj. | มั่นคง | ˈsteɪbl | สเต-เบิ้ล | Children need a stable home environment.
+statistic | n. | สถิติ | stəˈtɪstɪk | สเตอะ-ทิส-ติค | Statistics show that crime has fallen.
+status | n. | สถานะ | ˈsteɪtəs | สเต-เทิส | A university degree used to give people high social status.
+stereotype | n. | ภาพเหมารวม | ˈsteriətaɪp | สเต-รี-เออะ-ไทพ์ | Films often reinforce racial stereotypes.
+stimulate | v. | กระตุ้น | ˈstɪmjuleɪt | สติม-มิว-เลท | Lower interest rates stimulate economic growth.
+strategy | n. | กลยุทธ์ | ˈstratədʒi | สแตรท-เทอะ-จี | We need a long-term strategy to reduce waste.
+structure | n. | โครงสร้าง | ˈstrʌktʃə | สตรัค-เชอะ | The essay should have a clear structure.
+subsequent | adj. | ที่ตามมา | ˈsʌbsɪkwənt | ซับ-ซิ-เควิ่นท์ | The problems were solved in subsequent years.
+subsidy | n. | เงินอุดหนุน | ˈsʌbsədi | ซับ-เซอะ-ดี | Farmers receive subsidies from the government.
+substantial | adj. | มาก, จำนวนมาก | səbˈstanʃl | เซิบ-สแตน-เชิ่ล | A substantial number of people work from home.
+substitute | n. | สิ่งทดแทน | ˈsʌbstɪtjuːt | ซับ-สติ-ทิวท์ | There is no substitute for hard work.
+sufficient | adj. | เพียงพอ | səˈfɪʃnt | เซอะ-ฟิช-เชิ่นท์ | There is not sufficient evidence to prove the theory.
+superficial | adj. | ผิวเผิน | ˌsuːpəˈfɪʃl | ซู-เพอะ-ฟิช-เชิ่ล | The damage was only superficial.
+supplement | n. | อาหารเสริม, ส่วนเสริม | ˈsʌplɪmənt | ซัพ-พลิ-เมิ่นท์ | Many people take vitamin supplements.
+suppress | v. | ปราบปราม, ระงับ | səˈpres | เซอะ-เพรส | The drug suppresses the symptoms but does not cure the disease.
+survey | n. | การสำรวจ | ˈsɜːveɪ | เซอร์-เว | A recent survey found that most people support the ban.
+survive | v. | รอดชีวิต, อยู่รอด | səˈvaɪv | เซอะ-วายฟ์ | Small shops struggle to survive.
+suspend | v. | ระงับชั่วคราว, แขวน | səˈspend | เซิส-เป็นด์ | Train services were suspended because of the storm.
+sustainable | adj. | ยั่งยืน | səˈsteɪnəbl | เซิส-เต-เนอะ-เบิ้ล | We need more sustainable ways of producing food.
+symbol | n. | สัญลักษณ์ | ˈsɪmbl | ซิม-เบิ้ล | The dove is a symbol of peace.
+synthesis | n. | การสังเคราะห์ | ˈsɪnθəsɪs | ซิน-เธอะ-ซิส | The book is a synthesis of many different ideas.
+
+tackle | v. | จัดการ, รับมือ (ปัญหา) | ˈtakl | แทค-เคิ่ล | The government must tackle youth unemployment.
+target | n. | เป้าหมาย | ˈtɑːɡɪt | ทา-กิท | The country met its target for reducing emissions.
+technique | n. | เทคนิค, วิธีการ | tekˈniːk | เท็ค-นีค | Farmers are using new techniques to save water.
+temporary | adj. | ชั่วคราว | ˈtemprəri | เท็ม-เพรอะ-รี | Many young people work on temporary contracts.
+tendency | n. | แนวโน้ม | ˈtendənsi | เท็น-เดิ่น-ซี | There is a tendency for people to marry later.
+tension | n. | ความตึงเครียด | ˈtenʃn | เท็น-ชั่น | There is growing tension between the two countries.
+terminate | v. | ยุติ, สิ้นสุด | ˈtɜːmɪneɪt | เทอร์-มิ-เนท | His contract was terminated after six months.
+theory | n. | ทฤษฎี | ˈθɪəri | เธีย-รี | Darwin developed the theory of evolution.
+thereby | adv. | ด้วยเหตุนั้น, โดยวิธีนั้น | ˌðeəˈbaɪ | แธร์-บาย | Cycling reduces traffic, thereby cutting pollution.
+thorough | adj. | ละเอียดถี่ถ้วน | ˈθʌrə | ธัร-เรอะ | The police carried out a thorough investigation.
+threat | n. | ภัยคุกคาม | θret | เธร็ท | Climate change is a serious threat to wildlife.
+threshold | n. | ธรณีประตู, เกณฑ์ขั้นต่ำ | ˈθreʃhəʊld | เธร็ช-โฮลด์ | You only pay tax if you earn above a certain threshold.
+tolerate | v. | ทนได้, ยอมรับ | ˈtɒləreɪt | ทอล-เลอะ-เรท | The school does not tolerate bullying.
+trace | v. | ติดตาม, สืบหา | treɪs | เทรส | The disease was traced to contaminated water.
+tradition | n. | ประเพณี | trəˈdɪʃn | เทรอะ-ดิช-ชั่น | Songkran is an important Thai tradition.
+transform | v. | เปลี่ยนรูป, เปลี่ยนแปลงอย่างมาก | transˈfɔːm | แทรนส์-ฟอร์ม | The internet has transformed the way we shop.
+transit | n. | การขนส่ง, การเดินทางผ่าน | ˈtranzɪt | แทรน-ซิท | Goods can be damaged in transit.
+transmit | v. | ส่ง, ถ่ายทอด, แพร่ (เชื้อ) | transˈmɪt | แทรนซ์-มิท | The disease is transmitted by mosquitoes.
+transparent | adj. | โปร่งใส | transˈparənt | แทรนซ์-แพ-เริ่นท์ | The government should be more transparent about spending.
+tremendous | adj. | มหาศาล, ยิ่งใหญ่ | trəˈmendəs | เทรอะ-เม็น-เดิส | The new technology has tremendous potential.
+trend | n. | แนวโน้ม | trend | เทร็นด์ | There is a growing trend towards vegetarian food.
+trigger | v. | กระตุ้น, ทำให้เกิด | ˈtrɪɡə | ทริก-เกอะ | Stress can trigger headaches.
+trivial | adj. | ไม่สำคัญ, เล็กน้อย | ˈtrɪviəl | ทริฟ-วี-เอิ่ล | They argued about trivial matters.
+
+ultimate | adj. | สูงสุด, ขั้นสุดท้าย | ˈʌltɪmət | อัล-ทิ-เมิท | The ultimate goal is to end world hunger.
+undergo | v. | ผ่าน, ได้รับ (การเปลี่ยนแปลง, การรักษา) | ˌʌndəˈɡəʊ | อัน-เดอะ-โก | The city has undergone huge changes.
+underlying | adj. | ที่แฝงอยู่, เป็นต้นเหตุ | ˌʌndəˈlaɪɪŋ | อัน-เดอะ-ไล-อิ่ง | Poverty is the underlying cause of many social problems.
+undermine | v. | บ่อนทำลาย | ˌʌndəˈmaɪn | อัน-เดอะ-มายน์ | Constant criticism can undermine a child's confidence.
+undertake | v. | รับทำ, ดำเนินการ | ˌʌndəˈteɪk | อัน-เดอะ-เทค | The university undertook a major research project.
+unemployment | n. | การว่างงาน | ˌʌnɪmˈplɔɪmənt | อัน-นิม-พลอย-เมิ่นท์ | Youth unemployment is a serious problem in Europe.
+unify | v. | รวมเป็นหนึ่ง | ˈjuːnɪfaɪ | ยู-นิ-ฟาย | Sport can unify a nation.
+unique | adj. | มีลักษณะเฉพาะ, ไม่เหมือนใคร | juˈniːk | ยู-นีค | Every culture is unique.
+unprecedented | adj. | ไม่เคยเกิดขึ้นมาก่อน | ʌnˈpresɪdentɪd | อัน-เพรส-ซิ-เด็น-ทิด | The country faces an unprecedented crisis.
+urban | adj. | เกี่ยวกับเมือง | ˈɜːbən | เออร์-เบิ่น | More than half of the world's people live in urban areas.
+utilise | v. | ใช้ประโยชน์ | ˈjuːtəlaɪz | ยู-เทอะ-ลายซ์ | We should utilise solar energy more effectively.
+utility | n. | สาธารณูปโภค, ประโยชน์ | juːˈtɪləti | ยู-ทิล-ละ-ที | Utility bills have risen sharply this year.
+
+valid | adj. | ใช้ได้, มีเหตุผล | ˈvalɪd | แวล-ลิด | Your passport must be valid for six months.
+variable | n. | ตัวแปร | ˈveəriəbl | แว-รี-เออะ-เบิ้ล | Diet is just one variable that affects health.
+vary | v. | แตกต่าง, เปลี่ยนแปลง | ˈveəri | แว-รี | Prices vary from shop to shop.
+vehicle | n. | ยานพาหนะ | ˈviːəkl | วี-เออะ-เคิ่ล | Electric vehicles are becoming cheaper.
+version | n. | รูปแบบ, ฉบับ | ˈvɜːʃn | เวอร์-ชั่น | The film is a modern version of a classic story.
+versatile | adj. | ใช้ได้หลายอย่าง, รอบด้าน | ˈvɜːsətaɪl | เวอร์-เซอะ-ไทล์ | Bamboo is a versatile building material.
+via | prep. | ผ่านทาง, โดยทาง | ˈvaɪə | ไว-เออะ | We flew to London via Dubai.
+viable | adj. | ที่เป็นไปได้, ใช้การได้ | ˈvaɪəbl | ไว-เออะ-เบิ้ล | Solar power is now a viable alternative to oil.
+visible | adj. | มองเห็นได้ | ˈvɪzəbl | วิซ-ซะ-เบิ้ล | The effects of pollution are clearly visible.
+vision | n. | วิสัยทัศน์, การมองเห็น | ˈvɪʒn | วิช-ชั่น | The leader has a clear vision for the future.
+vital | adj. | สำคัญยิ่ง | ˈvaɪtl | ไว-เทิ่ล | Exercise is vital for good health.
+volume | n. | ปริมาณ, ระดับเสียง | ˈvɒljuːm | วอล-ลิวม์ | The volume of traffic has doubled.
+voluntary | adj. | โดยสมัครใจ | ˈvɒləntri | วอล-เลิ่น-ทรี | She does voluntary work at the hospital.
+vulnerable | adj. | เปราะบาง, เสี่ยงต่อ | ˈvʌlnərəbl | วัล-เนอะ-ระ-เบิ้ล | Old people are more vulnerable to the flu.
+
+welfare | n. | สวัสดิการ, ความเป็นอยู่ | ˈwelfeə | เว็ล-แฟร์ | The government spends a lot on social welfare.
+whereas | conj. | ในขณะที่ (เปรียบเทียบ) | ˌweərˈaz | แวร์-แรซ | Some students prefer exams, whereas others prefer coursework.
+widespread | adj. | แพร่หลาย | ˈwaɪdspred | ไวด์-สเปร็ด | The use of mobile phones is widespread.
+withdraw | v. | ถอน, ถอนตัว | wɪðˈdrɔː | วิธ-ดรอ | She withdrew all her money from the bank.
+workforce | n. | แรงงาน, กำลังคน | ˈwɜːkfɔːs | เวิร์ค-ฟอร์ส | Women make up almost half of the workforce.
+worthwhile | adj. | คุ้มค่า | ˌwɜːθˈwaɪl | เวิร์ธ-วายล์ | Learning a second language is a worthwhile investment.
+
+yield | n. | ผลผลิต | jiːld | ยีลด์ | New farming methods have increased crop yields.
+zone | n. | เขต, บริเวณ | zəʊn | โซน | Cars are not allowed in the pedestrian zone.

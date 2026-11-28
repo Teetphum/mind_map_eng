@@ -1,0 +1,713 @@
+---
+import Base from '../layouts/Base.astro';
+import BackLink from '../components/BackLink.astro';
+import FilterChips from '../components/FilterChips.astro';
+import FilterField from '../components/FilterField.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import { ieltsWords, POS_LABELS } from '../data/ielts';
+
+const POS_ACCENT: Record<string, string> = {
+  'n.': 'var(--accent-1)',
+  'v.': 'var(--accent-3)',
+  'adj.': 'var(--accent-5)',
+  'adv.': 'var(--accent-2)',
+  'prep.': 'var(--accent-6)',
+  'conj.': 'var(--accent-6)',
+};
+const accentOf = (pos: string) => POS_ACCENT[pos] ?? 'var(--muted)';
+
+const posOptions = Object.keys(POS_LABELS)
+  .map((pos) => ({
+    value: pos,
+    label: POS_LABELS[pos],
+    count: ieltsWords.filter((w) => w.pos === pos).length,
+    accent: accentOf(pos),
+  }))
+  .filter((o) => o.count > 0);
+
+const chipOptions = [{ value: '', label: 'All', count: ieltsWords.length }, ...posOptions];
+
+const escapeHtml = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/** Bold the first form of the word in its example ("analyse" also catches "analysed"). */
+function markWord(example: string, word: string) {
+  const stem = word.length > 3 ? word.replace(/[ey]$/, '') : word;
+  const html = escapeHtml(example);
+  return html.replace(new RegExp(`\\b${stem}[a-z]*`, 'i'), (m) => `<strong>${m}</strong>`);
+}
+
+const words = ieltsWords.map((w) => ({
+  ...w,
+  accent: accentOf(w.pos),
+  exampleHtml: markWord(w.example, w.word),
+  text: [w.word, w.th, w.example].join(' ').toLowerCase(),
+}));
+---
+
+<Base
+  title="IELTS Vocabulary · English Mind Map"
+  description={`${words.length} IELTS words with Thai meanings, pronunciation and example sentences`}
+>
+  <div class="page">
+    <header class="bar">
+      <BackLink />
+      <h1>IELTS Vocabulary</h1>
+      <button type="button" class="quiz-open" data-quiz-open>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+          <circle cx="8.5" cy="8.5" r="1.2"></circle>
+          <circle cx="15.5" cy="15.5" r="1.2"></circle>
+          <circle cx="15.5" cy="8.5" r="1.2"></circle>
+          <circle cx="8.5" cy="15.5" r="1.2"></circle>
+        </svg>
+        Quiz me
+      </button>
+      <ThemeToggle />
+    </header>
+
+    <main class="wrap">
+      <section class="intro">
+        <p class="eyebrow">Word list</p>
+        <p class="lead">
+          {words.length} words that come up again and again in IELTS reading, writing and listening,
+          each with its Thai meaning, how to say it, and an example sentence.
+        </p>
+      </section>
+
+      <div class="controls">
+        <FilterField
+          id="word-filter"
+          label="Filter words"
+          placeholder="Find a word, Thai meaning or example…"
+        />
+        <FilterChips label="Part of speech" options={chipOptions} />
+      </div>
+
+      <p class="status" aria-live="polite" data-status>{words.length} words</p>
+
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Word</th>
+              <th scope="col">Type</th>
+              <th scope="col">Meaning <span class="th-sub">ความหมาย</span></th>
+              <th scope="col">IPA</th>
+              <th scope="col">Say it <span class="th-sub">อ่านว่า</span></th>
+              <th scope="col">Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              words.map((w) => (
+                <tr data-pos={w.pos} data-text={w.text} style={`--accent: ${w.accent}`}>
+                  <th scope="row" class="c-word">{w.word}</th>
+                  <td class="c-pos">
+                    <span class="pos" title={POS_LABELS[w.pos]}>{w.pos}</span>
+                  </td>
+                  <td class="c-th">{w.th}</td>
+                  <td class="c-ipa">/{w.ipa}/</td>
+                  <td class="c-say">{w.say}</td>
+                  <td class="c-ex" set:html={w.exampleHtml} />
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+        <p class="empty" data-empty hidden>No word matches. Try another spelling or clear the filter.</p>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="quiz" aria-labelledby="quiz-word" aria-describedby="quiz-hint">
+    <button type="button" class="quiz-close" data-quiz-close aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+    </button>
+
+    <p class="quiz-eyebrow" id="quiz-hint">Guess the meaning · ทายความหมาย</p>
+    <p class="quiz-word" id="quiz-word" data-q="word"></p>
+    <p class="quiz-meta">
+      <span class="pos" data-q="pos"></span>
+      <span data-q="ipa"></span>
+      <span class="quiz-say" data-q="say"></span>
+    </p>
+
+    <div class="quiz-answer" data-q-answer hidden>
+      <p class="quiz-th" data-q="th"></p>
+      <p class="quiz-ex" data-q="ex"></p>
+    </div>
+
+    <div class="quiz-actions">
+      <button type="button" class="btn primary" data-quiz-reveal>Show answer</button>
+      <button type="button" class="btn" data-quiz-next>
+        Next word <span aria-hidden="true">→</span>
+      </button>
+    </div>
+
+    <p class="quiz-foot" data-q-foot></p>
+  </dialog>
+</Base>
+
+<script>
+  const input = document.querySelector<HTMLInputElement>('#word-filter')!;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+  const status = document.querySelector<HTMLElement>('[data-status]')!;
+  const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+  let pos = '';
+
+  function apply() {
+    const query = input.value.trim().toLowerCase();
+    let shown = 0;
+    for (const row of rows) {
+      const match =
+        (!pos || row.dataset.pos === pos) && (!query || row.dataset.text!.includes(query));
+      row.hidden = !match;
+      if (match) shown++;
+    }
+    empty.hidden = shown > 0;
+    status.textContent =
+      shown === rows.length ? `${rows.length} words` : `${shown} of ${rows.length} words`;
+  }
+
+  input.addEventListener('input', apply);
+  document.querySelector('[data-chips]')!.addEventListener('chipchange', (e) => {
+    pos = (e as CustomEvent<string>).detail;
+    apply();
+  });
+  apply(); // the browser may restore a typed filter on back/forward
+
+  // ---- Quiz: a random word, meaning hidden until asked ----
+
+  const dialog = document.querySelector<HTMLDialogElement>('dialog.quiz')!;
+  const answer = dialog.querySelector<HTMLElement>('[data-q-answer]')!;
+  const reveal = dialog.querySelector<HTMLButtonElement>('[data-quiz-reveal]')!;
+  const next = dialog.querySelector<HTMLButtonElement>('[data-quiz-next]')!;
+  const foot = dialog.querySelector<HTMLElement>('[data-q-foot]')!;
+  const slot = (name: string) => dialog.querySelector<HTMLElement>(`[data-q="${name}"]`)!;
+
+  // A shuffled deck, so no word comes back before the others have had their turn
+  let deck: HTMLTableRowElement[] = [];
+  let deckKey = '';
+  let seen = 0;
+
+  /** Words the quiz draws from: the filtered list, or every word if the filter hides them all. */
+  function pool() {
+    const visible = rows.filter((r) => !r.hidden);
+    return visible.length ? visible : rows;
+  }
+
+  function draw() {
+    const words = pool();
+    const key = words.length === rows.length ? 'all' : words.map((r) => r.dataset.pos + r.cells[0].textContent).join();
+    if (key !== deckKey || !deck.length) {
+      deckKey = key;
+      deck = [...words];
+      for (let i = deck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [deck[i], deck[j]] = [deck[j], deck[i]];
+      }
+    }
+    return { row: deck.pop()!, total: words.length };
+  }
+
+  function show() {
+    const { row, total } = draw();
+    const cell = (cls: string) => row.querySelector<HTMLElement>(`.${cls}`)!;
+    slot('word').textContent = cell('c-word').textContent;
+    slot('pos').textContent = cell('c-pos').textContent!.trim();
+    slot('pos').title = cell('c-pos').querySelector('span')!.title;
+    slot('ipa').textContent = cell('c-ipa').textContent;
+    slot('say').textContent = cell('c-say').textContent;
+    slot('th').textContent = cell('c-th').textContent;
+    slot('ex').innerHTML = cell('c-ex').innerHTML;
+    dialog.style.setProperty('--accent', row.style.getPropertyValue('--accent'));
+
+    answer.hidden = true;
+    reveal.hidden = false;
+    next.classList.remove('primary');
+    seen++;
+    const from = total === rows.length ? 'all words' : `${total} filtered words`;
+    foot.textContent = `${seen} ${seen === 1 ? 'word' : 'words'} so far · from ${from}`;
+    reveal.focus();
+  }
+
+  function open() {
+    show();
+    if (!dialog.open) dialog.showModal();
+    reveal.focus();
+  }
+
+  reveal.addEventListener('click', () => {
+    answer.hidden = false;
+    reveal.hidden = true;
+    next.classList.add('primary');
+    next.focus();
+  });
+
+  next.addEventListener('click', show);
+  dialog.querySelector('[data-quiz-close]')!.addEventListener('click', () => dialog.close());
+  document.querySelector('[data-quiz-open]')!.addEventListener('click', open);
+
+  // A click on the backdrop (outside the box) closes it
+  dialog.addEventListener('click', (e) => {
+    if (e.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    const inside =
+      e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top && e.clientY <= box.bottom;
+    if (!inside) dialog.close();
+  });
+
+  // Every visit starts with a word to guess
+  open();
+</script>
+
+<style>
+  .page {
+    min-height: 100dvh;
+    background: var(--bg-subtle);
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: max(0.6rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) 0.6rem
+      max(1rem, env(safe-area-inset-left));
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  h1 {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    font-size: 1.1rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .quiz-open {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex: none;
+    height: 2.5rem;
+    padding: 0 1rem 0 0.8rem;
+    border: 1px solid color-mix(in srgb, var(--accent-1) 45%, var(--border));
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent-1) 10%, var(--surface));
+    color: var(--accent-1);
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 150ms ease;
+  }
+
+  .quiz-open:hover {
+    background: color-mix(in srgb, var(--accent-1) 18%, var(--surface));
+  }
+
+  .quiz-open svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
+
+  .quiz-open circle {
+    fill: currentColor;
+    stroke: none;
+  }
+
+  .wrap {
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: clamp(1.5rem, 4vw, 2.5rem) clamp(1rem, 4vw, 2rem) 4rem;
+  }
+
+  /* ---- Intro + controls ---- */
+
+  .eyebrow {
+    margin: 0 0 0.5rem;
+    color: var(--accent-1);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .lead {
+    max-width: 42rem;
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.02rem;
+    line-height: 1.65;
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    margin-top: 1.75rem;
+  }
+
+  .status {
+    margin: 1rem 0 0.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---- Table ---- */
+
+  .table-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    overflow: clip; /* clip, not hidden: keeps the sticky header working */
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+  }
+
+  thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 0.65rem 0.85rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface-raised);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  .th-sub {
+    margin-left: 0.3rem;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+
+  tbody th,
+  tbody td {
+    padding: 0.6rem 0.85rem;
+    border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    text-align: left;
+    vertical-align: baseline;
+  }
+
+  tbody tr:last-child > * {
+    border-bottom: none;
+  }
+
+  tbody tr:hover {
+    background: color-mix(in srgb, var(--accent) 6%, transparent);
+  }
+
+  .c-word {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .pos {
+    display: inline-block;
+    padding: 0.05rem 0.45rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    color: color-mix(in srgb, var(--accent) 75%, var(--fg));
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .c-th {
+    min-width: 9rem;
+    line-height: 1.5;
+  }
+
+  .c-ipa,
+  .c-say {
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .c-ex {
+    min-width: 16rem;
+    color: var(--example);
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  /* The word itself inside its example, as in the mind maps */
+  .c-ex :global(strong),
+  .quiz-ex :global(strong) {
+    color: var(--fg);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--example);
+    text-underline-offset: 2px;
+  }
+
+  .empty {
+    margin: 0;
+    padding: 2rem 1rem;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  /* Narrow screens: each row becomes a small card */
+  @media (max-width: 860px) {
+    thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    tbody tr {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.15rem 0.6rem;
+      padding: 0.8rem 1rem;
+      border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    }
+
+    tbody tr[hidden] {
+      display: none;
+    }
+
+    tbody tr:last-child {
+      border-bottom: none;
+    }
+
+    tbody th,
+    tbody td {
+      padding: 0;
+      border: none;
+    }
+
+    .c-word {
+      font-size: 1.05rem;
+    }
+
+    .c-th,
+    .c-ex {
+      flex-basis: 100%;
+      min-width: 0;
+    }
+
+    .c-th {
+      order: 1;
+      margin-top: 0.2rem;
+    }
+
+    .c-ex {
+      order: 2;
+    }
+
+    .c-say::before {
+      content: '· ';
+    }
+  }
+
+  /* ---- Quiz dialog ---- */
+
+  .quiz {
+    --accent: var(--accent-1);
+    width: min(30rem, calc(100vw - 2rem));
+    padding: 1.75rem 1.5rem 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface-raised);
+    box-shadow: var(--shadow);
+    color: var(--fg);
+    text-align: center;
+  }
+
+  .quiz::backdrop {
+    background: rgb(1 4 9 / 0.45);
+    backdrop-filter: blur(3px);
+  }
+
+  .quiz[open] {
+    animation: pop 180ms ease-out;
+  }
+
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: translateY(8px) scale(0.98);
+    }
+  }
+
+  .quiz-close {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border: none;
+    border-radius: 999px;
+    background: none;
+    color: var(--muted);
+    cursor: pointer;
+  }
+
+  .quiz-close:hover {
+    background: color-mix(in srgb, var(--fg) 8%, transparent);
+    color: var(--fg);
+  }
+
+  .quiz-close svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.25;
+    stroke-linecap: round;
+  }
+
+  .quiz-eyebrow {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .quiz-word {
+    margin: 0.75rem 0 0.4rem;
+    font-size: clamp(2rem, 8vw, 2.6rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    overflow-wrap: anywhere;
+  }
+
+  .quiz-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.3rem 0.6rem;
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .quiz-answer {
+    margin-top: 1.25rem;
+    padding: 1rem;
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--accent) 9%, transparent);
+    animation: fade 160ms ease-out;
+  }
+
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  .quiz-th {
+    margin: 0;
+    color: color-mix(in srgb, var(--accent) 70%, var(--fg));
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .quiz-ex {
+    margin: 0.5rem 0 0;
+    color: var(--example);
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  .quiz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+  }
+
+  .btn {
+    min-width: 9rem;
+    height: 2.75rem;
+    padding: 0 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease;
+  }
+
+  .btn:hover {
+    border-color: color-mix(in srgb, var(--accent-1) 50%, var(--border));
+  }
+
+  .btn.primary {
+    border-color: var(--accent-1);
+    background: var(--accent-1);
+    color: var(--bg);
+  }
+
+  .btn.primary:hover {
+    background: color-mix(in srgb, var(--accent-1) 85%, var(--fg));
+  }
+
+  .btn[hidden] {
+    display: none;
+  }
+
+  .quiz-foot {
+    margin: 1rem 0 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .quiz[open],
+    .quiz-answer {
+      animation: none;
+    }
+  }
+
+  /* Phones: the title gets its own row above the buttons */
+  @media (max-width: 520px) {
+    .bar {
+      flex-wrap: wrap;
+    }
+
+    h1 {
+      flex-basis: 100%;
+      order: -1;
+    }
+
+    .quiz-open {
+      margin-left: auto;
+    }
+  }
+</style>

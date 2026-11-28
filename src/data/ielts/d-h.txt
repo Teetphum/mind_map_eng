@@ -1,0 +1,123 @@
+# word | part of speech | Thai meaning | IPA (British) | Thai pronunciation | example sentence
+
+debate | n. | การโต้วาที, การถกเถียง | dɪˈbeɪt | ดิ-เบท | There is a lot of debate about the value of homework.
+decade | n. | ทศวรรษ (สิบปี) | ˈdekeɪd | เด็ค-เคด | House prices have doubled in the last decade.
+decline | v. | ลดลง | dɪˈklaɪn | ดิ-คลายน์ | The number of smokers has declined sharply.
+deduce | v. | อนุมาน, สรุปจากหลักฐาน | dɪˈdjuːs | ดิ-ดิวซ์ | From the data, we can deduce that women live longer than men.
+deficiency | n. | การขาด, ความบกพร่อง | dɪˈfɪʃnsi | ดิ-ฟิช-เชิ่น-ซี | Vitamin D deficiency is common in northern countries.
+define | v. | ให้คำนิยาม, กำหนด | dɪˈfaɪn | ดิ-ฟายน์ | It is difficult to define happiness.
+deforestation | n. | การทำลายป่า | ˌdiːˌfɒrɪˈsteɪʃn | ดี-ฟอ-ริส-เต-ชั่น | Deforestation is a major cause of climate change.
+degrade | v. | ทำให้เสื่อมโทรม | dɪˈɡreɪd | ดิ-เกรด | Plastic takes hundreds of years to degrade.
+deliberate | adj. | โดยเจตนา, จงใจ | dɪˈlɪbərət | ดิ-ลิบ-เบอะ-เริท | The fire was a deliberate act.
+demonstrate | v. | แสดงให้เห็น, สาธิต | ˈdemənstreɪt | เด็ม-เมิน-สเตรท | The study demonstrates the benefits of a good diet.
+denote | v. | แสดง, บ่งบอก | dɪˈnəʊt | ดิ-โนท | In the chart, the red line denotes sales in Asia.
+deny | v. | ปฏิเสธ | dɪˈnaɪ | ดิ-นาย | The company denied any responsibility for the accident.
+depict | v. | พรรณนา, แสดงภาพ | dɪˈpɪkt | ดิ-พิคท์ | The painting depicts life in a small village.
+deprive | v. | ทำให้ขาด, พราก | dɪˈpraɪv | ดิ-พรายฟ์ | Many children are deprived of a proper education.
+derive | v. | ได้มาจาก | dɪˈraɪv | ดิ-รายฟ์ | Many English words are derived from Latin.
+deteriorate | v. | เสื่อมลง, แย่ลง | dɪˈtɪəriəreɪt | ดิ-เทีย-รี-เออะ-เรท | Her health deteriorated rapidly after the accident.
+detect | v. | ตรวจพบ | dɪˈtekt | ดิ-เท็คท์ | The test can detect cancer at an early stage.
+determine | v. | กำหนด, ตัดสิน | dɪˈtɜːmɪn | ดิ-เทอร์-มิน | Your diet can determine how long you live.
+devastating | adj. | ร้ายแรง, ทำลายล้าง | ˈdevəsteɪtɪŋ | เด็ฟ-วะ-สเต-ทิ่ง | The floods had a devastating effect on farming.
+deviate | v. | เบี่ยงเบน | ˈdiːvieɪt | ดี-วี-เอท | The pilot had to deviate from the planned route.
+devote | v. | อุทิศ | dɪˈvəʊt | ดิ-โวท | She devoted her life to helping the poor.
+diminish | v. | ลดลง, ทำให้น้อยลง | dɪˈmɪnɪʃ | ดิ-มิน-นิช | The pain will diminish over time.
+discard | v. | ทิ้ง | dɪˈskɑːd | ดิส-การ์ด | Millions of mobile phones are discarded every year.
+discrimination | n. | การเลือกปฏิบัติ | dɪˌskrɪmɪˈneɪʃn | ดิส-คริม-มิ-เน-ชั่น | Age discrimination in the workplace is illegal.
+displace | v. | ทำให้ต้องย้ายที่, แทนที่ | dɪsˈpleɪs | ดิส-เพลส | The war displaced over a million people.
+dispose | v. | กำจัด (ใช้กับ of) | dɪˈspəʊz | ดิส-โพซ | Hospitals must dispose of waste safely.
+dispute | n. | ข้อพิพาท | dɪˈspjuːt | ดิส-พิวท์ | The two countries are in a dispute over fishing rights.
+disrupt | v. | ขัดขวาง, ทำให้หยุดชะงัก | dɪsˈrʌpt | ดิส-รัพท์ | The strike disrupted train services across the country.
+distinct | adj. | แตกต่างชัดเจน | dɪˈstɪŋkt | ดิส-ติงค์ท์ | There are three distinct stages in the process.
+distort | v. | บิดเบือน | dɪˈstɔːt | ดิส-ตอร์ท | Some newspapers distort the facts to sell more copies.
+distribute | v. | แจกจ่าย, กระจาย | dɪˈstrɪbjuːt | ดิส-ทริบ-บิวท์ | Food was distributed to the flood victims.
+diverse | adj. | หลากหลาย | daɪˈvɜːs | ได-เวิร์ส | London is one of the most diverse cities in the world.
+domestic | adj. | ภายในประเทศ, ในบ้าน | dəˈmestɪk | เดอะ-เมส-ติค | Domestic flights are cheaper than international ones.
+dominant | adj. | มีอิทธิพลเหนือ, เด่น | ˈdɒmɪnənt | ดอม-มิ-เนิ่นท์ | English has become the dominant language of science.
+drastic | adj. | รุนแรง, ขั้นเด็ดขาด | ˈdrastɪk | แดรส-ติค | Drastic action is needed to reduce emissions.
+drawback | n. | ข้อเสีย | ˈdrɔːbak | ดรอ-แบค | The main drawback of city life is the high cost of living.
+durable | adj. | ทนทาน | ˈdjʊərəbl | ดิว-ระ-เบิ้ล | These shoes are cheap but not very durable.
+dynamic | adj. | มีพลวัต, กระฉับกระเฉง | daɪˈnamɪk | ได-แนม-มิค | Singapore has a dynamic economy.
+
+economic | adj. | เกี่ยวกับเศรษฐกิจ | ˌiːkəˈnɒmɪk | อี-เคอะ-นอม-มิค | The country is facing serious economic problems.
+efficient | adj. | มีประสิทธิภาพ | ɪˈfɪʃnt | อิ-ฟิช-เชิ่นท์ | Trains are a more efficient way to move goods than lorries.
+elaborate | adj. | ประณีต, ซับซ้อน | ɪˈlabərət | อิ-แลบ-เบอะ-เริท | They made elaborate plans for the wedding.
+eliminate | v. | กำจัด, ขจัด | ɪˈlɪmɪneɪt | อิ-ลิม-มิ-เนท | The aim is to eliminate poverty by 2030.
+emerge | v. | ปรากฏ, เกิดขึ้น | ɪˈmɜːdʒ | อิ-เมิร์จ | New problems emerged during the second phase of the project.
+emission | n. | การปล่อย (ก๊าซ, ควัน) | ɪˈmɪʃn | อิ-มิช-ชั่น | Carbon emissions must be cut by half.
+emphasise | v. | เน้นย้ำ | ˈemfəsaɪz | เอ็ม-ฟะ-ซายซ์ | The report emphasises the need for more teachers.
+empirical | adj. | ที่อิงจากการทดลอง, เชิงประจักษ์ | ɪmˈpɪrɪkl | อิม-พิ-ริ-เคิ่ล | There is little empirical evidence for this claim.
+enable | v. | ทำให้สามารถ | ɪˈneɪbl | อิ-เน-เบิ้ล | The internet enables people to work from anywhere.
+encounter | v. | พบเจอ, เผชิญ | ɪnˈkaʊntə | อิน-คาวน์-เทอะ | International students often encounter culture shock.
+endangered | adj. | ใกล้สูญพันธุ์ | ɪnˈdeɪndʒəd | อิน-เดน-เจิร์ด | The tiger is an endangered species.
+enforce | v. | บังคับใช้ (กฎหมาย) | ɪnˈfɔːs | อิน-ฟอร์ส | The police must enforce the new speed limits.
+enhance | v. | เพิ่มพูน, ทำให้ดีขึ้น | ɪnˈhɑːns | อิน-ฮานซ์ | Good lighting can enhance the appearance of a room.
+enormous | adj. | มหาศาล, ใหญ่มาก | ɪˈnɔːməs | อิ-นอร์-เมิส | The project was an enormous success.
+ensure | v. | ทำให้แน่ใจ, รับประกัน | ɪnˈʃɔː | อิน-ชอร์ | We must ensure that every child can read.
+entity | n. | หน่วย, สิ่งที่มีอยู่จริง | ˈentəti | เอ็น-ทะ-ที | The two companies are now a single entity.
+environment | n. | สิ่งแวดล้อม | ɪnˈvaɪrənmənt | อิน-ไว-เริน-เมิ่นท์ | Plastic bags are harmful to the environment.
+equivalent | adj. | เทียบเท่า | ɪˈkwɪvələnt | อิ-ควิฟ-วะ-เลิ่นท์ | The salary is equivalent to about $40,000 a year.
+eradicate | v. | ถอนรากถอนโคน, กำจัดให้หมดสิ้น | ɪˈradɪkeɪt | อิ-แรด-ดิ-เคท | Smallpox was eradicated in 1980.
+erode | v. | กัดเซาะ, บั่นทอน | ɪˈrəʊd | อิ-โรด | The coastline is being eroded by the sea.
+essential | adj. | จำเป็น, สำคัญมาก | ɪˈsenʃl | อิ-เซ็น-เชิ่ล | Water is essential for life.
+establish | v. | ก่อตั้ง, สร้าง | ɪˈstablɪʃ | อิส-แตบ-บลิช | The university was established in 1917.
+estimate | v. | ประมาณการ | ˈestɪmeɪt | เอส-ทิ-เมท | It is estimated that 20% of food is wasted.
+ethical | adj. | ทางจริยธรรม | ˈeθɪkl | เอ็ธ-ธิ-เคิ่ล | Cloning raises serious ethical questions.
+evaluate | v. | ประเมินค่า | ɪˈvaljueɪt | อิ-แวล-ลิว-เอท | Teachers evaluate students' progress every term.
+eventually | adv. | ในที่สุด | ɪˈventʃuəli | อิ-เว็น-ชู-เออะ-ลี | After many attempts, she eventually passed the test.
+evident | adj. | ชัดแจ้ง, เห็นได้ชัด | ˈevɪdənt | เอ็ฟ-วิ-เดิ่นท์ | It is evident that more needs to be done.
+evolve | v. | วิวัฒนาการ, พัฒนา | ɪˈvɒlv | อิ-วอลฟ์ | Languages evolve over time.
+exaggerate | v. | พูดเกินจริง | ɪɡˈzadʒəreɪt | อิก-แซ-เจอะ-เรท | The media often exaggerate the dangers of new technology.
+exceed | v. | เกิน, มากกว่า | ɪkˈsiːd | อิค-ซีด | Demand for water now exceeds supply.
+exclude | v. | กันออก, ไม่รวม | ɪkˈskluːd | อิค-สคลูด | Poor families are often excluded from good schools.
+exhibit | v. | จัดแสดง, แสดงออก | ɪɡˈzɪbɪt | อิก-ซิบ-บิท | Her paintings are exhibited in museums around the world.
+expand | v. | ขยาย | ɪkˈspand | อิค-สแปนด์ | The company plans to expand into Asia.
+expenditure | n. | รายจ่าย | ɪkˈspendɪtʃə | อิค-สเป็น-ดิ-เชอะ | Government expenditure on health has risen.
+exploit | v. | เอาเปรียบ, ใช้ประโยชน์ | ɪkˈsplɔɪt | อิค-สปลอยท์ | Some companies exploit workers in poor countries.
+expose | v. | เปิดเผย, ทำให้สัมผัส | ɪkˈspəʊz | อิค-สโปซ | Children should not be exposed to violent films.
+extinct | adj. | สูญพันธุ์ | ɪkˈstɪŋkt | อิค-สติงค์ท์ | Dinosaurs became extinct millions of years ago.
+extract | v. | สกัด, ดึงออก | ɪkˈstrakt | อิค-สแตร็คท์ | Oil is extracted from under the sea.
+
+facilitate | v. | อำนวยความสะดวก | fəˈsɪlɪteɪt | เฟอะ-ซิล-ลิ-เทท | Good roads facilitate trade between regions.
+factor | n. | ปัจจัย | ˈfaktə | แฟค-เทอะ | Cost is an important factor when choosing a university.
+feasible | adj. | เป็นไปได้, ทำได้จริง | ˈfiːzəbl | ฟี-ซะ-เบิ้ล | It is not feasible to build a bridge across the bay.
+fertile | adj. | อุดมสมบูรณ์ (ดิน) | ˈfɜːtaɪl | เฟอร์-ไทล์ | The soil near the river is very fertile.
+finite | adj. | มีจำกัด | ˈfaɪnaɪt | ไฟ-ไนท์ | Oil and gas are finite resources.
+flexible | adj. | ยืดหยุ่น | ˈfleksəbl | เฟล็ก-ซะ-เบิ้ล | Many parents want more flexible working hours.
+fluctuate | v. | ขึ้นๆ ลงๆ, ผันผวน | ˈflʌktʃueɪt | ฟลัค-ชู-เอท | Sales fluctuated throughout the year.
+forecast | n. | การพยากรณ์ | ˈfɔːkɑːst | ฟอร์-คาสท์ | The weather forecast says it will rain tomorrow.
+format | n. | รูปแบบ | ˈfɔːmat | ฟอร์-แมท | The exam follows the same format every year.
+formulate | v. | กำหนด, คิดค้น (แผน, นโยบาย) | ˈfɔːmjuleɪt | ฟอร์-มิว-เลท | The government formulated a new energy policy.
+fossil | n. | ฟอสซิล, ซากดึกดำบรรพ์ | ˈfɒsl | ฟอส-เซิ่ล | Burning fossil fuels releases carbon dioxide.
+foster | v. | ส่งเสริม, บ่มเพาะ | ˈfɒstə | ฟอส-เทอะ | Team sports foster cooperation among children.
+foundation | n. | รากฐาน, มูลนิธิ | faʊnˈdeɪʃn | ฟาวน์-เด-ชั่น | Reading is the foundation of all learning.
+fragile | adj. | เปราะบาง | ˈfradʒaɪl | แฟร-จายล์ | Coral reefs are fragile ecosystems.
+framework | n. | กรอบงาน, โครงสร้าง | ˈfreɪmwɜːk | เฟรม-เวิร์ค | The law provides a framework for protecting workers.
+frequent | adj. | บ่อย | ˈfriːkwənt | ฟรี-เควิ่นท์ | Frequent flyers produce a lot of carbon emissions.
+fund | v. | ให้ทุน, สนับสนุนทางการเงิน | fʌnd | ฟันด์ | The research is funded by the government.
+fundamental | adj. | พื้นฐาน, สำคัญ | ˌfʌndəˈmentl | ฟัน-เดอะ-เม็น-เทิ่ล | Education is a fundamental human right.
+
+gender | n. | เพศ | ˈdʒendə | เจ็น-เดอะ | Pay should not depend on gender.
+generate | v. | ผลิต, ก่อให้เกิด | ˈdʒenəreɪt | เจ็น-เนอะ-เรท | Wind farms generate electricity without pollution.
+genuine | adj. | แท้, จริงใจ | ˈdʒenjuɪn | เจ็น-นิว-อิน | She showed a genuine interest in her students.
+global | adj. | ทั่วโลก | ˈɡləʊbl | โกล-เบิ้ล | Global temperatures have risen by about 1°C.
+globalisation | n. | โลกาภิวัตน์ | ˌɡləʊbəlaɪˈzeɪʃn | โกล-เบอะ-ไล-เซ-ชั่น | Globalisation has made many products cheaper.
+govern | v. | ปกครอง, ควบคุม | ˈɡʌvn | กัฟ-เวิ่น | The country is governed by an elected parliament.
+gradual | adj. | ทีละน้อย, ค่อยเป็นค่อยไป | ˈɡradʒuəl | แกรด-จู-เอิ่ล | There has been a gradual increase in temperature.
+grant | n. | เงินอุดหนุน, ทุน | ɡrɑːnt | กรานท์ | She received a grant to study in Japan.
+guarantee | v. | รับประกัน | ˌɡarənˈtiː | แก-เริ่น-ที | A degree does not guarantee a good job.
+guideline | n. | แนวทางปฏิบัติ | ˈɡaɪdlaɪn | ไกด์-ลายน์ | Follow the guidelines when writing your essay.
+
+habitat | n. | ถิ่นที่อยู่อาศัย (ของสัตว์, พืช) | ˈhabɪtat | แฮบ-บิ-แทท | Pandas are losing their natural habitat.
+harmony | n. | ความกลมกลืน, ความปรองดอง | ˈhɑːməni | ฮา-เมอะ-นี | People of different religions live in harmony here.
+harsh | adj. | รุนแรง, โหดร้าย | hɑːʃ | ฮาร์ช | Few plants can survive the harsh desert climate.
+hazard | n. | อันตราย, สิ่งที่เป็นภัย | ˈhazəd | แฮซ-เซิร์ด | Old wiring is a fire hazard.
+hence | adv. | ดังนั้น | hens | เฮ็นซ์ | The factory closed; hence many people lost their jobs.
+heritage | n. | มรดก (ทางวัฒนธรรม) | ˈherɪtɪdʒ | เฮ-ริ-ทิจ | Ayutthaya is a World Heritage Site.
+hierarchy | n. | ลำดับชั้น | ˈhaɪərɑːki | ไฮ-เออะ-รา-คี | Many companies have a strict hierarchy.
+highlight | v. | เน้น, ชี้ให้เห็น | ˈhaɪlaɪt | ไฮ-ไลท์ | The report highlights the need for more doctors.
+hinder | v. | ขัดขวาง | ˈhɪndə | ฮิน-เดอะ | Poor roads hinder economic development.
+homogeneous | adj. | เป็นเนื้อเดียวกัน, เหมือนกัน | ˌhɒməˈdʒiːniəs | ฮอม-เมอะ-จี-นี-เอิส | Japan is a fairly homogeneous society.
+hostile | adj. | ที่เป็นศัตรู, ไม่เป็นมิตร | ˈhɒstaɪl | ฮอส-ไทล์ | The new plan met a hostile reaction from local people.
+hygiene | n. | สุขอนามัย | ˈhaɪdʒiːn | ไฮ-จีน | Good hygiene helps prevent the spread of disease.
+hypothesis | n. | สมมติฐาน | haɪˈpɒθəsɪs | ไฮ-พอธ-เธอะ-ซิส | The experiment was designed to test the hypothesis.

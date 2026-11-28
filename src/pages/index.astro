@@ -53,10 +53,16 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
         <div class="home-search">
           <Search />
         </div>
-        <a class="extra" href={withBase('/verbs/')}>
-          <span class="extra-tag">Table</span>
-          V1 · V2 · V3 irregular verbs <span class="arrow" aria-hidden="true">→</span>
-        </a>
+        <nav class="extras" aria-label="More">
+          <a class="extra" href={withBase('/verbs/')}>
+            <span class="extra-tag">Table</span>
+            V1 · V2 · V3 irregular verbs <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="extra" href={withBase('/ielts/')}>
+            <span class="extra-tag">Words</span>
+            IELTS vocabulary + quiz <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </nav>
       </header>
 
       <main>
@@ -197,11 +203,17 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
     margin-top: 1.5rem;
   }
 
+  .extras {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin-top: 1rem;
+  }
+
   .extra {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    margin-top: 1rem;
     color: var(--fg);
     font-size: 0.9rem;
     font-weight: 600;

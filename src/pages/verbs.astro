@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import BackLink from '../components/BackLink.astro';
+import FilterChips from '../components/FilterChips.astro';
+import FilterField from '../components/FilterField.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import { irregularVerbs, verbPattern, PATTERN_HINTS, type Pattern } from '../data/verbs';
 import { withBase } from '../lib/topics';
@@ -25,6 +27,17 @@ const patterns = PATTERN_ORDER.map((pattern) => ({
   accent: PATTERN_ACCENT[pattern],
   count: verbs.filter((v) => v.pattern === pattern).length,
 })).filter((p) => p.count > 0);
+
+const chipOptions = [
+  { value: '', label: 'All', count: verbs.length },
+  ...patterns.map((p) => ({
+    value: p.pattern,
+    label: p.pattern,
+    count: p.count,
+    accent: p.accent,
+    title: p.hint,
+  })),
+];
 
 const mapHref = withBase('/topics/regular-and-irregular-verb/');
 ---
@@ -55,42 +68,12 @@ const mapHref = withBase('/topics/regular-and-irregular-verb/');
       </section>
 
       <div class="controls">
-        <div class="field">
-          <label class="visually-hidden" for="verb-filter">Filter verbs</label>
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="11" cy="11" r="7"></circle>
-            <path d="m20 20-3.5-3.5"></path>
-          </svg>
-          <input
-            id="verb-filter"
-            type="search"
-            autocomplete="off"
-            spellcheck="false"
-            enterkeyhint="search"
-            placeholder="Find a verb, any form, or Thai meaning…"
-          />
-          <kbd aria-hidden="true">/</kbd>
-        </div>
-
-        <div class="chips" role="group" aria-label="Pattern">
-          <button type="button" class="chip" data-pattern="" aria-pressed="true">
-            All <span class="chip-count">{verbs.length}</span>
-          </button>
-          {
-            patterns.map((p) => (
-              <button
-                type="button"
-                class="chip"
-                data-pattern={p.pattern}
-                aria-pressed="false"
-                title={p.hint}
-                style={`--accent: ${p.accent}`}
-              >
-                {p.pattern} <span class="chip-count">{p.count}</span>
-              </button>
-            ))
-          }
-        </div>
+        <FilterField
+          id="verb-filter"
+          label="Filter verbs"
+          placeholder="Find a verb, any form, or Thai meaning…"
+        />
+        <FilterChips label="Pattern" options={chipOptions} />
       </div>
 
       <p class="status" aria-live="polite" data-status>{verbs.length} verbs</p>
@@ -134,7 +117,6 @@ const mapHref = withBase('/topics/regular-and-irregular-verb/');
 
 <script>
   const input = document.querySelector<HTMLInputElement>('#verb-filter')!;
-  const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip')];
   const rows = [...document.querySelectorAll<HTMLTableRowElement>('tbody tr')];
   const status = document.querySelector<HTMLElement>('[data-status]')!;
   const empty = document.querySelector<HTMLElement>('[data-empty]')!;
@@ -157,22 +139,9 @@ const mapHref = withBase('/topics/regular-and-irregular-verb/');
 
   input.addEventListener('input', apply);
 
-  for (const chip of chips) {
-    chip.addEventListener('click', () => {
-      pattern = chip.dataset.pattern ?? '';
-      for (const c of chips) c.setAttribute('aria-pressed', String(c === chip));
-      apply();
-    });
-  }
-
-  // "/" jumps to the filter, as it does for the search on the other pages
-  document.addEventListener('keydown', (e) => {
-    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
-    const target = e.target as HTMLElement;
-    if (target.closest('input, textarea, [contenteditable]')) return;
-    e.preventDefault();
-    input.focus();
-    input.select();
+  document.querySelector('[data-chips]')!.addEventListener('chipchange', (e) => {
+    pattern = (e as CustomEvent<string>).detail;
+    apply();
   });
 
   // The browser may restore a typed filter on back/forward
@@ -257,110 +226,6 @@ const mapHref = withBase('/topics/regular-and-irregular-verb/');
     align-items: center;
     gap: 0.75rem 1rem;
     margin-top: 1.75rem;
-  }
-
-  .field {
-    position: relative;
-    flex: 1 1 18rem;
-    max-width: 26rem;
-  }
-
-  .icon {
-    position: absolute;
-    top: 50%;
-    left: 0.85rem;
-    width: 1.05rem;
-    height: 1.05rem;
-    translate: 0 -50%;
-    fill: none;
-    stroke: var(--muted);
-    stroke-width: 2;
-    stroke-linecap: round;
-    pointer-events: none;
-  }
-
-  input {
-    width: 100%;
-    height: 2.5rem;
-    padding: 0 2.5rem 0 2.5rem;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--surface);
-    color: var(--fg);
-    font: inherit;
-    font-size: 0.95rem;
-  }
-
-  input::placeholder {
-    color: var(--muted);
-  }
-
-  input:focus-visible {
-    outline: 2px solid var(--focus);
-    outline-offset: 1px;
-  }
-
-  kbd {
-    position: absolute;
-    top: 50%;
-    right: 0.75rem;
-    translate: 0 -50%;
-    padding: 0 0.4rem;
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    color: var(--muted);
-    font: inherit;
-    font-size: 0.75rem;
-    line-height: 1.4;
-    pointer-events: none;
-  }
-
-  input:focus ~ kbd,
-  input:not(:placeholder-shown) ~ kbd {
-    display: none;
-  }
-
-  .chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-  }
-
-  .chip {
-    --accent: var(--fg);
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    height: 2rem;
-    padding: 0 0.75rem;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--surface);
-    color: var(--fg);
-    font: inherit;
-    font-size: 0.85rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition:
-      background-color 150ms ease,
-      border-color 150ms ease;
-  }
-
-  .chip:hover {
-    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-  }
-
-  .chip[aria-pressed='true'] {
-    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
-    background: color-mix(in srgb, var(--accent) 14%, var(--surface));
-    color: color-mix(in srgb, var(--accent) 75%, var(--fg));
-  }
-
-  .chip-count {
-    color: var(--muted);
-    font-size: 0.75rem;
-    font-weight: 500;
-    font-variant-numeric: tabular-nums;
   }
 
   .status {
@@ -481,9 +346,4 @@ const mapHref = withBase('/topics/regular-and-irregular-verb/');
     }
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .chip {
-      transition: none;
-    }
-  }
 </style>

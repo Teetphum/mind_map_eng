@@ -1,0 +1,125 @@
+# word | part of speech | Thai meaning | IPA (British) | Thai pronunciation | example sentence
+
+identical | adj. | เหมือนกันทุกประการ | aɪˈdentɪkl | ไอ-เด็น-ทิ-เคิ่ล | The two houses are almost identical.
+identify | v. | ระบุ, ชี้ตัว | aɪˈdentɪfaɪ | ไอ-เด็น-ทิ-ฟาย | Scientists have identified the cause of the disease.
+ideology | n. | อุดมการณ์ | ˌaɪdiˈɒlədʒi | ไอ-ดี-ออล-เลอะ-จี | The two parties have very different ideologies.
+ignorance | n. | ความไม่รู้ | ˈɪɡnərəns | อิก-เนอะ-เริ่นซ์ | Prejudice is often based on ignorance.
+illustrate | v. | แสดงให้เห็น, อธิบายด้วยตัวอย่าง | ˈɪləstreɪt | อิล-เลอะ-สเตรท | The graph illustrates changes in population.
+immense | adj. | มหาศาล | ɪˈmens | อิ-เม็นซ์ | The internet has had an immense impact on education.
+immigrant | n. | ผู้อพยพเข้าเมือง | ˈɪmɪɡrənt | อิม-มิ-เกริ่นท์ | Many immigrants work in the health service.
+impact | n. | ผลกระทบ | ˈɪmpakt | อิม-แพคท์ | Tourism has a big impact on the local economy.
+implement | v. | นำไปใช้, ปฏิบัติ | ˈɪmplɪment | อิม-พลิ-เม็นท์ | The new policy will be implemented next year.
+implication | n. | ผลที่อาจตามมา, นัยยะ | ˌɪmplɪˈkeɪʃn | อิม-พลิ-เค-ชั่น | The decision has serious implications for students.
+imply | v. | บอกเป็นนัย | ɪmˈplaɪ | อิม-พลาย | The results imply that the drug is safe.
+impose | v. | กำหนด, บังคับใช้ | ɪmˈpəʊz | อิม-โพซ | The government imposed a tax on sugary drinks.
+incentive | n. | สิ่งจูงใจ | ɪnˈsentɪv | อิน-เซ็น-ทิฟ | Lower taxes are an incentive for businesses to invest.
+incidence | n. | อัตราการเกิด | ˈɪnsɪdəns | อิน-ซิ-เดิ่นซ์ | There is a high incidence of heart disease in the region.
+incorporate | v. | รวมเข้าด้วยกัน | ɪnˈkɔːpəreɪt | อิน-คอร์-เพอะ-เรท | The new design incorporates many safety features.
+indicate | v. | บ่งชี้ | ˈɪndɪkeɪt | อิน-ดิ-เคท | Research indicates that girls perform better at reading.
+indigenous | adj. | พื้นเมือง, ดั้งเดิม | ɪnˈdɪdʒənəs | อิน-ดิ-เจอะ-เนิส | The indigenous people of Australia have a rich culture.
+inequality | n. | ความไม่เท่าเทียม | ˌɪnɪˈkwɒləti | อิน-นิ-ควอล-ละ-ที | Income inequality is growing in many countries.
+inevitable | adj. | หลีกเลี่ยงไม่ได้ | ɪnˈevɪtəbl | อิน-เน็ฟ-วิ-ทะ-เบิ้ล | Some job losses are inevitable as technology develops.
+infer | v. | อนุมาน | ɪnˈfɜː | อิน-เฟอร์ | What can we infer from these figures?
+infrastructure | n. | โครงสร้างพื้นฐาน | ˈɪnfrəstrʌktʃə | อิน-ฟระ-สตรัค-เชอะ | The country needs to invest in its infrastructure.
+inherent | adj. | ที่มีอยู่ในตัว | ɪnˈhɪərənt | อิน-เฮีย-เริ่นท์ | There are risks inherent in any sport.
+inhibit | v. | ยับยั้ง | ɪnˈhɪbɪt | อิน-ฮิบ-บิท | Lack of sleep can inhibit learning.
+initial | adj. | เริ่มแรก | ɪˈnɪʃl | อิ-นิช-เชิ่ล | The initial results were very promising.
+initiative | n. | โครงการริเริ่ม, ความคิดริเริ่ม | ɪˈnɪʃətɪv | อิ-นิช-เชอะ-ทิฟ | The city launched an initiative to reduce litter.
+innovation | n. | นวัตกรรม | ˌɪnəˈveɪʃn | อิน-เนอะ-เว-ชั่น | Innovation is the key to economic growth.
+insight | n. | ความเข้าใจลึกซึ้ง | ˈɪnsaɪt | อิน-ไซท์ | The book gives an insight into life in North Korea.
+inspect | v. | ตรวจสอบ | ɪnˈspekt | อิน-สเป็คท์ | Restaurants are inspected regularly for hygiene.
+instance | n. | ตัวอย่าง, กรณี | ˈɪnstəns | อิน-สเตินซ์ | There are many instances of animals using tools.
+integrate | v. | ผสมผสาน, รวมเข้ากัน | ˈɪntɪɡreɪt | อิน-ทิ-เกรท | It can take years for migrants to integrate into a new society.
+integrity | n. | ความซื่อสัตย์, ความสมบูรณ์ | ɪnˈteɡrəti | อิน-เท็ก-เกรอะ-ที | Politicians should act with integrity.
+intense | adj. | เข้มข้น, รุนแรง | ɪnˈtens | อิน-เท็นซ์ | There is intense competition for places at top universities.
+interact | v. | มีปฏิสัมพันธ์ | ˌɪntərˈakt | อิน-เทอะ-แรคท์ | Children learn by interacting with each other.
+intermediate | adj. | ระดับกลาง | ˌɪntəˈmiːdiət | อิน-เทอะ-มี-ดี-เอิท | This course is for intermediate learners.
+interpret | v. | ตีความ, แปล (พูด) | ɪnˈtɜːprɪt | อิน-เทอร์-พริท | The data can be interpreted in different ways.
+intervene | v. | แทรกแซง | ˌɪntəˈviːn | อิน-เทอะ-วีน | The government should intervene to control prices.
+intrinsic | adj. | ที่มีอยู่ภายใน, แท้จริง | ɪnˈtrɪnzɪk | อิน-ทริน-ซิค | Art has an intrinsic value beyond money.
+invest | v. | ลงทุน | ɪnˈvest | อิน-เว็สท์ | Countries should invest more in renewable energy.
+investigate | v. | สืบสวน, ตรวจสอบ | ɪnˈvestɪɡeɪt | อิน-เว็ส-ติ-เกท | The police are investigating the cause of the fire.
+irrelevant | adj. | ไม่เกี่ยวข้อง | ɪˈreləvənt | อิ-เร็ล-เลอะ-เวิ่นท์ | Your age is irrelevant to the job.
+isolate | v. | แยกตัว, ทำให้โดดเดี่ยว | ˈaɪsəleɪt | ไอ-เซอะ-เลท | Elderly people living alone can feel isolated.
+issue | n. | ประเด็น, ปัญหา | ˈɪʃuː | อิช-ชู | Housing is a key issue in the election.
+
+jeopardise | v. | ทำให้ตกอยู่ในอันตราย | ˈdʒepədaɪz | เจ็พ-เพอะ-ดายซ์ | Smoking during pregnancy can jeopardise the baby's health.
+judgement | n. | วิจารณญาณ, การตัดสิน | ˈdʒʌdʒmənt | จัดจ์-เมิ่นท์ | Tiredness can affect a driver's judgement.
+justify | v. | ให้เหตุผลรองรับ | ˈdʒʌstɪfaɪ | จัส-ติ-ฟาย | How can you justify spending so much on weapons?
+juvenile | adj. | เกี่ยวกับเยาวชน | ˈdʒuːvənaɪl | จู-เวอะ-ไนล์ | Juvenile crime has fallen in recent years.
+
+keen | adj. | กระตือรือร้น, ชอบมาก | kiːn | คีน | She is keen to study abroad.
+knowledgeable | adj. | มีความรู้มาก | ˈnɒlɪdʒəbl | นอล-ลิ-จะ-เบิ้ล | The tour guide was very knowledgeable about local history.
+
+labour | n. | แรงงาน | ˈleɪbə | เล-เบอะ | Cheap labour attracts foreign companies.
+landfill | n. | หลุมฝังกลบขยะ | ˈlandfɪl | แลนด์-ฟิล | Most household rubbish ends up in landfill.
+landscape | n. | ภูมิทัศน์, ทิวทัศน์ | ˈlandskeɪp | แลนด์-สเคพ | The landscape changed after the new motorway was built.
+layer | n. | ชั้น | ˈleɪə | เล-เออะ | The ozone layer protects us from the sun's rays.
+legislation | n. | กฎหมาย, การออกกฎหมาย | ˌledʒɪsˈleɪʃn | เล็จ-จิส-เล-ชั่น | New legislation protects workers from discrimination.
+legitimate | adj. | ถูกต้องตามกฎหมาย, มีเหตุผล | lɪˈdʒɪtɪmət | ลิ-จิท-ทิ-เมิท | Parents have legitimate concerns about online safety.
+leisure | n. | เวลาว่าง, การพักผ่อน | ˈleʒə | เล็ช-เชอะ | People have more leisure time than in the past.
+liberal | adj. | เสรีนิยม, ใจกว้าง | ˈlɪbərəl | ลิบ-เบอะ-เริ่ล | The country has liberal laws on immigration.
+likewise | adv. | ในทำนองเดียวกัน | ˈlaɪkwaɪz | ไลค์-วายซ์ | Prices rose in Europe; likewise, they rose in Asia.
+limitation | n. | ข้อจำกัด | ˌlɪmɪˈteɪʃn | ลิม-มิ-เท-ชั่น | One limitation of the study is its small sample size.
+literacy | n. | การรู้หนังสือ | ˈlɪtərəsi | ลิท-เทอะ-ระ-ซี | Adult literacy rates have improved greatly.
+locate | v. | ระบุตำแหน่ง, ตั้งอยู่ | ləʊˈkeɪt | โล-เคท | The factory is located near the port.
+logical | adj. | มีเหตุผล | ˈlɒdʒɪkl | ลอจ-จิ-เคิ่ล | Organise your ideas in a logical order.
+longevity | n. | อายุยืน | lɒnˈdʒevəti | ลอน-เจ็ฟ-วะ-ที | Japan is famous for the longevity of its people.
+lucrative | adj. | ทำกำไรสูง | ˈluːkrətɪv | ลู-เครอะ-ทิฟ | Tourism is a lucrative business for the island.
+
+maintain | v. | รักษา, คงไว้ | meɪnˈteɪn | เมน-เทน | It is important to maintain a healthy weight.
+major | adj. | สำคัญ, ใหญ่ | ˈmeɪdʒə | เม-เจอะ | Traffic is a major problem in Bangkok.
+mandatory | adj. | ที่บังคับ | ˈmandətəri | แมน-เดอะ-เทอะ-รี | Wearing a seat belt is mandatory.
+manipulate | v. | ควบคุม, บงการ | məˈnɪpjuleɪt | เมอะ-นิพ-พิว-เลท | Advertisers manipulate people into buying things they do not need.
+margin | n. | ส่วนต่าง, ขอบ | ˈmɑːdʒɪn | มา-จิน | The party won the election by a small margin.
+mature | adj. | เป็นผู้ใหญ่, เติบโตเต็มที่ | məˈtʃʊə | เมอะ-ชัวร์ | Some teenagers are more mature than others.
+maximise | v. | ทำให้มากที่สุด | ˈmaksɪmaɪz | แม็ก-ซิ-มายซ์ | Farmers use fertiliser to maximise their crops.
+mechanism | n. | กลไก | ˈmekənɪzəm | เม็ค-เคอะ-นิ-เซิ่ม | The body has natural mechanisms to fight infection.
+media | n. | สื่อมวลชน | ˈmiːdiə | มี-ดี-เออะ | The media play a key role in a democracy.
+mediate | v. | ไกล่เกลี่ย | ˈmiːdieɪt | มี-ดี-เอท | The UN tried to mediate between the two sides.
+mental | adj. | ทางจิตใจ | ˈmentl | เม็น-เทิ่ล | Exercise is good for both physical and mental health.
+metropolitan | adj. | เกี่ยวกับเมืองใหญ่, นครหลวง | ˌmetrəˈpɒlɪtən | เม็ท-เทรอะ-พอล-ลิ-เทิ่น | The metropolitan area has a population of ten million.
+migrate | v. | อพยพ, ย้ายถิ่น | maɪˈɡreɪt | ไม-เกรท | Many birds migrate south in winter.
+minimal | adj. | น้อยที่สุด | ˈmɪnɪml | มิน-นิ-เมิ่ล | The storm caused minimal damage.
+minimise | v. | ทำให้น้อยที่สุด | ˈmɪnɪmaɪz | มิน-นิ-มายซ์ | We must minimise the risk of accidents.
+misconception | n. | ความเข้าใจผิด | ˌmɪskənˈsepʃn | มิส-เคิน-เซ็พ-ชั่น | It is a common misconception that bats are blind.
+mitigate | v. | บรรเทา, ลดความรุนแรง | ˈmɪtɪɡeɪt | มิท-ทิ-เกท | Planting trees can help mitigate climate change.
+moderate | adj. | ปานกลาง, พอประมาณ | ˈmɒdərət | มอด-เดอะ-เริท | Moderate exercise is recommended for older people.
+modify | v. | ดัดแปลง, ปรับเปลี่ยน | ˈmɒdɪfaɪ | มอด-ดิ-ฟาย | Genetically modified crops are banned in some countries.
+monitor | v. | ติดตาม, เฝ้าดู | ˈmɒnɪtə | มอน-นิ-เทอะ | Doctors monitor the patient's heart rate.
+monotonous | adj. | น่าเบื่อ, ซ้ำซาก | məˈnɒtənəs | เมอะ-นอท-เทอะ-เนิส | Factory work can be monotonous.
+motivate | v. | สร้างแรงจูงใจ | ˈməʊtɪveɪt | โม-ทิ-เวท | Good teachers motivate students to learn.
+multiple | adj. | หลาย, จำนวนมาก | ˈmʌltɪpl | มัล-ทิ-เพิ่ล | The test contains multiple choice questions.
+mutual | adj. | ซึ่งกันและกัน | ˈmjuːtʃuəl | มิว-ชู-เอิ่ล | The agreement is of mutual benefit to both countries.
+
+negative | adj. | ด้านลบ | ˈneɡətɪv | เน็ก-เกอะ-ทิฟ | Social media can have a negative effect on teenagers.
+neglect | v. | ละเลย, ทอดทิ้ง | nɪˈɡlekt | นิ-เกล็คท์ | The old buildings have been neglected for years.
+network | n. | เครือข่าย | ˈnetwɜːk | เน็ท-เวิร์ค | The city has an excellent rail network.
+neutral | adj. | เป็นกลาง | ˈnjuːtrəl | นิว-เทริ่ล | Switzerland remained neutral during the war.
+nevertheless | adv. | อย่างไรก็ตาม | ˌnevəðəˈles | เน็ฟ-เวอะ-เธอะ-เลส | The task was difficult; nevertheless, they finished it on time.
+norm | n. | บรรทัดฐาน | nɔːm | นอร์ม | Working from home has become the norm for many people.
+notion | n. | ความคิด, แนวคิด | ˈnəʊʃn | โน-ชั่น | The notion that money brings happiness is questionable.
+nuclear | adj. | เกี่ยวกับนิวเคลียร์ | ˈnjuːkliə | นิว-เคลีย | Nuclear power produces very little carbon dioxide.
+nurture | v. | เลี้ยงดู, บ่มเพาะ | ˈnɜːtʃə | เนอร์-เชอะ | Parents should nurture their children's talents.
+nutrition | n. | โภชนาการ | njuˈtrɪʃn | นิว-ทริช-ชั่น | Good nutrition is essential for growing children.
+
+objective | n. | วัตถุประสงค์ | əbˈdʒektɪv | เอิบ-เจ็ค-ทิฟ | The main objective of the course is to improve writing skills.
+obligation | n. | หน้าที่, ข้อผูกมัด | ˌɒblɪˈɡeɪʃn | ออบ-บลิ-เก-ชั่น | Employers have an obligation to protect their staff.
+obscure | adj. | ไม่เป็นที่รู้จัก, คลุมเครือ | əbˈskjʊə | เอิบ-สเคียวร์ | The reasons for his decision remain obscure.
+observe | v. | สังเกต | əbˈzɜːv | เอิบ-เซิร์ฟ | Researchers observed the behaviour of the monkeys.
+obsolete | adj. | ล้าสมัย, เลิกใช้แล้ว | ˈɒbsəliːt | ออบ-เซอะ-ลีท | Smartphones have made many devices obsolete.
+obstacle | n. | อุปสรรค | ˈɒbstəkl | ออบ-สเตอะ-เคิ่ล | Cost is the biggest obstacle to studying abroad.
+obtain | v. | ได้รับ, ได้มา | əbˈteɪn | เอิบ-เทน | You must obtain a visa before you travel.
+obvious | adj. | ชัดเจน, เห็นได้ชัด | ˈɒbviəs | ออบ-วี-เอิส | The benefits of exercise are obvious.
+occupation | n. | อาชีพ | ˌɒkjuˈpeɪʃn | ออค-คิว-เพ-ชั่น | Please write your name and occupation on the form.
+occur | v. | เกิดขึ้น | əˈkɜː | อะ-เคอร์ | Most accidents occur at home.
+offset | v. | ชดเชย, หักล้าง | ˈɒfset | ออฟ-เซ็ท | Higher prices were offset by higher wages.
+ongoing | adj. | ที่ดำเนินอยู่ | ˈɒnɡəʊɪŋ | ออน-โก-อิ่ง | The research is ongoing.
+optimistic | adj. | มองโลกในแง่ดี | ˌɒptɪˈmɪstɪk | ออพ-ทิ-มิส-ติค | Experts are optimistic about the future of the economy.
+option | n. | ตัวเลือก | ˈɒpʃn | ออพ-ชั่น | Students have the option of studying part-time.
+outcome | n. | ผลลัพธ์ | ˈaʊtkʌm | เอาท์-คัม | Nobody can predict the outcome of the election.
+outweigh | v. | มีน้ำหนักมากกว่า, สำคัญกว่า | ˌaʊtˈweɪ | เอาท์-เว | The advantages of the internet outweigh the disadvantages.
+overall | adj. | โดยรวม | ˌəʊvərˈɔːl | โอ-เวอะ-รอล | The overall cost of the project was $2 million.
+overlap | v. | ทับซ้อน | ˌəʊvəˈlap | โอ-เวอะ-แลพ | The two subjects overlap in many ways.
+overseas | adv. | ต่างประเทศ | ˌəʊvəˈsiːz | โอ-เวอะ-ซีซ | More young people now choose to study overseas.
+overwhelming | adj. | ท่วมท้น, มากมาย | ˌəʊvəˈwelmɪŋ | โอ-เวอะ-เว็ล-มิ่ง | The overwhelming majority of people support the plan.

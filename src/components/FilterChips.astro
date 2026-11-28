@@ -1,0 +1,103 @@
+---
+/**
+ * One-of-many filter buttons. The first option starts pressed.
+ * Clicking one fires a bubbling `chipchange` event whose `detail` is the option's value.
+ */
+interface Option {
+  value: string;
+  label: string;
+  count: number;
+  /** CSS colour for the pressed state */
+  accent?: string;
+  title?: string;
+}
+
+interface Props {
+  label: string;
+  options: Option[];
+}
+
+const { label, options } = Astro.props;
+---
+
+<div class="chips" role="group" aria-label={label} data-chips>
+  {
+    options.map((o, i) => (
+      <button
+        type="button"
+        class="chip"
+        data-value={o.value}
+        aria-pressed={i === 0 ? 'true' : 'false'}
+        title={o.title}
+        style={o.accent ? `--accent: ${o.accent}` : undefined}
+      >
+        {o.label} <span class="chip-count">{o.count}</span>
+      </button>
+    ))
+  }
+</div>
+
+<script>
+  for (const group of document.querySelectorAll<HTMLElement>('[data-chips]')) {
+    const chips = [...group.querySelectorAll<HTMLButtonElement>('.chip')];
+    for (const chip of chips) {
+      chip.addEventListener('click', () => {
+        for (const c of chips) c.setAttribute('aria-pressed', String(c === chip));
+        group.dispatchEvent(
+          new CustomEvent('chipchange', { detail: chip.dataset.value ?? '', bubbles: true }),
+        );
+      });
+    }
+  }
+</script>
+
+<style>
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .chip {
+    --accent: var(--fg);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    height: 2rem;
+    padding: 0 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease;
+  }
+
+  .chip:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  }
+
+  .chip[aria-pressed='true'] {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+    color: color-mix(in srgb, var(--accent) 75%, var(--fg));
+  }
+
+  .chip-count {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .chip {
+      transition: none;
+    }
+  }
+</style>
