@@ -1,0 +1,125 @@
+---
+title: Another, other, the other, each other, one another
+order: 26
+description: How to use another, other, the other(s), each other, and one another
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Another, other, the other, each other, one another
+
+- What is it
+  - Words that talk about "more" or "different" people and things, or about two people doing something to each other
+  - Th: คำที่ใช้บอกว่า อีก, อื่น, ที่เหลือ และ ซึ่งกันและกัน
+  - Quick meaning
+    - another
+      - Use: one more, or a different one (any one)
+      - Th: อีกหนึ่ง, อีกอันหนึ่ง (อันไหนก็ได้)
+    - other
+      - Use: different, more (not specific)
+      - Th: อื่นๆ
+    - the other
+      - Use: the last one(s) left — specific
+      - Th: อีกอันหนึ่งที่เหลือ, ที่เหลือทั้งหมด
+    - each other / one another
+      - Use: two or more people doing the same thing to the other(s)
+      - Th: ซึ่งกันและกัน
+  - Adjective or pronoun
+    - Use: as an adjective, it comes before a noun / as a pronoun, it stands alone
+    - Ex: *I want **another** cup.* (another = คุณศัพท์ มีคำนาม cup ตามหลัง)
+    - Ex: *I want **another**.* (another = สรรพนาม ไม่มีคำนามตามหลัง)
+- Another
+  - an + other = one more, or a different one
+  - Th: อีกหนึ่ง / อีกอันหนึ่ง (ไม่เจาะจง)
+  - Form: another + singular countable noun
+  - One more
+    - Ex: *Can I have **another** cookie?* (another = ขออีกชิ้นหนึ่ง)
+    - Ex: *Would you like **another** cup of tea?* (another cup = อีกหนึ่งถ้วย)
+  - A different one
+    - Ex: *This shirt is too small. Can I try **another** one?* (another one = ตัวอื่นตัวหนึ่ง ตัวไหนก็ได้)
+    - Ex: *Let's meet **another** day.* (another day = วันอื่น)
+  - another + number + plural noun
+    - Use: an extra amount
+    - Ex: *I need **another** two days.* (another two days = อีกสองวัน ใช้กับตัวเลขและนามพหูพจน์ได้)
+    - Ex: *Wait **another** ten minutes.* (another ten minutes = อีกสิบนาที)
+  - As a pronoun
+    - Ex: *That cake was great. I'd love **another**.* (another = อีกชิ้นหนึ่ง ไม่ต้องมีคำนาม)
+  - Common mistake
+    - Ex: *Can I have an another cookie?* ✗ (another มี an อยู่ในตัวแล้ว)
+    - Ex: *I bought another books.* ✗ (another ใช้กับนามเอกพจน์ ยกเว้นมีตัวเลขนำ)
+    - Ex: *I bought **other** books.* ✓ (other = ใช้กับนามพหูพจน์)
+- Other
+  - Different, or more — not specific
+  - Th: อื่นๆ (ไม่เจาะจง)
+  - Form: other + plural noun / other + uncountable noun
+  - Ex: *I have **other** plans.* (other plans = แผนอื่นๆ)
+  - Ex: *Do you have any **other** questions?* (other questions = คำถามอื่นๆ)
+  - Ex: *We need **other** information.* (other information = ข้อมูลอื่น นามนับไม่ได้)
+  - After some, any, no, many, one
+    - Ex: *some **other** time, no **other** way, one **other** person* (หลังคำบอกจำนวน ใช้กับนามเอกพจน์ได้)
+    - Ex: *There is no **other** way.* (no other way = ไม่มีทางอื่น)
+  - Others (pronoun)
+    - Use: other + plural noun without the noun = others
+    - Ex: *Some people like tea. **Others** like coffee.* (Others = คนอื่นๆ = other people)
+    - Ex: *Be kind to **others**.* (others = ผู้อื่น)
+  - Common mistake
+    - Ex: *I have others books.* ✗ (other หน้าคำนามไม่เติม s)
+    - Ex: *I have **other** books.* ✓ (other = คุณศัพท์ ไม่เปลี่ยนรูป)
+    - Ex: *I have other book.* ✗ (other ใช้กับนามพหูพจน์ นามเอกพจน์ใช้ another)
+- The other
+  - The remaining one, or the remaining ones — specific
+  - Th: อีกอันหนึ่งที่เหลือ / ที่เหลือทั้งหมด (เจาะจง)
+  - Two things — the second one
+    - Form: one ... the other
+    - Ex: *I have two brothers. **One** is a doctor, and **the other** is a teacher.* (the other = อีกคนที่เหลือ มีแค่สองคน)
+    - Ex: *He held a cup in **one** hand and a phone in **the other**.* (the other = มืออีกข้างหนึ่ง)
+  - The rest — plural
+    - Form: the other + plural noun / the others
+    - Ex: *Tom is here. **The other** students are outside.* (the other students = นักเรียนที่เหลือทั้งหมด)
+    - Ex: *Tom is here. **The others** are outside.* (the others = คนที่เหลือทั้งหมด ไม่มีคำนามตามหลัง)
+  - Counting a group
+    - Form: one ... another ... the other
+    - Ex: *I have three cats. **One** is black, **another** is white, and **the other** is grey.* (another = ตัวที่สอง, the other = ตัวสุดท้ายที่เหลือ)
+  - Common phrases
+    - Ex: ***the other day*** (the other day = เมื่อวันก่อน ไม่กี่วันที่ผ่านมา)
+    - Ex: ***on the other hand*** (on the other hand = ในทางกลับกัน)
+    - Ex: ***the other side*** (the other side = อีกฝั่งหนึ่ง)
+  - another vs the other
+    - Ex: *I've eaten one apple. Can I have **another**?* (another = อีกลูกหนึ่ง ยังมีอีกหลายลูก)
+    - Ex: *There were two apples. I ate one, and Tom ate **the other**.* (the other = ลูกที่เหลือ มีแค่สองลูก)
+  - Common mistake
+    - Ex: *I have two sisters. One is 10 and another is 12.* ✗ (มีแค่สองคน คนที่เหลือต้องใช้ the other)
+    - Ex: *The others students are outside.* ✗ (หน้าคำนามใช้ the other ไม่เติม s)
+- Each other / one another
+  - Two or more people doing the same thing to the other person or people
+  - Th: ซึ่งกันและกัน
+  - Form: S + V + each other / one another
+  - each other
+    - Use: usually two people (modern English uses it for any number)
+    - Ex: *Tom and Anna love **each other**.* (each other = ทอมรักแอนนา และแอนนารักทอม)
+    - Ex: *The two friends help **each other**.* (each other = ช่วยเหลือกันและกัน)
+  - one another
+    - Use: usually more than two people, a little more formal
+    - Ex: *The students respect **one another**.* (one another = นักเรียนทุกคนเคารพซึ่งกันและกัน)
+    - Ex: *We should be kind to **one another**.* (one another = ใจดีต่อกันและกัน)
+  - Possessive
+    - Form: each other's / one another's + noun
+    - Ex: *They borrowed **each other's** clothes.* (each other's = เสื้อผ้าของกันและกัน)
+  - With a preposition
+    - Ex: *They talked **to each other**.* (to each other = คุยกัน บุพบทอยู่หน้า each other)
+    - Ex: *We sat **next to each other**.* (next to each other = นั่งข้างกัน)
+  - each other vs themselves
+    - Ex: *They looked at **each other**.* (each other = ต่างคนต่างมองอีกฝ่าย)
+    - Ex: *They looked at **themselves** in the mirror.* (themselves = ต่างคนต่างมองตัวเอง ดูหัวข้อ Pronoun)
+  - Common mistake
+    - Ex: *Each other love them.* ✗ (each other ใช้เป็นประธานไม่ได้)
+    - Ex: *They **met** at a party.* (met = meet แปลว่าพบกันอยู่แล้ว ไม่ต้องมี each other ก็ได้)
+    - Ex: *They love themselves.* ✗ (ถ้าหมายถึงรักกันและกัน ต้องใช้ each other)
+- Summary
+  - Form: another + singular noun
+  - Form: other + plural / uncountable noun
+  - Form: the other + singular noun (the last one of two)
+  - Form: the other + plural noun / the others (all the rest)
+  - Form: others = other people / things (not specific)
+  - Form: each other / one another = to the other person / people

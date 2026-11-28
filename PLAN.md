@@ -137,6 +137,7 @@ results use the same links.
 | 23 | Direct and indirect speech | Draft |
 | 24 | Very, enough, too | Draft |
 | 25 | So ... that, such ... that | Draft |
+| 26 | Another, other, the other, each other, one another | Draft |
 
 ## Roadmap
 
