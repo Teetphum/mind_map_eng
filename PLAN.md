@@ -146,5 +146,5 @@ results use the same links.
 2. [x] Multi-topic home page (sorted by `order`), styled
 3. [x] Extras: dark mode, mobile, toolbar, search, label styling (`Form:` / `Use:` / `Ex:` / `Th:`)
 4. [ ] Deploy: GitHub Actions → GitHub Pages from `main`
-5. [ ] Content: write the remaining topics (27 total)
+5. [x] Content: write the remaining topics (27 total)
 6. [ ] Improve: node interactions, styling, admin editor
