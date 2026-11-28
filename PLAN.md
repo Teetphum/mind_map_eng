@@ -134,6 +134,7 @@ results use the same links.
 | 20 | Comparison | Draft |
 | 21 | Question tag | Draft |
 | 22 | Short response | Draft |
+| 23 | Direct and indirect speech | Draft |
 
 ## Roadmap
 

@@ -1,0 +1,135 @@
+---
+title: Direct and indirect speech
+order: 23
+description: Direct vs indirect speech, what changes, and changing statements, questions, and commands
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Direct and indirect speech
+
+- Direct speech
+  - Repeating the exact words someone said, inside quotation marks
+  - Th: คำพูดโดยตรง (ยกคำพูดของผู้พูดมาทุกคำ ใส่ในเครื่องหมายคำพูด)
+  - Form: S + said, "exact words."
+  - Ex: *Tom said, "**I am** tired."* (I am tired = คำพูดเดิมของทอมทุกคำ)
+  - Ex: *"I'm hungry," **said** Anna.* (said = วางกริยาบอกเล่าไว้หลังคำพูดก็ได้)
+  - Punctuation
+    - Use: comma before the quote, capital letter to start, end mark inside the quotation marks
+    - Ex: *She said, "**We** are late."* (comma หน้าเครื่องหมายคำพูด ขึ้นต้นด้วยตัวพิมพ์ใหญ่ จุดอยู่ข้างใน)
+    - Ex: *"Are you OK?" **he asked**.* (เครื่องหมาย ? อยู่ในเครื่องหมายคำพูด)
+    - Ex: *She said "we are late".* ✗ (ขาด comma ตัวพิมพ์ใหญ่ และจุดอยู่ผิดที่)
+  - Reporting verb
+    - Use: said, asked, told, shouted, replied
+    - Th: กริยาที่ใช้รายงานคำพูด
+- Indirect speech
+  - Reporting what someone said in your own words, without quotation marks
+  - Th: คำพูดโดยอ้อม (เล่าต่อว่าผู้พูดพูดอะไร ไม่ใช้เครื่องหมายคำพูด)
+  - Form: S + said (that) + S + V
+  - Ex: *Tom said (that) **he was** tired.* (he was tired = เล่าต่อ เปลี่ยนสรรพนามและ tense)
+  - Also called reported speech
+  - say vs tell
+    - Form: say (that) + clause / tell + person + (that) + clause
+    - Ex: *She **said** (that) she was busy.* (said = ไม่ต้องมีผู้ฟังตามหลัง)
+    - Ex: *She **told me** (that) she was busy.* (told me = tell ต้องมีผู้ฟังตามหลังเสมอ)
+    - Ex: *She said me that she was busy.* ✗ (say ไม่ตามด้วยผู้ฟังโดยตรง ใช้ said to me หรือ told me)
+    - Ex: *She told that she was busy.* ✗ (tell ต้องมีผู้ฟัง)
+  - What changes
+    - 1\. Pronouns
+      - Use: change I / we / my / you to match who is speaking now
+      - Ex: *Anna said, "**I** love **my** job." → Anna said **she** loved **her** job.* (I → she, my → her)
+      - Ex: *Tom said to me, "**You** are right." → Tom told me **I** was right.* (You → I = เปลี่ยนตามมุมมองของผู้เล่า)
+    - 2\. Tense — one step back
+      - Use: when the reporting verb is past (said, told), move the tense one step into the past
+      - Present simple → past simple
+        - Ex: *"I **work** here." → He said he **worked** there.* (work → worked)
+      - Present continuous → past continuous
+        - Ex: *"I **am cooking**." → She said she **was cooking**.* (am cooking → was cooking)
+      - Present perfect → past perfect
+        - Ex: *"I **have finished**." → He said he **had finished**.* (have finished → had finished)
+      - Past simple → past perfect
+        - Ex: *"I **saw** him." → She said she **had seen** him.* (saw → had seen)
+      - Past continuous → past perfect continuous
+        - Ex: *"I **was sleeping**." → He said he **had been sleeping**.* (was sleeping → had been sleeping)
+      - will → would
+        - Ex: *"I **will** call you." → She said she **would** call me.* (will → would)
+      - can → could
+        - Ex: *"I **can** swim." → He said he **could** swim.* (can → could)
+      - may → might
+        - Ex: *"It **may** rain." → She said it **might** rain.* (may → might)
+      - must → had to
+        - Ex: *"I **must** go." → He said he **had to** go.* (must → had to)
+      - No change
+        - Use: past perfect, would, could, should, might, ought to stay the same
+        - Ex: *"I **should** rest." → She said she **should** rest.* (should = ไม่เปลี่ยน)
+    - 3\. Time and place words
+      - Ex: *now → then, today → that day, tonight → that night* (เปลี่ยนคำบอกเวลา)
+      - Ex: *yesterday → the day before / the previous day* (เมื่อวาน → วันก่อนหน้านั้น)
+      - Ex: *tomorrow → the next day / the following day* (พรุ่งนี้ → วันรุ่งขึ้น)
+      - Ex: *last week → the week before, next week → the following week* (สัปดาห์ที่แล้ว / สัปดาห์หน้า)
+      - Ex: *ago → before* (ที่แล้ว → ก่อนหน้านั้น)
+      - Ex: *here → there, this → that, these → those* (เปลี่ยนคำบอกสถานที่และคำชี้)
+      - Ex: *"I'll see you **tomorrow**." → She said she would see me **the next day**.* (tomorrow → the next day)
+  - No tense change
+    - Reporting verb is present
+      - Ex: *Tom **says**, "I am tired." → Tom **says** he **is** tired.* (says = กริยารายงานเป็นปัจจุบัน ไม่ต้องเปลี่ยน tense)
+    - Facts that are still true
+      - Ex: *The teacher said (that) the Earth **goes** around the Sun.* (goes = ความจริงทั่วไป ไม่ต้องเปลี่ยน tense)
+- Types of direct speech to change
+  - Th: ประเภทของประโยค direct speech ที่จะเปลี่ยนเป็น indirect speech
+  - 1\. Statement
+    - Changing a statement into indirect speech
+    - Th: การเปลี่ยน direct speech ที่อยู่ในรูป statement (คำแถลง) ให้เป็น indirect speech
+    - Form: S + said (that) / told + person + (that) + S + V
+    - Steps
+      - Use: remove the quotation marks → add that (optional) → change pronouns, tense, time words
+    - Ex: *She said, "I **am** happy." → She said (that) she **was** happy.* (am → was)
+    - Ex: *He said to me, "I **will** help **you**." → He told me (that) he **would** help **me**.* (said to me → told me, will → would, you → me)
+    - Ex: *They said, "We **visited** Paris **last year**." → They said they **had visited** Paris **the year before**.* (visited → had visited, last year → the year before)
+    - Other reporting verbs
+      - Ex: *explained, replied, promised, admitted, complained* (กริยารายงานแบบอื่นที่ให้ความหมายชัดขึ้น)
+      - Ex: *He **promised** that he would come.* (promised = บอกว่าสัญญา)
+  - 2\. Question
+    - Changing a question into indirect speech
+    - Th: การเปลี่ยน direct speech ที่อยู่ในรูป question (คำถาม) ให้เป็น indirect speech
+    - Use: use asked, change to statement word order (S + V), and drop the question mark
+    - Yes / No question
+      - Form: S + asked (+ person) + if / whether + S + V
+      - Ex: *She asked, "**Are you** ready?" → She asked if **I was** ready.* (Are you → I was = ใช้ if และเรียงประธานก่อนกริยา)
+      - Ex: *He asked me, "**Do you** like coffee?" → He asked me whether **I liked** coffee.* (Do you like → I liked = ตัด do ทิ้ง)
+      - Ex: *"**Can you** swim?" he asked. → He asked if **I could** swim.* (Can you → I could)
+    - Wh- question
+      - Form: S + asked (+ person) + wh-word + S + V
+      - Ex: *She asked, "Where **do you live**?" → She asked where **I lived**.* (do you live → I lived = ตัด do ทิ้ง)
+      - Ex: *He asked, "What **are you doing**?" → He asked what **I was doing**.* (are you doing → I was doing)
+      - Ex: *"Why **did she** leave?" he asked. → He asked why **she had left**.* (did she leave → she had left)
+    - Common mistake
+      - Ex: *She asked where did I live.* ✗ (คำถามโดยอ้อมห้ามใช้ do / does / did และเรียงแบบประโยคบอกเล่า)
+      - Ex: *She asked where I lived?* ✗ (ไม่ใช้เครื่องหมาย ? ในคำถามโดยอ้อม)
+      - Ex: *He asked that if I was ready.* ✗ (ห้ามใช้ that กับ if ในคำถามโดยอ้อม)
+  - 3\. Command and request
+    - Changing a command or request into indirect speech
+    - Th: การเปลี่ยน direct speech ที่อยู่ในรูป command and request (คำสั่งและคำขอร้อง) ให้เป็น indirect speech
+    - Form: S + told / ordered / asked + person + to + V1
+    - Use: no tense change — the verb becomes to + V1
+    - Command
+      - Use: told / ordered / commanded
+      - Ex: *The teacher said, "**Sit down**." → The teacher told us **to sit** down.* (Sit down → to sit down)
+      - Ex: *He said to me, "**Close** the door." → He ordered me **to close** the door.* (ordered = สั่งอย่างเด็ดขาด)
+    - Request
+      - Use: asked / begged / requested — drop please
+      - Ex: *She said, "**Please help** me." → She asked me **to help** her.* (Please help → asked ... to help = ตัด please ทิ้ง)
+      - Ex: *He said, "Could you open the window?" → He asked me **to open** the window.* (Could you = คำขอร้อง เปลี่ยนเป็น asked ... to)
+    - Negative command
+      - Form: S + told / asked + person + not to + V1
+      - Ex: *Mum said, "**Don't** be late." → Mum told me **not to be** late.* (Don't → not to)
+      - Ex: *She said, "Please **don't** shout." → She asked us **not to shout**.* (don't shout → not to shout)
+    - Let's
+      - Form: S + suggested + V-ing / suggested that + S + should + V1
+      - Ex: *He said, "**Let's** go out." → He **suggested going** out.* (Let's go → suggested going)
+      - Ex: *He said, "**Let's** go out." → He suggested that we **should go** out.* (should go = อีกรูปหนึ่ง)
+    - Common mistake
+      - Ex: *She told me don't be late.* ✗ (คำสั่งปฏิเสธต้องใช้ not to + V1)
+      - Ex: *She told me that close the door.* ✗ (คำสั่งไม่ใช้ that ใช้ to + V1)
+      - Ex: *He said me to sit down.* ✗ (say ไม่ใช้กับคำสั่ง ใช้ told / asked)
