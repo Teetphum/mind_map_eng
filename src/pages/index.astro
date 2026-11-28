@@ -53,6 +53,10 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
         <div class="home-search">
           <Search />
         </div>
+        <a class="extra" href={withBase('/verbs/')}>
+          <span class="extra-tag">Table</span>
+          V1 · V2 · V3 irregular verbs <span class="arrow" aria-hidden="true">→</span>
+        </a>
       </header>
 
       <main>
@@ -191,6 +195,36 @@ const totalNodes = topics.reduce((sum, t) => sum + t.nodeCount, 0);
   .home-search {
     max-width: 32rem;
     margin-top: 1.5rem;
+  }
+
+  .extra {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    color: var(--fg);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .extra:hover {
+    color: var(--accent-1);
+  }
+
+  .extra:hover .arrow {
+    transform: translateX(3px);
+  }
+
+  .extra-tag {
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent-1) 12%, transparent);
+    color: var(--accent-1);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
   }
 
   .totals strong {

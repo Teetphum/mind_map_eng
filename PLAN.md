@@ -43,8 +43,11 @@ src/
   pages/
     index.astro        # topic list
     topics/[slug].astro
+    verbs.astro        # V1 / V2 / V3 irregular verb table (data: src/data/verbs.ts)
     search-index.json.ts # build-time search index (every node of every map)
+  data/verbs.ts        # irregular verbs (V1, V2, V3, Thai); pattern is computed
   components/
+    BackLink.astro     # "All topics" pill
     MindMap.astro      # map + toolbar + reveal-a-node
     Search.astro       # Fuse.js search box (home: all maps, topic: this map first)
     ThemeToggle.astro

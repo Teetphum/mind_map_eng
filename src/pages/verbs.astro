@@ -1,0 +1,489 @@
+---
+import Base from '../layouts/Base.astro';
+import BackLink from '../components/BackLink.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import { irregularVerbs, verbPattern, PATTERN_HINTS, type Pattern } from '../data/verbs';
+import { withBase } from '../lib/topics';
+
+const PATTERN_ORDER: Pattern[] = ['A-A-A', 'A-B-B', 'A-B-C', 'A-B-A', 'A-A-B'];
+// One accent per pattern, so the badge in each row matches its filter chip
+const PATTERN_ACCENT: Record<Pattern, string> = {
+  'A-A-A': 'var(--accent-3)',
+  'A-B-B': 'var(--accent-1)',
+  'A-B-C': 'var(--accent-4)',
+  'A-B-A': 'var(--accent-5)',
+  'A-A-B': 'var(--accent-2)',
+};
+
+const verbs = irregularVerbs
+  .map((verb) => ({ ...verb, pattern: verbPattern(verb) }))
+  .sort((a, b) => a.v1.localeCompare(b.v1));
+
+const patterns = PATTERN_ORDER.map((pattern) => ({
+  pattern,
+  hint: PATTERN_HINTS[pattern],
+  accent: PATTERN_ACCENT[pattern],
+  count: verbs.filter((v) => v.pattern === pattern).length,
+})).filter((p) => p.count > 0);
+
+const mapHref = withBase('/topics/regular-and-irregular-verb/');
+---
+
+<Base
+  title="V1 · V2 · V3 table · English Mind Map"
+  description="Irregular verbs: base form, past simple and past participle, with Thai meanings"
+>
+  <div class="page">
+    <header class="bar">
+      <BackLink />
+      <h1>V1 · V2 · V3</h1>
+      <ThemeToggle />
+    </header>
+
+    <main class="wrap">
+      <section class="intro">
+        <p class="eyebrow">Irregular verbs</p>
+        <p class="lead">
+          Every verb has three forms: <strong>V1</strong> base form (ช่อง 1),
+          <strong>V2</strong> past simple (ช่อง 2) and <strong>V3</strong> past participle (ช่อง 3).
+          Regular verbs just add <em>-ed</em> (<em>work → worked → worked</em>). These
+          {verbs.length} common verbs change in their own way, so learn them by pattern.
+        </p>
+        <a class="map-link" href={mapHref}>
+          Spelling and sound rules in the Regular and Irregular verb map <span aria-hidden="true">→</span>
+        </a>
+      </section>
+
+      <div class="controls">
+        <div class="field">
+          <label class="visually-hidden" for="verb-filter">Filter verbs</label>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input
+            id="verb-filter"
+            type="search"
+            autocomplete="off"
+            spellcheck="false"
+            enterkeyhint="search"
+            placeholder="Find a verb, any form, or Thai meaning…"
+          />
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+
+        <div class="chips" role="group" aria-label="Pattern">
+          <button type="button" class="chip" data-pattern="" aria-pressed="true">
+            All <span class="chip-count">{verbs.length}</span>
+          </button>
+          {
+            patterns.map((p) => (
+              <button
+                type="button"
+                class="chip"
+                data-pattern={p.pattern}
+                aria-pressed="false"
+                title={p.hint}
+                style={`--accent: ${p.accent}`}
+              >
+                {p.pattern} <span class="chip-count">{p.count}</span>
+              </button>
+            ))
+          }
+        </div>
+      </div>
+
+      <p class="status" aria-live="polite" data-status>{verbs.length} verbs</p>
+
+      <div class="table-card">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">V1 <span class="th-sub">ช่อง 1</span></th>
+              <th scope="col">V2 <span class="th-sub">ช่อง 2</span></th>
+              <th scope="col">V3 <span class="th-sub">ช่อง 3</span></th>
+              <th scope="col">Meaning <span class="th-sub">ความหมาย</span></th>
+              <th scope="col" class="col-pattern">Pattern</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              verbs.map((v) => (
+                <tr
+                  data-pattern={v.pattern}
+                  data-text={[v.v1, v.v2, v.v3, v.th].join(' ').toLowerCase()}
+                  style={`--accent: ${PATTERN_ACCENT[v.pattern]}`}
+                >
+                  <th scope="row" class="v1">{v.v1}</th>
+                  <td class="form">{v.v2}</td>
+                  <td class="form">{v.v3}</td>
+                  <td class="meaning">{v.th}</td>
+                  <td class="col-pattern">
+                    <span class="badge" title={PATTERN_HINTS[v.pattern]}>{v.pattern}</span>
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+        <p class="empty" data-empty hidden>No verb matches. Try another form or clear the filter.</p>
+      </div>
+    </main>
+  </div>
+</Base>
+
+<script>
+  const input = document.querySelector<HTMLInputElement>('#verb-filter')!;
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip')];
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+  const status = document.querySelector<HTMLElement>('[data-status]')!;
+  const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+  let pattern = '';
+
+  function apply() {
+    const query = input.value.trim().toLowerCase();
+    let shown = 0;
+    for (const row of rows) {
+      const match =
+        (!pattern || row.dataset.pattern === pattern) &&
+        (!query || row.dataset.text!.includes(query));
+      row.hidden = !match;
+      if (match) shown++;
+    }
+    empty.hidden = shown > 0;
+    status.textContent =
+      shown === rows.length ? `${rows.length} verbs` : `${shown} of ${rows.length} verbs`;
+  }
+
+  input.addEventListener('input', apply);
+
+  for (const chip of chips) {
+    chip.addEventListener('click', () => {
+      pattern = chip.dataset.pattern ?? '';
+      for (const c of chips) c.setAttribute('aria-pressed', String(c === chip));
+      apply();
+    });
+  }
+
+  // "/" jumps to the filter, as it does for the search on the other pages
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    const target = e.target as HTMLElement;
+    if (target.closest('input, textarea, [contenteditable]')) return;
+    e.preventDefault();
+    input.focus();
+    input.select();
+  });
+
+  // The browser may restore a typed filter on back/forward
+  apply();
+</script>
+
+<style>
+  .page {
+    min-height: 100dvh;
+    background: var(--bg-subtle);
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: max(0.6rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) 0.6rem
+      max(1rem, env(safe-area-inset-left));
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  h1 {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  .wrap {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: clamp(1.5rem, 4vw, 2.5rem) clamp(1rem, 4vw, 2rem) 4rem;
+  }
+
+  /* ---- Intro ---- */
+
+  .eyebrow {
+    margin: 0 0 0.5rem;
+    color: var(--accent-1);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .lead {
+    max-width: 42rem;
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.02rem;
+    line-height: 1.65;
+  }
+
+  .lead strong {
+    color: var(--fg);
+  }
+
+  .lead em {
+    color: var(--example);
+  }
+
+  .map-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    color: var(--accent-1);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .map-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  /* ---- Filter + pattern chips ---- */
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    margin-top: 1.75rem;
+  }
+
+  .field {
+    position: relative;
+    flex: 1 1 18rem;
+    max-width: 26rem;
+  }
+
+  .icon {
+    position: absolute;
+    top: 50%;
+    left: 0.85rem;
+    width: 1.05rem;
+    height: 1.05rem;
+    translate: 0 -50%;
+    fill: none;
+    stroke: var(--muted);
+    stroke-width: 2;
+    stroke-linecap: round;
+    pointer-events: none;
+  }
+
+  input {
+    width: 100%;
+    height: 2.5rem;
+    padding: 0 2.5rem 0 2.5rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+    font-size: 0.95rem;
+  }
+
+  input::placeholder {
+    color: var(--muted);
+  }
+
+  input:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 1px;
+  }
+
+  kbd {
+    position: absolute;
+    top: 50%;
+    right: 0.75rem;
+    translate: 0 -50%;
+    padding: 0 0.4rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    pointer-events: none;
+  }
+
+  input:focus ~ kbd,
+  input:not(:placeholder-shown) ~ kbd {
+    display: none;
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .chip {
+    --accent: var(--fg);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    height: 2rem;
+    padding: 0 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--fg);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease;
+  }
+
+  .chip:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  }
+
+  .chip[aria-pressed='true'] {
+    border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+    background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+    color: color-mix(in srgb, var(--accent) 75%, var(--fg));
+  }
+
+  .chip-count {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .status {
+    margin: 1rem 0 0.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---- Table ---- */
+
+  .table-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    /* clip, not hidden: keeps the sticky header working */
+    overflow: clip;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+
+  thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 0.65rem 1rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface-raised);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  .th-sub {
+    margin-left: 0.3rem;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+
+  tbody th,
+  tbody td {
+    padding: 0.55rem 1rem;
+    border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    text-align: left;
+    vertical-align: baseline;
+  }
+
+  tbody tr:last-child > * {
+    border-bottom: none;
+  }
+
+  tbody tr:hover {
+    background: color-mix(in srgb, var(--accent) 6%, transparent);
+  }
+
+  .v1 {
+    font-weight: 700;
+  }
+
+  .form {
+    color: var(--example);
+  }
+
+  .meaning {
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  .col-pattern {
+    width: 1%;
+    white-space: nowrap;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 0.05rem 0.5rem;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    color: color-mix(in srgb, var(--accent) 75%, var(--fg));
+    font-size: 0.75rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .empty {
+    margin: 0;
+    padding: 2rem 1rem;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  /* Phones: the chips already say the pattern, so its column goes */
+  @media (max-width: 560px) {
+    table {
+      font-size: 0.9rem;
+    }
+
+    thead th,
+    tbody th,
+    tbody td {
+      padding-inline: 0.6rem;
+    }
+
+    .th-sub {
+      display: block;
+      margin: 0;
+    }
+
+    .col-pattern {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .chip {
+      transition: none;
+    }
+  }
+</style>

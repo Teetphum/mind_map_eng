@@ -1,10 +1,11 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
 import MindMap from '../../components/MindMap.astro';
 import Search from '../../components/Search.astro';
 import ThemeToggle from '../../components/ThemeToggle.astro';
-import { getTopics, topicSlug, withBase, type Topic } from '../../lib/topics';
+import { getTopics, topicSlug, type Topic } from '../../lib/topics';
 
 export const getStaticPaths = (async () => {
   const topics = await getTopics();
@@ -25,12 +26,7 @@ const { title, description, markmap } = topic.data;
 <Base title={`${title} · English Mind Map`} description={description}>
   <div class="page">
     <header>
-      <a class="back" href={withBase('/')}>
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M15 18l-6-6 6-6"></path>
-        </svg>
-        All topics
-      </a>
+      <BackLink />
       <h1>{title}</h1>
       <div class="search">
         <Search current={topicSlug(topic)} />
@@ -60,46 +56,6 @@ const { title, description, markmap } = topic.data;
     padding: 0.6rem max(1rem, env(safe-area-inset-right)) 0.6rem max(1rem, env(safe-area-inset-left));
     border-bottom: 1px solid var(--border);
     background: var(--surface);
-  }
-
-  /* A real button: bordered pill, same height as the search and theme toggle */
-  .back {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3rem;
-    flex: none;
-    height: 2.5rem;
-    padding: 0 0.95rem 0 0.6rem;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--surface);
-    color: var(--fg);
-    font-size: 0.9rem;
-    font-weight: 600;
-    text-decoration: none;
-    white-space: nowrap;
-    transition:
-      background-color 150ms ease,
-      border-color 150ms ease;
-  }
-
-  .back:hover {
-    border-color: color-mix(in srgb, var(--accent-1) 50%, var(--border));
-    background: color-mix(in srgb, var(--accent-1) 10%, var(--surface));
-  }
-
-  .back:active {
-    background: color-mix(in srgb, var(--accent-1) 18%, var(--surface));
-  }
-
-  .back svg {
-    width: 1.1rem;
-    height: 1.1rem;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2.25;
-    stroke-linecap: round;
-    stroke-linejoin: round;
   }
 
   h1 {
