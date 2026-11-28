@@ -19,6 +19,8 @@ never hard-coded. Locally they are unset and the site is served at `/`.
 
 Internal links must go through `withBase()` (`src/lib/topics.ts`), never a bare `/path`.
 
+Live: https://teetphum.github.io/mind_map_eng/
+
 One-time setup: repo **Settings → Pages → Source: GitHub Actions**.
 
 ## Stack
@@ -113,6 +115,12 @@ Thai note rules:
 - `<!-- ... -->` comments are ignored. Use them for drafts and templates.
 - A node starting with `number.` becomes a nested numbered list (empty node): `- 1. Negative` ✗. Escape the dot: `- 1\. Negative` ✓.
 
+### Map interactions
+
+- Click a node's text (or its dot) to open / close it; Ctrl/⌘-click does the whole branch.
+- Opening a node pans the map just enough to show its children (on phones: lines them up on the left).
+- Selecting text doesn't toggle, so examples can still be copied.
+
 ### Links to a node
 
 `/topics/<slug>/#n=2.1.0` opens the map with that node revealed, centred and
@@ -156,6 +164,6 @@ results use the same links.
 1. [x] Scaffold Astro + render Part of Speech map from `.md`
 2. [x] Multi-topic home page (sorted by `order`), styled
 3. [x] Extras: dark mode, mobile, toolbar, search, label styling (`Form:` / `Use:` / `Ex:` / `Th:`)
-4. [ ] Deploy: GitHub Actions → GitHub Pages from `main`
+4. [x] Deploy: GitHub Actions → GitHub Pages from `main`
 5. [x] Content: write the remaining topics (27 total)
 6. [ ] Improve: node interactions, styling, admin editor

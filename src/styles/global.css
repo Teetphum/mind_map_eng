@@ -88,7 +88,8 @@ a {
 
 /* markmap injects its defaults as `.markmap {...}`; the extra class wins. */
 svg.markmap.mm-themed {
-  --markmap-font: 400 15px/21px var(--font-sans);
+  /* 22px line: Thai stacks tone marks above vowels and needs the room */
+  --markmap-font: 400 15px/22px var(--font-sans);
   --markmap-text-color: var(--fg);
   --markmap-circle-open-bg: var(--bg);
   --markmap-code-bg: var(--bg-subtle);
@@ -99,11 +100,55 @@ svg.markmap.mm-themed {
   --markmap-highlight-bg: var(--highlight);
 }
 
+/* ---- Mind map hierarchy ----
+ * Root (markmap's depth 1) → big and bold; categories (nodes that have children, i.e. carry the
+ * expand dot) → semibold; leaves (definitions, Form/Use/Ex/Th) → regular.
+ * markmap measures each node after these styles apply, so sizes stay correct. */
+
+svg.markmap.mm-themed .markmap-node[data-depth='1'] > .markmap-foreign {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: -0.01em;
+}
+
+svg.markmap.mm-themed .markmap-node:not([data-depth='1']):has(> circle) > .markmap-foreign {
+  font-weight: 600;
+}
+
+/* Expand/collapse dot: lighter than markmap's r=6, but keep it big for fingers */
+@media (pointer: fine) {
+  svg.markmap.mm-themed .markmap-node > circle {
+    r: 4.5px;
+  }
+}
+
+/* Nodes with children open/close on a click on their text (MindMap.astro) */
+svg.markmap.mm-themed .markmap-node:has(> circle) > .markmap-foreign {
+  cursor: pointer;
+}
+
+svg.markmap.mm-themed .markmap-node:has(> circle) > .markmap-foreign > div {
+  border-radius: 4px;
+  transition: background-color 120ms ease;
+}
+
+@media (hover: hover) {
+  svg.markmap.mm-themed .markmap-node:has(> circle) > .markmap-foreign:hover > div {
+    background: color-mix(in srgb, var(--fg) 7%, transparent);
+  }
+}
+
 /* ---- Mind map node content conventions ---- */
 
 /* Examples are written in *italic* */
 .markmap-foreign em {
   color: var(--example);
+}
+
+/* The Thai note after an example: secondary to the example itself */
+.mm-note {
+  color: var(--muted);
 }
 
 /* The target word inside an example is **bold** */

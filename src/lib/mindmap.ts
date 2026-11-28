@@ -68,11 +68,23 @@ function decorateContent(html: string): string {
   const m = LABEL_RE.exec(out);
   if (m) {
     const kind = LABELS[m[1] as keyof typeof LABELS];
-    out =
-      `<span class="mm-node mm-${kind}"><span class="mm-tag">${m[1]}</span> ` +
-      `${out.slice(m[0].length)}</span>`;
+    let body = out.slice(m[0].length);
+    if (kind === 'ex') body = muteNote(body);
+    out = `<span class="mm-node mm-${kind}"><span class="mm-tag">${m[1]}</span> ${body}</span>`;
   }
   return out;
+}
+
+/**
+ * `Ex: *example* (Thai note)` → wrap everything after the last italic run in
+ * `.mm-note`, so the English example reads first and the note second.
+ */
+function muteNote(html: string): string {
+  const end = html.lastIndexOf('</em>');
+  if (end < 0) return html;
+  const cut = end + '</em>'.length;
+  const tail = html.slice(cut);
+  return tail.trim() ? `${html.slice(0, cut)}<span class="mm-note">${tail}</span>` : html;
 }
 
 /** A copy of the tree with display-ready content (labels styled, entities decoded). */
