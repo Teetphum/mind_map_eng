@@ -1,0 +1,126 @@
+---
+title: Relative clause
+order: 16
+description: Defining and non-defining relative clauses, relative pronouns, and commas
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Relative clause
+
+- What is it
+  - A clause that describes a noun, like an adjective, and comes right after that noun
+  - Th: อนุประโยคคุณศัพท์ (Adjective clause) ประโยคย่อยที่ทำหน้าที่ขยายคำนามที่อยู่ข้างหน้า
+  - Form: noun + relative pronoun + clause
+  - Ex: *The man **who lives next door** is a doctor.* (who lives next door = ขยายคำนาม The man ว่าเป็นผู้ชายคนไหน)
+  - Two sentences → one
+    - Ex: *I have a friend. She speaks Japanese. → I have a friend **who speaks Japanese**.* (who = แทน She เชื่อมสองประโยคเป็นประโยคเดียว)
+  - Relative pronouns
+    - who
+      - Use: people, as the subject
+      - Ex: *the girl **who** sings* (who = แทนคน ทำหน้าที่ประธานของ sings)
+    - whom
+      - Use: people, as the object (formal)
+      - Ex: *the man **whom** I met* (whom = แทนคน ทำหน้าที่กรรมของ met ภาษาพูดใช้ who แทนได้)
+    - which
+      - Use: things and animals
+      - Ex: *the car **which** I bought* (which = แทนสิ่งของ car)
+    - that
+      - Use: people or things, only in defining clauses
+      - Ex: *the book **that** changed my life* (that = ใช้แทน who / which ได้ในแบบเจาะจง)
+    - whose
+      - Use: possession, for people or things
+      - Form: whose + noun
+      - Ex: *the boy **whose** bike was stolen* (whose = ของเด็กคนนั้น ตามด้วยคำนามเสมอ)
+    - where
+      - Use: places
+      - Ex: *the hotel **where** we stayed* (where = แทนสถานที่ = in which)
+    - when
+      - Use: times
+      - Ex: *the day **when** we met* (when = แทนเวลา = on which)
+    - why
+      - Use: reasons, after "the reason"
+      - Ex: *the reason **why** she left* (why = แทนเหตุผล)
+  - Common mistake
+    - Ex: *The man who he lives next door is a doctor.* ✗ (who แทน he แล้ว ห้ามใส่ประธานซ้ำ)
+    - Ex: *This is the book which I bought it.* ✗ (which แทน it แล้ว ห้ามใส่กรรมซ้ำ)
+    - Ex: *I have a friend which speaks Japanese.* ✗ (friend เป็นคน ใช้ who ไม่ใช่ which)
+- Defining relative clause
+  - Tells us which person or thing we mean — without it, the sentence is unclear
+  - Th: อนุประโยคคุณศัพท์แบบเจาะจง (ระบุว่าเป็นคนไหน สิ่งไหน ตัดออกไม่ได้)
+  - Form: noun + who / which / that + clause (no commas)
+  - Ex: *The students **who passed the test** got a prize.* (who passed the test = เฉพาะนักเรียนที่สอบผ่าน ไม่ใช่ทุกคน)
+  - Ex: *The students got a prize.* (ตัด clause ออกแล้วไม่รู้ว่านักเรียนคนไหน ความหมายเปลี่ยน)
+  - No commas
+    - Ex: *The phone, which I bought, is broken.* ✗ (ถ้าต้องการระบุว่าเครื่องไหน ห้ามใส่ comma)
+    - Ex: *The phone **which I bought** is broken.* ✓ (which I bought = ระบุว่าเป็นเครื่องที่ฉันซื้อ)
+  - that is OK
+    - Ex: *The phone **that** I bought is broken.* (that = ใช้แทน which ได้ในแบบเจาะจง พบบ่อยในภาษาพูด)
+    - Ex: *The woman **that** helped me was kind.* (that = ใช้แทน who ได้เช่นกัน)
+  - Use that after these words
+    - Use: after all, everything, nothing, something, only, and superlatives (the best, the first)
+    - Ex: *This is **the best** film **that** I have ever seen.* (that = หลัง superlative นิยมใช้ that)
+    - Ex: ***Everything that** he said was true.* (that = หลัง everything ใช้ that ไม่ใช้ which)
+  - Leaving out the pronoun
+    - Use: you can drop who / which / that when it is the object (another subject follows)
+    - Ex: *The cake **(that)** I made was delicious.* (that = เป็นกรรมของ made มีประธาน I ตามหลัง ละได้)
+    - Ex: *The man **(who)** you met is my uncle.* (who = เป็นกรรมของ met ละได้)
+    - Ex: *The man lives next door is a doctor.* ✗ (who เป็นประธานของ lives ละไม่ได้)
+    - Subject or object? — the quick test
+      - Use: relative pronoun + verb → subject, keep it
+      - Use: relative pronoun + noun / pronoun + verb → object, can drop it
+      - Ex: *the girl **who** sings* (who + sings = ประธาน ละไม่ได้)
+      - Ex: *the girl **(who)** I like* (who + I like = กรรม ละได้)
+  - Preposition position
+    - Ex: *the house **which** I live **in*** (in = ภาษาพูด บุพบทอยู่ท้าย)
+    - Ex: *the house **in which** I live* (in which = ภาษาเขียน บุพบทอยู่หน้า which)
+    - Ex: *the house in that I live* ✗ (หน้า that ห้ามมีบุพบท)
+    - Ex: *the person **to whom** I spoke* (to whom = บุพบทหน้า whom ใช้ who ไม่ได้)
+  - Reduced relative clause
+    - Use: drop the pronoun + be, or change the verb to V-ing / V3
+    - Ex: *The man **standing** by the door is my boss.* (standing = ย่อจาก who is standing)
+    - Ex: *The car **made** in Japan is expensive.* (made = ย่อจาก which was made ความหมายถูกกระทำ)
+- Non-defining relative clause
+  - Adds extra information about a noun we already know — you can remove it and the sentence still makes sense
+  - Th: อนุประโยคคุณศัพท์แบบไม่เจาะจง (ให้ข้อมูลเพิ่มเติม ตัดออกได้ ความหมายหลักไม่เปลี่ยน)
+  - Form: noun + , + who / which + clause + ,
+  - Ex: *My brother, **who lives in Paris**, is a doctor.* (who lives in Paris = ข้อมูลเสริม รู้อยู่แล้วว่าพี่ชายคนไหน)
+  - Ex: *My brother is a doctor.* (ตัด clause ออกแล้วความหมายหลักยังครบ)
+  - Usually after
+    - Use: names, people or things that are already clear, or the only one there is
+    - Ex: *Bangkok, **which** is the capital of Thailand, is very hot.* (which = Bangkok มีเมืองเดียว ข้อมูลเป็นแค่ส่วนเสริม)
+    - Ex: *My mother, **who** is 60, still works.* (who = แม่มีคนเดียว จึงต้องใช้แบบไม่เจาะจง)
+  - Always use commas
+    - Use: two commas in the middle, one comma at the end
+    - Ex: *Tom, **who** is my neighbour, is very friendly.* (who = comma หน้าและหลัง clause)
+    - Ex: *I met Tom, **who** is my neighbour.* (who = clause อยู่ท้ายประโยค ใส่ comma ข้างหน้าตัวเดียว)
+    - Ex: *My mother who is 60 still works.* ✗ (ขาด comma ฟังเหมือนมีแม่หลายคน)
+  - No that
+    - Ex: *Paris, that is in France, is beautiful.* ✗ (แบบไม่เจาะจงห้ามใช้ that)
+    - Ex: *Paris, **which** is in France, is beautiful.* ✓ (which = ใช้ which หรือ who เท่านั้น)
+  - Never leave out the pronoun
+    - Ex: *My car, I bought last year, is red.* ✗ (แบบไม่เจาะจงละ relative pronoun ไม่ได้ แม้เป็นกรรม)
+    - Ex: *My car, **which** I bought last year, is red.* ✓ (which = ต้องมีเสมอ)
+  - which = the whole sentence
+    - Use: which can refer to everything before it
+    - Ex: *He passed the exam, **which** surprised everyone.* (which = แทนทั้งเหตุการณ์ที่เขาสอบผ่าน ไม่ใช่แค่ exam)
+  - Quantity + of whom / of which
+    - Form: some / many / all / none / both + of whom (people) / of which (things)
+    - Ex: *I have two sisters, **both of whom** are teachers.* (both of whom = พี่สาวทั้งสองคน เป็นครู)
+    - Ex: *She bought ten books, **most of which** were novels.* (most of which = หนังสือส่วนใหญ่ เป็นนิยาย)
+    - Ex: *I have two sisters, both of them are teachers.* ✗ (them เชื่อมประโยคไม่ได้ ต้องใช้ whom)
+- Defining vs non-defining
+  - Use: defining = needed to identify, no commas / non-defining = extra info, with commas
+  - Meaning changes with commas
+    - Ex: *My sister **who lives in London** is a nurse.* (ไม่มี comma = มีพี่สาวหลายคน คนที่อยู่ลอนดอนเป็นพยาบาล)
+    - Ex: *My sister, **who lives in London**, is a nurse.* (มี comma = มีพี่สาวคนเดียว และเธออยู่ลอนดอน)
+  - Quick check
+    - Commas
+      - Use: defining ✗ / non-defining ✓
+    - that
+      - Use: defining ✓ / non-defining ✗
+    - Drop the object pronoun
+      - Use: defining ✓ / non-defining ✗
+    - Remove the clause
+      - Use: defining = meaning changes / non-defining = meaning stays
