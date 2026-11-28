@@ -1,0 +1,123 @@
+---
+title: If-Clause (Conditional sentence)
+order: 18
+description: The 4 conditional types — always true, possible in the future, opposite from present, opposite from past
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# If-Clause (Conditional sentence)
+
+- What is it
+  - A sentence that says what happens, or would happen, if a condition is true
+  - Th: ประโยคเงื่อนไข ประโยคที่บอกว่าถ้าเกิดเหตุอย่างหนึ่ง จะเกิดผลอย่างไร
+  - Two parts
+    - If-clause
+      - The condition
+      - Th: ประโยคเงื่อนไข (ส่วนที่มี if)
+    - Main clause
+      - The result
+      - Th: ประโยคผลลัพธ์
+    - Ex: ***If it rains**, I will stay home.* (If it rains = เงื่อนไข, I will stay home = ผลลัพธ์)
+  - Order and comma
+    - Use: if-clause first → add a comma / main clause first → no comma
+    - Ex: ***If** you heat ice, it melts.* (If ขึ้นก่อน ใส่ comma คั่น)
+    - Ex: *Ice melts **if** you heat it.* (ผลลัพธ์ขึ้นก่อน ไม่ต้องใส่ comma)
+  - The 4 types at a glance
+    - Always true
+      - Form: If + present simple, present simple
+    - Possible in future
+      - Form: If + present simple, will + V1
+    - Opposite from present
+      - Form: If + past simple, would + V1
+    - Opposite from past
+      - Form: If + had + V3, would have + V3
+    - Use: the further from reality, the further back the tense goes
+  - unless = if not
+    - Ex: *You'll miss the bus **unless** you hurry.* (unless = ถ้าไม่ = if you don't hurry)
+    - Ex: *Unless you don't hurry, you'll miss the bus.* ✗ (unless เป็นปฏิเสธอยู่แล้ว ห้ามใส่ not ซ้ำ)
+- Always true
+  - Zero conditional — facts, science, and things that always happen
+  - Th: เงื่อนไขแบบที่ 0 (ความจริงทั่วไป เกิดขึ้นเสมอ)
+  - Form: If + S + V1 (present simple), S + V1 (present simple)
+  - Ex: ***If** you **heat** water to 100 °C, it **boils**.* (heat, boils = ความจริงทางวิทยาศาสตร์ เกิดขึ้นทุกครั้ง)
+  - Ex: ***If** I **drink** coffee at night, I **can't** sleep.* (drink, can't = เกิดกับตัวเองทุกครั้ง)
+  - if = when
+    - Use: you can swap if for when, and the meaning stays the same
+    - Ex: ***When** you mix red and blue, you get purple.* (When = ใช้แทน If ได้ เพราะเกิดขึ้นทุกครั้ง)
+  - Instructions
+    - Form: If + present simple, imperative
+    - Ex: ***If** you **feel** sick, **go** home.* (go = ประโยคคำสั่งในส่วนผลลัพธ์)
+  - Common mistake
+    - Ex: *If you heat ice, it will melt.* ✗ (ความจริงที่เกิดขึ้นเสมอ ใช้ present simple ทั้งสองส่วน)
+    - Ex: ***If** you **heat** ice, it **melts**.* ✓ (melts = present simple)
+- Possible in future
+  - First conditional — a real situation that can happen in the future
+  - Th: เงื่อนไขแบบที่ 1 (เป็นไปได้ในอนาคต)
+  - Form: If + S + V1 (present simple), S + will + V1
+  - Ex: ***If** it **rains** tomorrow, we **will stay** home.* (rains = เงื่อนไขที่อาจเกิดขึ้นจริง / will stay = ผลในอนาคต)
+  - Ex: ***If** you **study** hard, you **will pass** the exam.* (study, will pass = มีโอกาสเกิดขึ้นจริง)
+  - No will in the if-clause
+    - Ex: *If it will rain tomorrow, we will stay home.* ✗ (ส่วนที่มี if ห้ามใช้ will แม้หมายถึงอนาคต)
+    - Ex: ***If** it **rains** tomorrow, we will stay home.* ✓ (rains = ใช้ present simple แทน)
+  - Other words in the main clause
+    - Use: can / may / might / should / must, or an imperative instead of will
+    - Ex: ***If** you finish early, you **can** go home.* (can = อนุญาต)
+    - Ex: ***If** it's cold, it **might** snow.* (might = อาจจะ ไม่แน่ใจ)
+    - Ex: ***If** you see Tom, **tell** him to call me.* (tell = ประโยคคำสั่ง)
+  - Promises and warnings
+    - Ex: ***If** you help me, **I'll buy** you lunch.* (will buy = สัญญา)
+    - Ex: ***If** you touch that, **you'll get** hurt.* (will get = คำเตือน)
+  - if vs when
+    - Ex: ***If** I see her, I'll tell her.* (If = อาจเจอหรือไม่เจอก็ได้)
+    - Ex: ***When** I see her, I'll tell her.* (When = แน่ใจว่าจะเจอแน่นอน)
+- Opposite from present
+  - Second conditional — an imaginary or unlikely situation now or in the future
+  - Th: เงื่อนไขแบบที่ 2 (ตรงข้ามกับความจริงในปัจจุบัน หรือแทบเป็นไปไม่ได้)
+  - Form: If + S + V2 (past simple), S + would + V1
+  - Ex: ***If** I **had** a car, I **would drive** to work.* (had = ความจริงคือตอนนี้ไม่มีรถ)
+  - Ex: ***If** I **won** the lottery, I **would travel** the world.* (won = แทบเป็นไปไม่ได้ จินตนาการ)
+  - Past form, present meaning
+    - Use: the verb looks past, but it talks about now — it shows the idea is not real
+    - Ex: ***If** I **knew** her number, I **would call** her.* (knew = ความจริงคือตอนนี้ไม่รู้เบอร์ จึงโทรไม่ได้)
+  - Real fact behind it
+    - Ex: ***If** I **were** rich, I **would buy** a house.* (ความจริง: I am not rich, so I won't buy a house)
+  - were for all subjects
+    - Use: use were with I / he / she / it too (formal and in exams)
+    - Ex: ***If** I **were** you, I **would say** sorry.* (were = ใช้ were กับ I ได้ ใช้ให้คำแนะนำ)
+    - Ex: ***If** she **were** here, she **would help** us.* (were = ใช้กับ she ได้ ภาษาพูดอาจใช้ was)
+  - could / might instead of would
+    - Ex: ***If** I had more time, I **could** learn French.* (could = จะสามารถ)
+    - Ex: ***If** he tried harder, he **might** win.* (might = อาจจะ)
+  - First vs second
+    - Ex: ***If** I **have** time, I **will help** you.* (have = เป็นไปได้จริง อาจมีเวลา)
+    - Ex: ***If** I **had** time, I **would help** you.* (had = ความจริงคือไม่มีเวลา)
+  - Common mistake
+    - Ex: *If I would have a car, I would drive.* ✗ (ส่วนที่มี if ห้ามใช้ would)
+    - Ex: *If I had a car, I will drive.* ✗ (ส่วนผลลัพธ์ต้องใช้ would ไม่ใช่ will)
+    - Ex: ***If** I **had** a car, I **would drive**.* ✓ (had + would drive = ครบรูปแบบที่ 2)
+- Opposite from past
+  - Third conditional — imagining a different past that can't be changed
+  - Th: เงื่อนไขแบบที่ 3 (ตรงข้ามกับความจริงในอดีต)
+  - Form: If + S + had + V3 (past perfect), S + would have + V3
+  - Ex: ***If** I **had studied**, I **would have passed**.* (ความจริง: I didn't study, so I didn't pass)
+  - Ex: ***If** we **had left** earlier, we **would have caught** the train.* (ความจริง: ออกช้า จึงตกรถไฟ)
+  - Regrets and blame
+    - Ex: ***If** you **had told** me, I **would have helped** you.* (had told = เสียดายหรือตำหนิว่าไม่บอก)
+  - could have / might have
+    - Ex: ***If** she had run faster, she **could have won**.* (could have won = อาจชนะได้ แต่ไม่ได้ชนะ)
+    - Ex: ***If** I had seen him, I **might have said** hello.* (might have said = อาจจะทักทาย)
+  - Contractions
+    - Use: 'd can mean had or would — had is followed by V3, would by have
+    - Ex: ***If I'd known**, **I'd have come**.* (If I'd known = had known, I'd have = would have)
+  - Negative
+    - Ex: ***If** it **hadn't rained**, we **wouldn't have cancelled** the trip.* (hadn't rained = ความจริงคือฝนตก จึงยกเลิกทริป)
+  - Common mistake
+    - Ex: *If I would have known, I would have come.* ✗ (ส่วนที่มี if ใช้ had + V3 ห้ามใช้ would have)
+    - Ex: *If I had known, I would come.* ✗ (ส่วนผลลัพธ์ต้องเป็น would have + V3)
+    - Ex: ***If** I **had known**, I **would have come**.* ✓ (had known + would have come = ครบรูปแบบที่ 3)
+  - Mixed conditional
+    - Use: a past condition with a present result
+    - Form: If + had + V3, would + V1
+    - Ex: ***If** I **had slept** well last night, I **wouldn't be** tired now.* (had slept = อดีต / wouldn't be tired now = ผลยังอยู่ถึงปัจจุบัน)
