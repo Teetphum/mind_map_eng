@@ -138,6 +138,7 @@ results use the same links.
 | 24 | Very, enough, too | Draft |
 | 25 | So ... that, such ... that | Draft |
 | 26 | Another, other, the other, each other, one another | Draft |
+| 27 | Regular verb and Irregular verb | Draft |
 
 ## Roadmap
 

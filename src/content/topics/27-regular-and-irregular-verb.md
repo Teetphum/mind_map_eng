@@ -1,0 +1,186 @@
+---
+title: Regular verb and Irregular verb
+order: 27
+description: Regular -ed spelling and sound rules, and irregular verbs grouped by pattern
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Regular verb and Irregular verb
+
+- What is it
+  - Every verb has 3 main forms — the past forms are made in two different ways
+  - Th: กริยาปกติ และ กริยาไม่ปกติ (แบ่งตามวิธีเปลี่ยนเป็นช่อง 2 และช่อง 3)
+  - The 3 forms
+    - V1
+      - Use: base form — present simple, after to, after modals
+      - Ex: *I **play** every day.* (play = กริยาช่อง 1)
+    - V2
+      - Use: past simple
+      - Ex: *I **played** yesterday.* (played = กริยาช่อง 2)
+    - V3
+      - Use: perfect tenses (have + V3) and passive voice (be + V3)
+      - Ex: *I **have played** it before.* (played = กริยาช่อง 3 ดูหัวข้อ Tense และ Active and Passive voice)
+  - Regular vs irregular
+    - Use: regular = add -ed for V2 and V3 / irregular = change in its own way
+    - Ex: *work → worked → worked* (regular = เติม -ed เหมือนกันทั้งช่อง 2 และช่อง 3)
+    - Ex: *go → went → gone* (irregular = เปลี่ยนรูป ต้องท่องจำ)
+  - Most verbs are regular, but the most common verbs are irregular
+    - Ex: *be, have, do, go, get, make, say, see, take, come* (กริยาที่ใช้บ่อยที่สุดมักเป็นกริยาไม่ปกติ)
+- Regular verb
+  - Add -ed to make V2 and V3 — V2 and V3 are always the same
+  - Th: กริยาปกติ (เติม -ed)
+  - Form: V1 + -ed = V2 = V3
+  - Spelling rules
+    - Most verbs
+      - Form: + ed
+      - Ex: *work → worked, play → played, help → helped, watch → watched* (เติม -ed ได้เลย)
+    - Ends in e
+      - Form: + d
+      - Ex: *live → lived, like → liked, close → closed, smile → smiled* (ลงท้าย e เติมแค่ -d)
+    - Consonant + y
+      - Form: y → i + ed
+      - Ex: *study → studied, cry → cried, try → tried, carry → carried* (พยัญชนะ + y เปลี่ยน y เป็น i แล้วเติม -ed)
+    - Vowel + y
+      - Form: + ed (keep the y)
+      - Ex: *play → played, stay → stayed, enjoy → enjoyed* (สระ + y เติม -ed ได้เลย ไม่เปลี่ยน y)
+    - Short vowel + one consonant (one syllable)
+      - Form: double the last letter + ed
+      - Ex: *stop → stopped, plan → planned, drop → dropped, shop → shopped* (สระเสียงสั้นตัวเดียว + พยัญชนะตัวเดียว เพิ่มตัวสะกดอีกตัว)
+      - Ex: *fix → fixed, snow → snowed* (ลงท้าย x / w ไม่ต้องเพิ่มตัว)
+    - Two syllables, stress at the end
+      - Form: double the last letter + ed
+      - Ex: *preFER → preferred, adMIT → admitted, ocCUR → occurred* (เน้นเสียงพยางค์ท้าย เพิ่มตัวสะกด)
+      - Ex: *VISit → visited, OPen → opened, LISten → listened* (เน้นเสียงพยางค์แรก ไม่ต้องเพิ่มตัว)
+    - Ends in c
+      - Form: + ked
+      - Ex: *picnic → picnicked, panic → panicked* (ลงท้าย c เติม -ked)
+    - UK vs US
+      - Ex: *travel → travelled (UK) / traveled (US)* (อังกฤษเพิ่ม l อเมริกาไม่เพิ่ม ใช้ได้ทั้งสองแบบ)
+  - How to say -ed
+    - /t/
+      - Use: after voiceless sounds — p, k, s, sh, ch, f
+      - Ex: *stopped, looked, missed, washed, watched, laughed* (ออกเสียง -ed เป็น /t/)
+    - /d/
+      - Use: after voiced sounds — vowels, b, g, l, m, n, v, z
+      - Ex: *played, lived, called, cleaned, opened, cried* (ออกเสียง -ed เป็น /d/)
+    - /ɪd/
+      - Use: after t or d — adds an extra syllable
+      - Ex: *wanted, needed, started, decided, visited* (ออกเสียง -ed เป็น /ɪd/ เพิ่มพยางค์)
+    - Common mistake
+      - Ex: *walked = "walk-ed"* ✗ (หลัง k ไม่เพิ่มพยางค์ ออกเสียงว่า walkt)
+      - Ex: *wanted = "want-id"* ✓ (หลัง t ออกเสียงเพิ่มพยางค์)
+  - Common mistake
+    - Ex: *studyed, stoped, plaied* ✗ (ผิดกฎการเติม -ed)
+    - Ex: ***studied, stopped, played*** ✓ (studied = เปลี่ยน y เป็น i, stopped = เพิ่ม p, played = สระ + y เติม -ed)
+- Irregular verb
+  - V2 and V3 do not end in -ed — learn them by heart
+  - Th: กริยาไม่ปกติ (ต้องท่องจำ)
+  - Tip
+    - Use: learn them in groups by pattern — it is much easier than one by one
+  - A - A - A (all the same)
+    - Th: ทั้งสามช่องเหมือนกัน
+    - Ex: *cut → cut → cut* (ตัด)
+    - Ex: *put → put → put* (วาง)
+    - Ex: *hit → hit → hit* (ตี)
+    - Ex: *let → let → let* (ปล่อยให้)
+    - Ex: *set → set → set* (ตั้ง)
+    - Ex: *cost → cost → cost* (มีราคา)
+    - Ex: *shut → shut → shut* (ปิด)
+    - Ex: *hurt → hurt → hurt* (ทำให้เจ็บ)
+    - Ex: *read → read → read* (อ่าน: เขียนเหมือนกัน แต่ช่อง 2 และ 3 ออกเสียงว่า เร็ด)
+  - A - B - B (V2 = V3)
+    - Th: ช่อง 2 และช่อง 3 เหมือนกัน
+    - -ought / -aught
+      - Ex: *buy → bought → bought* (ซื้อ)
+      - Ex: *bring → brought → brought* (นำมา)
+      - Ex: *think → thought → thought* (คิด)
+      - Ex: *teach → taught → taught* (สอน)
+      - Ex: *catch → caught → caught* (จับ)
+    - ee / ea → e + t
+      - Ex: *sleep → slept → slept* (นอนหลับ)
+      - Ex: *keep → kept → kept* (เก็บ)
+      - Ex: *feel → felt → felt* (รู้สึก)
+      - Ex: *meet → met → met* (พบ)
+      - Ex: *leave → left → left* (ออกจาก)
+      - Ex: *mean → meant → meant* (หมายถึง)
+    - -d → -t
+      - Ex: *send → sent → sent* (ส่ง)
+      - Ex: *spend → spent → spent* (ใช้จ่าย)
+      - Ex: *build → built → built* (สร้าง)
+      - Ex: *lend → lent → lent* (ให้ยืม)
+    - Others
+      - Ex: *have → had → had* (มี)
+      - Ex: *make → made → made* (ทำ)
+      - Ex: *say → said → said* (พูด)
+      - Ex: *pay → paid → paid* (จ่าย)
+      - Ex: *find → found → found* (หา, พบ)
+      - Ex: *tell → told → told* (บอก)
+      - Ex: *sell → sold → sold* (ขาย)
+      - Ex: *lose → lost → lost* (ทำหาย, แพ้)
+      - Ex: *sit → sat → sat* (นั่ง)
+      - Ex: *stand → stood → stood* (ยืน)
+      - Ex: *understand → understood → understood* (เข้าใจ)
+      - Ex: *win → won → won* (ชนะ)
+      - Ex: *get → got → got / gotten (US)* (ได้รับ)
+  - A - B - C (all different)
+    - Th: ทั้งสามช่องต่างกัน
+    - i → a → u
+      - Ex: *begin → began → begun* (เริ่ม)
+      - Ex: *drink → drank → drunk* (ดื่ม)
+      - Ex: *swim → swam → swum* (ว่ายน้ำ)
+      - Ex: *sing → sang → sung* (ร้องเพลง)
+      - Ex: *ring → rang → rung* (สั่นกระดิ่ง, โทร)
+    - V3 ends in -n / -en
+      - Ex: *eat → ate → eaten* (กิน)
+      - Ex: *take → took → taken* (เอาไป)
+      - Ex: *give → gave → given* (ให้)
+      - Ex: *write → wrote → written* (เขียน)
+      - Ex: *drive → drove → driven* (ขับ)
+      - Ex: *speak → spoke → spoken* (พูด)
+      - Ex: *break → broke → broken* (ทำแตก)
+      - Ex: *choose → chose → chosen* (เลือก)
+      - Ex: *forget → forgot → forgotten* (ลืม)
+      - Ex: *see → saw → seen* (เห็น)
+      - Ex: *know → knew → known* (รู้)
+      - Ex: *fly → flew → flown* (บิน)
+      - Ex: *wear → wore → worn* (สวมใส่)
+      - Ex: *fall → fell → fallen* (ตก)
+    - Others
+      - Ex: *be → was / were → been* (เป็น, อยู่, คือ)
+      - Ex: *do → did → done* (ทำ)
+      - Ex: *go → went → gone* (ไป)
+  - A - B - A (V1 = V3)
+    - Th: ช่อง 1 และช่อง 3 เหมือนกัน
+    - Ex: *come → came → come* (มา)
+    - Ex: *become → became → become* (กลายเป็น)
+    - Ex: *run → ran → run* (วิ่ง)
+  - Both forms are OK
+    - Use: -ed (common in US) or -t (common in UK)
+    - Ex: *learn → learned / learnt* (เรียนรู้)
+    - Ex: *dream → dreamed / dreamt* (ฝัน)
+    - Ex: *burn → burned / burnt* (เผา, ไหม้)
+  - Easy to confuse
+    - fall vs feel
+      - Ex: *fall → fell → fallen* (ตก)
+      - Ex: *feel → felt → felt* (รู้สึก)
+    - find vs found
+      - Ex: *find → found → found* (หา, พบ)
+      - Ex: *found → founded → founded* (ก่อตั้ง เป็นกริยาปกติ)
+    - lie vs lay
+      - Ex: *lie → lay → lain* (นอนลง อกรรมกริยา ไม่มีกรรม)
+      - Ex: *lay → laid → laid* (วางลง สกรรมกริยา มีกรรม)
+      - Ex: *lie → lied → lied* (โกหก เป็นกริยาปกติ)
+    - rise vs raise
+      - Ex: *rise → rose → risen* (ขึ้น ลอยขึ้น ไม่มีกรรม)
+      - Ex: *raise → raised → raised* (ยกขึ้น มีกรรม เป็นกริยาปกติ)
+    - been vs gone
+      - Ex: *She **has been** to Japan.* (has been = เคยไปและกลับมาแล้ว)
+      - Ex: *She **has gone** to Japan.* (has gone = ไปแล้ว ตอนนี้ยังอยู่ที่นั่น)
+  - Common mistake
+    - Ex: *goed, buyed, eated, catched* ✗ (กริยาไม่ปกติห้ามเติม -ed)
+    - Ex: *She has went home.* ✗ (หลัง have / has ต้องใช้ช่อง 3 gone)
+    - Ex: *She **has gone** home.* ✓ (gone = ช่อง 3 ของ go)
+    - Ex: *She drunk the milk.* ✗ (past simple ใช้ช่อง 2 drank)
+    - Ex: *She **drank** the milk.* ✓ (drank = ช่อง 2 ของ drink)
