@@ -1,0 +1,102 @@
+---
+title: Short response
+order: 22
+description: Short responses to agree — negative (neither, either) and positive (so, too)
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Short response
+
+- What is it
+  - A short reply that agrees with what someone said, without repeating the whole sentence
+  - Th: การตอบรับสั้นๆ (เห็นด้วยหรือเป็นเหมือนกัน เช่น ฉันก็เหมือนกัน)
+  - Ex: *I like tea. — **So do I**.* (So do I = ฉันก็ชอบเหมือนกัน)
+  - Ex: *I don't like tea. — **Neither do I**.* (Neither do I = ฉันก็ไม่ชอบเหมือนกัน)
+  - Two types
+    - Use: negative statement → negative response / positive statement → positive response
+  - Which helping verb?
+    - Use: copy the helping verb from the first sentence (be, have, can, will ...)
+    - Use: no helping verb → do / does / did
+    - Ex: *She **is** tired. — So **am** I.* (is → am = ใช้ be ตามประโยคแรก ผันตามประธาน I)
+    - Ex: *He **can** drive. — So **can** I.* (can → can)
+    - Ex: *They **went** home. — So **did** we.* (went = ไม่มีกริยาช่วย อดีตใช้ did)
+    - Ex: *I **like** jazz. — So **does** my brother.* (like = ไม่มีกริยาช่วย ประธาน my brother ใช้ does)
+- Negative
+  - Agreeing with a negative statement — "me neither"
+  - Th: ในลักษณะปฏิเสธ (ก็ไม่...เหมือนกัน)
+  - neither / nor
+    - Form: Neither / Nor + auxiliary + S
+    - Use: auxiliary comes before the subject, and it is positive
+    - Ex: *I can't swim. — **Neither can** I.* (Neither can I = ฉันก็ว่ายน้ำไม่เป็นเหมือนกัน)
+    - Ex: *She isn't hungry. — **Nor am** I.* (Nor am I = ฉันก็ไม่หิวเหมือนกัน nor ใช้แทน neither ได้)
+    - Ex: *Tom didn't come. — **Neither did** Anna.* (Neither did Anna = แอนนาก็ไม่ได้มาเหมือนกัน)
+    - Ex: *I haven't seen it. — **Neither have** we.* (Neither have we = พวกเราก็ยังไม่เคยดู)
+  - either
+    - Form: S + auxiliary + not + either
+    - Use: auxiliary is negative, either goes at the end
+    - Ex: *I can't swim. — I **can't either**.* (can't either = ฉันก็ว่ายไม่เป็น)
+    - Ex: *She doesn't eat meat. — Her sister **doesn't either**.* (doesn't either = น้องสาวก็ไม่กิน)
+  - Same meaning
+    - Ex: *Neither do I. = I don't either. = Me neither.* (สามแบบความหมายเดียวกัน)
+  - Me neither
+    - Use: informal, spoken English
+    - Ex: *I don't like Mondays. — **Me neither**.* (Me neither = ภาษาพูด ฉันก็ไม่ชอบ)
+  - Negative words
+    - Use: never / hardly / no / nobody also make a negative statement
+    - Ex: *I **never** drink coffee. — **Neither do** I.* (never = ประโยคปฏิเสธ จึงตอบด้วย neither)
+  - Common mistake
+    - Ex: *I don't like it. — Neither don't I.* ✗ (neither เป็นปฏิเสธอยู่แล้ว กริยาช่วยต้องเป็นบอกเล่า)
+    - Ex: *I don't like it. — Neither I do.* ✗ (หลัง neither ต้องสลับ กริยาช่วยมาก่อนประธาน)
+    - Ex: *I don't like it. — I don't too.* ✗ (ประโยคปฏิเสธใช้ either ไม่ใช่ too)
+    - Ex: *I don't like it. — Me too.* ✗ (ประโยคปฏิเสธใช้ Me neither)
+- Positive
+  - Agreeing with a positive statement — "me too"
+  - Th: ในลักษณะบอกเล่า (ก็...เหมือนกัน)
+  - so
+    - Form: So + auxiliary + S
+    - Use: auxiliary comes before the subject
+    - Ex: *I'm tired. — **So am** I.* (So am I = ฉันก็เหนื่อยเหมือนกัน)
+    - Ex: *She likes pizza. — **So do** I.* (So do I = ฉันก็ชอบเหมือนกัน)
+    - Ex: *We went to the beach. — **So did** they.* (So did they = พวกเขาก็ไปเหมือนกัน)
+    - Ex: *I'll be there. — **So will** Tom.* (So will Tom = ทอมก็จะไปเหมือนกัน)
+  - too
+    - Form: S + auxiliary + too
+    - Use: normal word order, too goes at the end
+    - Ex: *I'm tired. — I **am too**.* (am too = ฉันก็เหนื่อย)
+    - Ex: *She likes pizza. — Her friends **do too**.* (do too = เพื่อนๆ ก็ชอบ)
+  - Same meaning
+    - Ex: *So do I. = I do too. = Me too.* (สามแบบความหมายเดียวกัน)
+  - Me too
+    - Use: informal, spoken English
+    - Ex: *I love this song. — **Me too**!* (Me too = ภาษาพูด ฉันก็ชอบ)
+  - so I do vs so do I
+    - Ex: *I like tea. — **So do I**.* (So do I = ฉันก็ชอบเหมือนกัน เห็นด้วยกับอีกคน)
+    - Ex: *You like tea! — **So I do**.* (So I do = จริงด้วย ยอมรับเรื่องของตัวเอง ความหมายต่างกัน)
+  - Common mistake
+    - Ex: *I'm hungry. — So do I.* ✗ (ประโยคแรกใช้ be ต้องตอบ So am I)
+    - Ex: *She can sing. — So does he.* ✗ (ประโยคแรกใช้ can ต้องตอบ So can he)
+    - Ex: *I like it. — So I like.* ✗ (หลัง so ใช้กริยาช่วย ไม่ใช่กริยาหลัก)
+- Disagreeing
+  - Saying you are different from the speaker
+  - Th: ตอบว่าไม่เหมือนกัน
+  - Use: positive statement → negative reply / negative statement → positive reply
+  - Ex: *I like horror films. — Oh, I **don't**.* (don't = ฉันไม่ชอบ ต่างจากคุณ)
+  - Ex: *I can't swim. — Really? I **can**.* (can = ฉันว่ายเป็น ต่างจากคุณ)
+  - Ex: *I'm not tired. — I **am**.* (am = ฉันเหนื่อย)
+- Short answers
+  - Answering a yes / no question with Yes / No + subject + auxiliary
+  - Th: การตอบคำถาม yes / no แบบสั้น
+  - Form: Yes, + S + auxiliary / No, + S + auxiliary + not
+  - Ex: *Do you like it? — **Yes, I do**.* (Yes, I do = ตอบสั้น ไม่ต้องพูดทั้งประโยค)
+  - Ex: *Is she here? — **No, she isn't**.* (No, she isn't = ใช้ be ตามคำถาม)
+  - Ex: *Can you drive? — **Yes, I can**.* (Yes, I can = ใช้ can ตามคำถาม)
+  - No short form in a positive answer
+    - Ex: *Are you ready? — Yes, I'm.* ✗ (คำตอบบอกเล่าห้ามย่อ)
+    - Ex: *Are you ready? — **Yes, I am**.* ✓ (I am = ใช้รูปเต็ม)
+  - think so / hope not
+    - Ex: *Is it going to rain? — **I think so**.* (I think so = ฉันคิดว่าใช่)
+    - Ex: *Will it be cold? — **I hope not**.* (I hope not = หวังว่าจะไม่)
+    - Ex: *Is he coming? — **I don't think so**.* (I don't think so = ไม่คิดว่าใช่)
+  - See Special verb and Question tag

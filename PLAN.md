@@ -133,6 +133,7 @@ results use the same links.
 | 19 | Wish | Draft |
 | 20 | Comparison | Draft |
 | 21 | Question tag | Draft |
+| 22 | Short response | Draft |
 
 ## Roadmap
 
