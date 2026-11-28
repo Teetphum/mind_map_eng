@@ -128,7 +128,8 @@ svg.markmap.mm-themed .markmap-node:has(> circle) > .markmap-foreign {
   cursor: pointer;
 }
 
-svg.markmap.mm-themed .markmap-node:has(> circle) > .markmap-foreign > div {
+/* Rounded, for the hover tint and the selected-node ring */
+svg.markmap.mm-themed .markmap-node > .markmap-foreign > div {
   border-radius: 4px;
   transition: background-color 120ms ease;
 }

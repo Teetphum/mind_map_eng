@@ -18,8 +18,18 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
 ---
 
 <div class="mindmap" data-mindmap>
-  <svg class="mm-themed" aria-label="Mind map"></svg>
+  <svg
+    class="mm-themed"
+    tabindex="0"
+    role="application"
+    aria-roledescription="mind map"
+    aria-label="Mind map. Arrow keys move between nodes, Enter opens or closes a node."
+  ></svg>
   <script type="application/json" data-mindmap-data set:html={payload} />
+  <!-- Screen reader: what the keyboard just moved to -->
+  <div class="visually-hidden" aria-live="polite" data-mindmap-live></div>
+  <!-- "Link copied" -->
+  <div class="toast" role="status" data-mindmap-toast></div>
 </div>
 
 <script>
@@ -71,28 +81,181 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
     await mm.setData(fresh());
     await mm.fit();
 
-    // ---- Click a node's text to open / close it (markmap only listens on the small dot) ----
+    // ---- Tree helpers ----
+    // markmap's `state.path` is a chain of node ids ("1.4.9"); links use
+    // child indexes from the root ("3.0"), see PLAN.md › Links to a node.
+
+    const ids = (node: INode) => node.state.path.split('.').map(Number);
+
+    /** The node at an id path, or its nearest ancestor still on screen (not inside a closed branch). */
+    function nodeAt(path: string): INode | undefined {
+      const [first, ...rest] = path.split('.').map(Number);
+      const root = mm.state.data;
+      if (!root || root.state.id !== first) return root;
+      let node: INode = root;
+      for (const id of rest) {
+        const child: INode | undefined = node.payload?.fold
+          ? undefined
+          : node.children?.find((c) => c.state.id === id);
+        if (!child) break;
+        node = child;
+      }
+      return node;
+    }
+
+    const parentOf = (node: INode) => {
+      const chain = ids(node);
+      return chain.length > 1 ? nodeAt(chain.slice(0, -1).join('.')) : undefined;
+    };
+
+    /** "3.0" style link path ("" = the root). */
+    function indexPath(node: INode): string {
+      const out: number[] = [];
+      let at = mm.state.data;
+      for (const id of ids(node).slice(1)) {
+        const i = at?.children?.findIndex((c) => c.state.id === id) ?? -1;
+        if (i < 0) break;
+        out.push(i);
+        at = at!.children![i];
+      }
+      return out.join('.');
+    }
+
+    const nodeOf = (el: Element | null) =>
+      (el?.closest('g.markmap-node') as (Element & { __data__?: INode }) | null)?.__data__;
+
+    const isOpen = (node: INode) => Boolean(node.children?.length) && !node.payload?.fold;
+
+    /** Node text for screen readers and the toast; label tags spelled out ("Ex" → "Example:"). */
+    const TAG_WORDS: Record<string, string> = { Form: 'Form:', Use: 'Use:', Ex: 'Example:', Th: 'Thai:' };
+    function label(node: INode) {
+      const body = new DOMParser().parseFromString(node.content, 'text/html').body;
+      const tag = body.querySelector('.mm-tag');
+      if (tag?.textContent) tag.textContent = TAG_WORDS[tag.textContent] ?? tag.textContent;
+      return (body.textContent ?? '').replace(/\s+/g, ' ').trim();
+    }
+
+    // ---- Selected node: keyboard position, ring, URL, "Copy link" ----
+
+    let selectedPath = mm.state.data?.state.path ?? '';
+    const ring = document.createElement('style');
+    container.append(ring);
+
+    const selected = () => nodeAt(selectedPath);
+
+    /** Select a node: ring it, and point the URL at it so the address bar is a link to it. */
+    function select(node: INode) {
+      selectedPath = node.state.path;
+      ring.textContent =
+        `.mindmap svg:focus .markmap-node[data-path="${selectedPath}"] > .markmap-foreign > div` +
+        `{ box-shadow: inset 0 0 0 1.5px var(--focus); background: color-mix(in srgb, var(--focus) 10%, transparent); }`;
+      const idx = indexPath(node);
+      const url = location.pathname + location.search + (idx ? `#n=${idx}` : '');
+      if (url !== location.pathname + location.search + location.hash) history.replaceState(null, '', url);
+    }
+
+    async function toggle(node: INode, recursive = false) {
+      const opening = Boolean(node.payload?.fold);
+      await mm.toggleNode(node, recursive);
+      if (opening) await showBranch(node);
+    }
+
+    // ---- Mouse: click a node's text to open / close it (markmap only listens on the small dot) ----
 
     svg.addEventListener('click', async (e) => {
       const target = e.target as Element;
-      const fo = target.closest('foreignObject.markmap-foreign');
-      if (!fo || target.closest('a')) return;
+      const node = nodeOf(target);
+      if (!node || target.closest('a')) return;
       // Selecting text to copy it is not a click on the node
       if (window.getSelection()?.toString()) return;
-      const node = (fo.parentElement as (Element & { __data__?: INode }) | null)?.__data__;
-      if (!node?.children?.length) return;
-      const opening = Boolean(node.payload?.fold);
-      // Ctrl/⌘-click = the whole branch, same as markmap does on the dot
-      await mm.toggleNode(node, IS_MAC ? e.metaKey : e.ctrlKey);
-      if (opening) await showBranch(node);
+      select(node);
+      // The dot toggles by itself (markmap); the text toggles here.
+      // Ctrl/⌘-click = the whole branch, same as markmap does on the dot.
+      if (target.closest('foreignObject') && node.children?.length) {
+        await toggle(node, IS_MAC ? e.metaKey : e.ctrlKey);
+      }
     });
 
+    // ---- Keyboard ----
+
+    const live = container.querySelector<HTMLElement>('[data-mindmap-live]')!;
+    function announce(node: INode) {
+      const n = node.children?.length ?? 0;
+      const state = n ? `, ${isOpen(node) ? 'open' : 'closed'}, ${n} ${n === 1 ? 'item' : 'items'}` : '';
+      live.textContent = `${label(node)}${state}, level ${node.state.depth}`;
+    }
+
+    function sibling(node: INode, step: 1 | -1) {
+      const parent = parentOf(node);
+      const list = parent?.children ?? [];
+      return list[list.indexOf(node) + step];
+    }
+
+    svg.addEventListener('keydown', async (e) => {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      const node = selected();
+      if (!node) return;
+      let next: INode | undefined;
+      switch (e.key) {
+        case 'ArrowRight':
+          if (node.children?.length && !isOpen(node)) await toggle(node);
+          else next = node.children?.[0];
+          break;
+        case 'ArrowLeft':
+          if (isOpen(node)) await toggle(node);
+          else next = parentOf(node);
+          break;
+        case 'ArrowDown':
+          next = sibling(node, 1);
+          break;
+        case 'ArrowUp':
+          next = sibling(node, -1);
+          break;
+        case 'Home':
+          next = mm.state.data;
+          break;
+        case 'Enter':
+        case ' ':
+          if (node.children?.length) await toggle(node);
+          break;
+        default:
+          return;
+      }
+      e.preventDefault();
+      const now = next ?? node;
+      select(now);
+      announce(now);
+      if (next) await panIntoView([next]);
+    });
+
+    // Tabbing into the map: show where the keyboard is.
+    let pointerFocus = false;
+    svg.addEventListener('pointerdown', () => (pointerFocus = true));
+    svg.addEventListener('focus', () => {
+      const node = selected();
+      if (!pointerFocus && node) {
+        select(node);
+        announce(node);
+        panIntoView([node]);
+      }
+      pointerFocus = false;
+    });
+
+    // ---- Panning ----
+
     /** After opening a node, pan just enough to bring its children on screen. */
-    function showBranch(node: INode) {
+    const showBranch = (node: INode) => panIntoView([node, ...(node.children ?? [])], node.children);
+
+    /**
+     * Pan (no zoom) just enough to bring these nodes on screen. If they are too
+     * wide to fit (phones), line up `alignWhenWide` on the left instead: for a
+     * branch that is the children, which is what the reader opened it to see.
+     */
+    function panIntoView(nodes: INode[], alignWhenWide: INode[] = nodes) {
       const svgEl = mm.svg.node() as SVGSVGElement & { __zoom?: ZoomTransform };
       const t = svgEl.__zoom;
-      if (!t) return;
-      const rects = [node, ...(node.children ?? [])].map((n) => n.state.rect);
+      if (!t || !nodes.length) return;
+      const rects = nodes.map((n) => n.state.rect);
       const x1 = Math.min(...rects.map((r) => r.x)) * t.k + t.x;
       const y1 = Math.min(...rects.map((r) => r.y)) * t.k + t.y;
       const x2 = Math.max(...rects.map((r) => r.x + r.width)) * t.k + t.x;
@@ -100,14 +263,11 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
       const { width: W, height: H } = svgEl.getBoundingClientRect();
       // Keep clear of the toolbar in the bottom-right corner
       const pad = { top: 16, right: 16, bottom: 72, left: 16 };
-      // Shift each axis only if something is off screen; when the branch is
-      // too big to fit, line up its start instead.
+      // Shift each axis only if something is off screen; too tall → line up the top.
       const shift = (lo: number, hi: number, min: number, max: number) =>
         hi - lo > max - min ? min - lo : lo < min ? min - lo : hi > max ? max - hi : 0;
-      // Too wide (phones): line up the children, not the node just clicked;
-      // the children are what the reader opened it to see.
-      const childX = Math.min(...rects.slice(1).map((r) => r.x)) * t.k + t.x;
-      const dx = x2 - x1 > W - pad.left - pad.right ? pad.left - childX : shift(x1, x2, pad.left, W - pad.right);
+      const alignX = Math.min(...alignWhenWide.map((n) => n.state.rect.x)) * t.k + t.x;
+      const dx = x2 - x1 > W - pad.left - pad.right ? pad.left - alignX : shift(x1, x2, pad.left, W - pad.right);
       const dy = shift(y1, y2, pad.top, H - pad.bottom);
       if (!dx && !dy) return;
       const target = t.translate(dx / t.k, dy / t.k);
@@ -131,7 +291,24 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
       content: Toolbar.icon('M10 9l-4-4h3v-3h2v3h3zM10 11l4 4h-3v3h-2v-3h-3z'),
       onClick: reset,
     });
-    toolbar.setItems(['zoomIn', 'zoomOut', 'fit', 'expandAll', 'reset']);
+    toolbar.register({
+      id: 'copyLink',
+      title: 'Copy link to selected node',
+      // Lucide "link" (24px grid), scaled to the toolbar's 20px grid
+      content: Toolbar.icon(
+        'M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71',
+        {
+          fill: 'none',
+          stroke: 'currentColor',
+          'stroke-width': '2',
+          'stroke-linecap': 'round',
+          'stroke-linejoin': 'round',
+          transform: 'scale(0.8333)',
+        },
+      ),
+      onClick: copyLink,
+    });
+    toolbar.setItems(['zoomIn', 'zoomOut', 'fit', 'expandAll', 'reset', 'copyLink']);
 
     // markmap-toolbar renders clickable <div>s; make them real keyboard buttons.
     toolbar.el.setAttribute('role', 'toolbar');
@@ -161,9 +338,30 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
 
     async function reset() {
       mm.state.highlight = undefined;
-      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
       await mm.setData(fresh());
+      if (mm.state.data) select(mm.state.data); // also clears #n= from the URL
       await mm.fit();
+    }
+
+    const toast = container.querySelector<HTMLElement>('[data-mindmap-toast]')!;
+    let toastTimer: number | undefined;
+    function showToast(text: string) {
+      toast.textContent = text;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    async function copyLink() {
+      const node = selected() ?? mm.state.data;
+      if (!node) return;
+      select(node); // the URL now points at it
+      try {
+        await navigator.clipboard.writeText(location.href);
+        showToast(`Link copied: ${label(node)}`);
+      } catch {
+        showToast('Could not copy. The address bar has the link.');
+      }
     }
 
     // ---- Reveal a node (search result, or #n=0.2.1 in the URL) ----
@@ -179,6 +377,7 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
       // Open the found node one level too, so a category shows what's inside.
       if (node.payload?.fold) node.payload = { ...node.payload, fold: 0 };
       await mm.setHighlight(node);
+      select(node); // arrow keys carry on from here
       await focus(node);
     }
 
@@ -203,6 +402,9 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
     window.addEventListener('mindmap:reveal', (e) => {
       const path = (e as CustomEvent<string>).detail;
       history.replaceState(null, '', `#n=${path}`);
+      // Hand the keyboard to the map, so arrow keys work from the found node
+      pointerFocus = true; // (no extra pan / announcement from the focus handler)
+      svg.focus({ preventScroll: true });
       reveal(path);
     });
     window.addEventListener('hashchange', () => {
@@ -244,6 +446,51 @@ const payload = JSON.stringify({ root, options }).replace(/</g, '\\u003c');
     height: 100%;
     /* Pinch and drag belong to the map, not the page */
     touch-action: none;
+  }
+
+  /* Focus shows as a ring on the selected node instead (MindMap script) */
+  svg:focus,
+  svg:focus-visible {
+    outline: none;
+  }
+
+  /* ---- "Link copied" ---- */
+
+  .toast {
+    position: absolute;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 3.75rem);
+    max-width: min(24rem, calc(100% - 2rem));
+    padding: 0.5rem 0.8rem;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface-raised);
+    box-shadow: var(--shadow);
+    font-size: 0.85rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateY(4px);
+    transition:
+      opacity 150ms ease,
+      transform 150ms ease;
+    pointer-events: none;
+  }
+
+  .toast:global(.show) {
+    opacity: 1;
+    transform: none;
+  }
+
+  .toast:empty {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .toast {
+      transition: none;
+    }
   }
 
   /* ---- Toolbar (markmap-toolbar markup, styled here instead of its CSS) ---- */

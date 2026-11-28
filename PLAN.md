@@ -120,6 +120,12 @@ Thai note rules:
 - Click a node's text (or its dot) to open / close it; Ctrl/⌘-click does the whole branch.
 - Opening a node pans the map just enough to show its children (on phones: lines them up on the left).
 - Selecting text doesn't toggle, so examples can still be copied.
+- One **selected node**: set by a click, the arrow keys, a search result or a `#n=` link.
+  It has a ring while the map has focus, and the URL always points at it (`#n=…`).
+- Toolbar **Copy link** copies the selected node's link (toast confirms which node).
+- Keyboard (map focused): ←/→ close/open or go to parent/first child, ↑/↓ siblings,
+  Enter/Space open/close, Home = root. A live region reads each node out for screen readers.
+- Picking a search result hands the keyboard to the map, so arrows carry on from there.
 
 ### Links to a node
 
