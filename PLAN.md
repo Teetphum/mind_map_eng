@@ -10,6 +10,17 @@ Personal project → portfolio.
 - `main` — deploy only (GitHub Pages builds from here)
 - `dev` — all development work; merge into `main` to release
 
+## Deploy
+
+`.github/workflows/deploy.yml` builds and deploys on every push to `main` (or
+manually via *Run workflow*). `site` / `base` in `astro.config.mjs` come from
+`actions/configure-pages` (`SITE_ORIGIN` / `SITE_BASE`), so the repo name is
+never hard-coded. Locally they are unset and the site is served at `/`.
+
+Internal links must go through `withBase()` (`src/lib/topics.ts`), never a bare `/path`.
+
+One-time setup: repo **Settings → Pages → Source: GitHub Actions**.
+
 ## Stack
 
 | Concern | Choice |

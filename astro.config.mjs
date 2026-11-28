@@ -1,5 +1,9 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-// `site` and `base` will be set in step 4 (GitHub Pages deploy).
-export default defineConfig({});
+// On GitHub Actions, `site` and `base` come from actions/configure-pages
+// (e.g. https://<user>.github.io and /<repo>). Locally both are unset → served at /.
+export default defineConfig({
+  site: process.env.SITE_ORIGIN || undefined,
+  base: process.env.SITE_BASE || undefined,
+});
