@@ -1,0 +1,107 @@
+---
+title: Wish
+order: 19
+description: Using wish for blessings, for wants, and for wishes opposite to reality
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Wish
+
+- What is it
+  - A verb that shows what we want, or what we wish were different
+  - Th: การใช้ wish (ปรารถนา, อยากให้, ขอให้)
+  - Three uses
+    - Use: blessing / want / wish opposite to reality
+    - Ex: *I **wish** you good luck.* (wish = อวยพร)
+    - Ex: *I **wish** to see the manager.* (wish = ต้องการ แบบสุภาพ)
+    - Ex: *I **wish** I **were** taller.* (wish = อยากให้เป็นแบบนั้น แต่ความจริงไม่ใช่)
+  - wish vs hope
+    - Use: hope = possible, real / wish = impossible or unlikely
+    - Ex: *I **hope** you **pass** the exam.* (hope = เป็นไปได้จริง ใช้ tense ปกติ)
+    - Ex: *I **wish** I **had** more time.* (wish = ความจริงคือไม่มีเวลา)
+    - Ex: *I wish you pass the exam.* ✗ (เรื่องที่เป็นไปได้จริงในอนาคต ใช้ hope)
+- Blessing
+  - Wishing someone something good
+  - Th: ใช้ในการอวยพร
+  - Form: S + wish + person + noun
+  - Ex: *I **wish** you a happy birthday.* (wish you = อวยพรให้คุณ ตามด้วยคำนาม a happy birthday)
+  - Ex: *We **wish** you a Merry Christmas.* (wish = อวยพรวันคริสต์มาส)
+  - Ex: *I **wish** you good luck / success / all the best.* (คำอวยพรที่ใช้บ่อย: โชคดี / ประสบความสำเร็จ / สิ่งดีๆ ทั้งปวง)
+  - Best wishes
+    - Use: wish as a noun — at the end of cards and emails
+    - Ex: ***Best wishes**, Anna* (Best wishes = ด้วยความปรารถนาดี ใช้ลงท้ายจดหมาย)
+    - Ex: *Please send him my **best wishes**.* (best wishes = ฝากความปรารถนาดีไปให้เขา)
+  - May + S + V1
+    - Use: another formal way to bless someone
+    - Ex: ***May** you **be** happy forever.* (May = ขอให้ ตามด้วยกริยารูปเดิม)
+    - Ex: ***May** all your dreams **come** true.* (come = รูปเดิม ไม่เติม s)
+  - Common mistake
+    - Ex: *I wish you have a happy birthday.* ✗ (อวยพรใช้ wish + คน + คำนาม ไม่ใช่ประโยค)
+    - Ex: *I **hope** you **have** a happy birthday.* ✓ (hope = ถ้าต้องการใช้ประโยคเต็ม ใช้ hope)
+- Want
+  - A formal way to say what you want to do
+  - Th: ใช้แสดงถึงความปรารถนาหรือความต้องการ
+  - Form: S + wish + to + V1
+  - Use: = want / would like — polite and formal
+  - Ex: *I **wish to** speak to the manager.* (wish to = ต้องการ สุภาพกว่า want)
+  - Ex: *Do you **wish to** leave a message?* (wish to = ต้องการไหม ใช้ในงานบริการ)
+  - Form: S + wish + person + to + V1
+  - Ex: *The teacher **wishes** us **to** be on time.* (wishes us to = ต้องการให้พวกเราตรงเวลา)
+  - Negative
+    - Ex: *I don't **wish to** be rude, but ...* (don't wish to = ไม่ได้ต้องการจะ เป็นคำพูดก่อนแย้งอย่างสุภาพ)
+  - want vs wish to
+    - Ex: *I **want to** go home.* (want = ภาษาพูดทั่วไป)
+    - Ex: *I **wish to** go home.* (wish to = ภาษาทางการ ฟังสุภาพ)
+- Opposite to reality
+  - Wishing that something were different from the truth
+  - Th: ใช้แสดงถึงความปรารถนาที่ตรงข้ามกับความเป็นจริง
+  - Use: move the tense one step back, like an If-clause (see If-Clause)
+  - Present wish
+    - Wish about now — the opposite of the present truth
+    - Form: S + wish + S + V2 / were
+    - Ex: *I **wish** I **knew** the answer.* (knew = ความจริงคือตอนนี้ไม่รู้คำตอบ)
+    - Ex: *I **wish** I **had** a car.* (had = ความจริงคือไม่มีรถ)
+    - Ex: *She **wishes** she **lived** near the sea.* (lived = ความจริงคือเธอไม่ได้อยู่ใกล้ทะเล)
+    - were for all subjects
+      - Ex: *I **wish** I **were** taller.* (were = ใช้ were กับ I ได้ ความจริงคือไม่สูง)
+      - Ex: *He **wishes** he **were** rich.* (were = ใช้กับ he ได้ ภาษาพูดอาจใช้ was)
+    - could
+      - Ex: *I **wish** I **could** swim.* (could = อยากว่ายน้ำเป็น ความจริงคือว่ายไม่เป็น)
+    - Real fact behind it
+      - Ex: *I wish I **weren't** so busy.* (ความจริง: I am busy)
+    - Common mistake
+      - Ex: *I wish I know the answer.* ✗ (ตรงข้ามความจริงในปัจจุบันต้องใช้ V2 knew)
+      - Ex: *I wish I am taller.* ✗ (ต้องใช้ were)
+  - Past wish
+    - Wish about the past — a regret about something that already happened
+    - Form: S + wish + S + had + V3
+    - Ex: *I **wish** I **had studied** harder.* (had studied = ความจริงคือไม่ได้ตั้งใจเรียน เสียดาย)
+    - Ex: *She **wishes** she **hadn't said** that.* (hadn't said = ความจริงคือพูดไปแล้ว เสียใจ)
+    - Ex: *I **wish** you **had told** me.* (had told = ความจริงคือคุณไม่ได้บอก)
+    - could have + V3
+      - Ex: *I **wish** I **could have** come to your party.* (could have come = อยากไปได้ แต่ไปไม่ได้)
+    - Common mistake
+      - Ex: *I wish I studied harder last year.* ✗ (เรื่องในอดีตต้องใช้ had + V3)
+      - Ex: *I wish I would have studied.* ✗ (ห้ามใช้ would have หลัง wish)
+  - Future wish
+    - Wish someone would change — often a complaint
+    - Form: S + wish + S + would + V1
+    - Ex: *I **wish** it **would** stop raining.* (would stop = อยากให้ฝนหยุด แต่ยังไม่หยุด)
+    - Ex: *I **wish** you **would** listen to me.* (would listen = บ่นว่าคุณไม่ฟัง อยากให้เปลี่ยน)
+    - Ex: *I **wish** he **wouldn't** drive so fast.* (wouldn't drive = รำคาญที่เขาขับเร็ว)
+    - Not with I
+      - Ex: *I wish I would be taller.* ✗ (wish + would ใช้กับคนอื่นหรือสิ่งอื่น ไม่ใช้กับตัวเอง)
+      - Ex: *I **wish** I **were** taller.* ✓ (were = เรื่องตัวเองใช้ V2 / were)
+  - Summary
+    - Now
+      - Form: wish + V2 / were / could
+    - Past
+      - Form: wish + had + V3
+    - Change in the future
+      - Form: wish + would + V1
+  - If only
+    - Use: = I wish, but stronger
+    - Ex: ***If only** I **had** more money!* (If only = ถ้าเพียงแต่ ความหมายเหมือน wish แต่เข้มข้นกว่า)
+    - Ex: ***If only** I **had listened** to you!* (had listened = เสียดายเรื่องในอดีต)
