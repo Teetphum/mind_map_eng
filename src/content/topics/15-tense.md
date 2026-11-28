@@ -1,0 +1,285 @@
+---
+title: Tense
+order: 15
+description: The 12 tenses — form, use, signal words, and common mistakes
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Tense
+
+- What is it
+  - The verb form that shows when an action happens, and whether it is finished or still going on
+  - Th: กาล (Tense) รูปกริยาที่บอกเวลาของการกระทำ และบอกว่าทำเสร็จแล้วหรือยังทำอยู่
+  - Ex: *I **eat**. / I **ate**. / I **will eat**.* (eat, ate, will eat = เปลี่ยนรูปกริยาเพื่อบอกเวลา ปัจจุบัน อดีต อนาคต)
+  - 3 times × 4 aspects = 12 tenses
+    - Use: time = present / past / future
+    - Use: aspect = simple / continuous / perfect / perfect continuous
+    - Th: เวลา 3 แบบ คูณ ลักษณะการกระทำ 4 แบบ ได้ 12 tense
+  - Thai vs English
+    - Use: Thai adds time words (แล้ว, กำลัง, จะ) — English changes the verb itself
+    - Ex: *ฉันกินข้าวแล้ว → I **have eaten**.* (have eaten = ภาษาไทยเติม แล้ว แต่ภาษาอังกฤษเปลี่ยนรูปกริยา)
+- Verb forms you need
+  - V1 = base form
+    - Ex: *go, eat, play* (กริยาช่อง 1 รูปเดิม)
+  - V1 + s / es = with he, she, it in present simple
+    - Ex: *goes, eats, plays, watches, studies* (เติม s / es เมื่อประธานเป็นเอกพจน์บุรุษที่ 3)
+  - V2 = past simple
+    - Ex: *played, went, ate* (กริยาช่อง 2 ปกติเติม -ed บางคำเปลี่ยนรูป)
+  - V3 = past participle
+    - Ex: *played, gone, eaten* (กริยาช่อง 3 ใช้กับ have / has / had และ passive)
+  - V-ing = present participle
+    - Ex: *going, eating, playing* (ใช้กับ be ใน continuous tense)
+  - Regular vs irregular
+    - Ex: *play → played → played* (regular = V2 และ V3 เติม -ed เหมือนกัน)
+    - Ex: *go → went → gone, eat → ate → eaten* (irregular = เปลี่ยนรูป ต้องท่องจำ)
+- How to read the 12 tenses
+  - Simple
+    - A fact, a habit, or a completed action
+    - Th: ธรรมดา
+    - Form: V1 / V2 / will + V1
+  - Continuous
+    - An action in progress at a moment
+    - Th: กำลังกระทำ
+    - Form: be + V-ing
+  - Perfect
+    - An action completed before a point in time
+    - Th: สมบูรณ์ (ทำเสร็จแล้ว ก่อนจุดเวลาหนึ่ง)
+    - Form: have + V3
+  - Perfect continuous
+    - An action that keeps going up to a point in time, focusing on how long
+    - Th: สมบูรณ์กำลังกระทำ (ทำต่อเนื่องมาจนถึงจุดเวลาหนึ่ง)
+    - Form: have been + V-ing
+  - Trick
+    - Use: only the first helping verb changes for present / past / future
+    - Ex: *I **am** eating. / I **was** eating. / I **will be** eating.* (am → was → will be = เปลี่ยนแค่กริยาช่วยตัวแรก ส่วน eating เหมือนเดิม)
+    - Ex: *I **have** eaten. / I **had** eaten. / I **will have** eaten.* (have → had → will have = หลักเดียวกันกับ perfect)
+- Present
+  - Present simple
+    - Facts and habits — things that are always or usually true
+    - Th: ปัจจุบันกาลธรรมดา
+    - Form: S + V1 / V1 + s, es (he, she, it)
+    - Form: S + do / does + not + V1
+    - Form: Do / Does + S + V1 ?
+    - Ex: *She **works** in a bank.* (works = he, she, it ต้องเติม s)
+    - Ex: *She **doesn't work** on Sundays.* (doesn't work = หลัง does / doesn't กริยากลับเป็นรูปเดิม)
+    - Ex: ***Does** she **work** here?* (Does = ขึ้นต้นคำถาม กริยาเป็นรูปเดิม work)
+    - Habits and routines
+      - Ex: *I **drink** coffee every morning.* (drink = ทำเป็นประจำทุกเช้า)
+    - Facts and general truths
+      - Ex: *Water **boils** at 100 °C.* (boils = ความจริงทั่วไป เป็นอย่างนี้เสมอ)
+    - Timetables (future)
+      - Ex: *The train **leaves** at 6 p.m.* (leaves = ตารางเวลาที่กำหนดไว้ ใช้ present simple ได้แม้เป็นอนาคต)
+    - Signal words
+      - Ex: *always, usually, often, sometimes, never, every day, on Mondays* (คำบอกความถี่และความเป็นประจำ ดูหัวข้อ Adverb)
+    - Common mistake
+      - Ex: *He go to school.* ✗ (ประธาน he ต้องเติม s)
+      - Ex: *He **goes** to school.* ✓ (goes = go ลงท้าย o เติม es)
+      - Ex: *She doesn't works.* ✗ (หลัง doesn't ห้ามเติม s ซ้ำ)
+  - Present continuous
+    - An action happening now, or around now
+    - Th: ปัจจุบันกาลกำลังกระทำ
+    - Form: S + am / is / are + V-ing
+    - Form: S + am / is / are + not + V-ing
+    - Form: Am / Is / Are + S + V-ing ?
+    - Ex: *They **are playing** football.* (are playing = กำลังเล่นอยู่ตอนนี้)
+    - Ex: ***Is** it **raining**?* (Is = ขึ้นต้นคำถามด้วย be)
+    - Happening right now
+      - Ex: *Be quiet! The baby **is sleeping**.* (is sleeping = กำลังนอนอยู่ขณะพูด)
+    - Temporary situations
+      - Ex: ***I'm staying** with a friend this week.* (am staying = ชั่วคราว ไม่ใช่ถาวร)
+    - Fixed future plans
+      - Ex: ***I'm meeting** Tom tomorrow.* (am meeting = นัดหมายแน่นอนแล้วในอนาคต)
+    - Signal words
+      - Ex: *now, right now, at the moment, today, this week, Look!, Listen!* (คำบอกว่ากำลังเกิดขึ้นตอนนี้)
+    - Stative verbs — no -ing
+      - Use: verbs of feeling, thinking, and owning are not used in continuous tenses
+      - Ex: *know, like, love, want, need, believe, own, understand* (กริยาบอกสภาวะ ความรู้สึก ความคิด ไม่ใช้ -ing)
+      - Ex: *I am knowing the answer.* ✗ (know เป็นกริยาบอกสภาวะ ห้ามเติม -ing)
+      - Ex: *I **know** the answer.* ✓ (know = ใช้ present simple)
+  - Present perfect
+    - A past action connected to now — the result or experience matters, not the time
+    - Th: ปัจจุบันกาลสมบูรณ์
+    - Form: S + have / has + V3
+    - Form: S + have / has + not + V3
+    - Form: Have / Has + S + V3 ?
+    - Ex: *She **has finished** her homework.* (has finished = ทำเสร็จแล้ว ผลยังอยู่ถึงตอนนี้)
+    - Ex: ***Have** you **eaten** yet?* (Have = ขึ้นต้นคำถาม ตามด้วย V3)
+    - Experience (ever / never)
+      - Ex: *I **have been** to Japan twice.* (have been = เคยไปมาแล้ว เป็นประสบการณ์ ไม่บอกว่าเมื่อไร)
+    - Result now
+      - Ex: *I **have lost** my keys.* (have lost = ทำกุญแจหาย ตอนนี้ยังหาไม่เจอ)
+    - Started in the past, still true
+      - Ex: *We **have lived** here since 2020.* (have lived = เริ่มอยู่ปี 2020 ตอนนี้ก็ยังอยู่)
+    - Just happened
+      - Ex: *He **has just left**.* (has just left = เพิ่งออกไปเมื่อกี้)
+    - Signal words
+      - Ex: *ever, never, already, yet, just, for, since, so far, recently* (คำที่มักใช้กับ present perfect)
+    - Common mistake
+      - Ex: *I have seen him yesterday.* ✗ (มีเวลาที่ชัดเจนในอดีต yesterday ต้องใช้ past simple)
+      - Ex: *I **saw** him yesterday.* ✓ (saw = past simple ใช้กับเวลาที่จบไปแล้ว)
+  - Present perfect continuous
+    - An action that started in the past and is still going on — focus on how long
+    - Th: ปัจจุบันกาลสมบูรณ์กำลังกระทำ
+    - Form: S + have / has + been + V-ing
+    - Form: S + have / has + not + been + V-ing
+    - Form: Have / Has + S + been + V-ing ?
+    - Ex: *I **have been waiting** for two hours.* (have been waiting = รอมาสองชั่วโมงแล้ว และยังรออยู่)
+    - Ex: *How long **have** you **been learning** English?* (have been learning = ถามระยะเวลาที่ทำต่อเนื่องมา)
+    - Still going on
+      - Ex: *She **has been working** here since May.* (has been working = เริ่มพฤษภาคม ยังทำอยู่)
+    - Just stopped, result visible
+      - Ex: *You're wet. **Have** you **been swimming**?* (have been swimming = เพิ่งหยุดว่ายน้ำ เห็นผลคือตัวเปียก)
+    - Signal words
+      - Ex: *for, since, how long, all day, lately* (คำบอกระยะเวลาที่ทำต่อเนื่อง)
+- Past
+  - Past simple
+    - An action that started and finished at a known time in the past
+    - Th: อดีตกาลธรรมดา
+    - Form: S + V2
+    - Form: S + did + not + V1
+    - Form: Did + S + V1 ?
+    - Ex: *I **visited** my grandma last week.* (visited = เกิดขึ้นและจบแล้วในอดีต)
+    - Ex: *I **didn't visit** her.* (didn't visit = หลัง did / didn't ใช้กริยารูปเดิม)
+    - Ex: ***Did** you **see** the film?* (Did = ขึ้นต้นคำถาม กริยารูปเดิม see)
+    - Finished action, known time
+      - Ex: *We **moved** to Bangkok in 2019.* (moved = บอกเวลาชัดเจน in 2019)
+    - Actions one after another
+      - Ex: *He **got up**, **took** a shower, and **left**.* (got up, took, left = เรียงเหตุการณ์ตามลำดับในอดีต)
+    - Past habits
+      - Ex: *I **walked** to school every day as a child.* (walked = นิสัยในอดีต ตอนนี้ไม่ได้ทำแล้ว)
+      - Ex: *I **used to** walk to school.* (used to = เคยทำเป็นประจำในอดีต)
+    - Signal words
+      - Ex: *yesterday, last night, last year, ago, in 2010, when I was young* (คำบอกเวลาที่จบไปแล้วในอดีต)
+    - Common mistake
+      - Ex: *Did you went there?* ✗ (หลัง did ห้ามใช้ V2 ซ้ำ)
+      - Ex: ***Did** you **go** there?* ✓ (go = did บอกอดีตแล้ว กริยาใช้รูปเดิม)
+  - Past continuous
+    - An action in progress at a moment in the past
+    - Th: อดีตกาลกำลังกระทำ
+    - Form: S + was / were + V-ing
+    - Form: S + was / were + not + V-ing
+    - Form: Was / Were + S + V-ing ?
+    - Ex: *At 8 p.m. yesterday, I **was watching** TV.* (was watching = กำลังดูทีวีอยู่ในเวลานั้นของอดีต)
+    - In progress at a past time
+      - Ex: *What **were** you **doing** at midnight?* (were doing = ถามว่าตอนนั้นกำลังทำอะไรอยู่)
+    - Interrupted by another action
+      - Form: past continuous + when + past simple
+      - Ex: *I **was cooking** when the phone **rang**.* (was cooking = กำลังทำอาหาร ยาวกว่า / rang = เหตุการณ์สั้นที่แทรกเข้ามา)
+    - Two actions at the same time
+      - Form: past continuous + while + past continuous
+      - Ex: *She **was reading** while he **was cooking**.* (was reading, was cooking = สองเหตุการณ์เกิดพร้อมกัน)
+    - Signal words
+      - Ex: *while, when, at that time, at 8 p.m. yesterday, all day yesterday* (คำบอกช่วงเวลาที่กำลังเกิดขึ้นในอดีต)
+  - Past perfect
+    - An action finished before another past action — "the earlier past"
+    - Th: อดีตกาลสมบูรณ์
+    - Form: S + had + V3
+    - Form: S + had + not + V3
+    - Form: Had + S + V3 ?
+    - Ex: *When I arrived, the train **had left**.* (had left = รถไฟออกไปก่อน แล้วฉันถึงทีหลัง)
+    - Which happened first?
+      - Use: first action = past perfect / second action = past simple
+      - Ex: *She **had finished** dinner before he **came**.* (had finished = เกิดก่อน / came = เกิดทีหลัง)
+    - Reason in the past
+      - Ex: *I was tired because I **hadn't slept**.* (hadn't slept = สาเหตุเกิดก่อนความเหนื่อย)
+    - Signal words
+      - Ex: *before, after, already, by the time, when, until* (คำที่บอกว่าเหตุการณ์ไหนเกิดก่อน)
+  - Past perfect continuous
+    - An action that went on for some time before another past action
+    - Th: อดีตกาลสมบูรณ์กำลังกระทำ
+    - Form: S + had + been + V-ing
+    - Form: S + had + not + been + V-ing
+    - Form: Had + S + been + V-ing ?
+    - Ex: *I **had been waiting** for an hour when she arrived.* (had been waiting = รอต่อเนื่องมาหนึ่งชั่วโมง ก่อนที่เธอจะมาถึง)
+    - Cause of a past result
+      - Ex: *His eyes were red because he **had been crying**.* (had been crying = ร้องไห้มาสักพัก ผลคือตาแดง)
+    - Signal words
+      - Ex: *for, since, how long, before, by the time* (คำบอกระยะเวลาก่อนจุดหนึ่งในอดีต)
+- Future
+  - Future simple
+    - Something that will happen later, or a decision made now
+    - Th: อนาคตกาลธรรมดา
+    - Form: S + will + V1
+    - Form: S + will + not (won't) + V1
+    - Form: Will + S + V1 ?
+    - Ex: *I **will call** you tonight.* (will call = จะโทรหาในอนาคต)
+    - Ex: *I **won't tell** anyone.* (won't = will not)
+    - Decision at the moment of speaking
+      - Ex: *It's cold. **I'll close** the window.* (will close = เพิ่งตัดสินใจตอนพูด)
+    - Prediction (opinion)
+      - Ex: *I think it **will rain**.* (will rain = คาดเดาจากความคิดเห็น)
+    - Promise, offer, request
+      - Ex: ***I'll help** you.* (will help = เสนอความช่วยเหลือ หรือสัญญา)
+    - Signal words
+      - Ex: *tomorrow, next week, soon, later, in 2030, I think, probably* (คำบอกเวลาในอนาคต)
+    - Common mistake
+      - Ex: *She will goes.* ✗ (หลัง will ใช้กริยารูปเดิมเสมอ)
+      - Ex: *She **will go**.* ✓ (go = ไม่เติม s แม้ประธานเป็น she)
+      - Ex: *When I will arrive, I'll call you.* ✗ (หลัง when / if ที่บอกอนาคตใช้ present simple ดูหัวข้อ Conjunction)
+  - Future continuous
+    - An action in progress at a moment in the future
+    - Th: อนาคตกาลกำลังกระทำ
+    - Form: S + will + be + V-ing
+    - Form: S + will + not + be + V-ing
+    - Form: Will + S + be + V-ing ?
+    - Ex: *This time tomorrow, I **will be flying** to Tokyo.* (will be flying = พรุ่งนี้เวลานี้ กำลังบินอยู่)
+    - In progress at a future time
+      - Ex: *Don't call at 9. I **will be sleeping**.* (will be sleeping = ตอนสามทุ่มจะกำลังนอนอยู่)
+    - Polite question about plans
+      - Ex: ***Will** you **be using** the car tonight?* (will be using = ถามแผนอย่างสุภาพ)
+    - Signal words
+      - Ex: *this time tomorrow, at 9 p.m. tonight, all day tomorrow* (คำบอกช่วงเวลาที่กำลังเกิดขึ้นในอนาคต)
+  - Future perfect
+    - An action that will be finished before a point in the future
+    - Th: อนาคตกาลสมบูรณ์
+    - Form: S + will + have + V3
+    - Form: S + will + not + have + V3
+    - Form: Will + S + have + V3 ?
+    - Ex: *I **will have finished** the report by Friday.* (will have finished = จะทำรายงานเสร็จก่อนหรือภายในวันศุกร์)
+    - Finished before a future deadline
+      - Ex: *By 2030, she **will have graduated**.* (will have graduated = ภายในปี 2030 เธอจะเรียนจบแล้ว)
+    - Signal words
+      - Ex: *by, by the time, by then, before, by next year* (คำบอกเส้นตายในอนาคต)
+  - Future perfect continuous
+    - How long an action will have been going on at a point in the future
+    - Th: อนาคตกาลสมบูรณ์กำลังกระทำ
+    - Form: S + will + have + been + V-ing
+    - Form: S + will + not + have + been + V-ing
+    - Form: Will + S + have + been + V-ing ?
+    - Ex: *By June, I **will have been working** here for ten years.* (will have been working = ถึงเดือนมิถุนายน จะทำงานที่นี่ต่อเนื่องครบสิบปี)
+    - Signal words
+      - Ex: *by ... for, by the time ... for* (บอกจุดเวลาในอนาคต พร้อมระยะเวลาที่ทำต่อเนื่อง)
+    - Use: rare in daily English — recognise it, but you seldom need it
+  - Other ways to talk about the future
+    - be going to
+      - Use: a plan decided before, or a prediction from what you can see
+      - Ex: ***I'm going to** visit Chiang Mai next month.* (going to = ตั้งใจไว้ก่อนแล้ว)
+      - Ex: *Look at those clouds! **It's going to** rain.* (going to = คาดเดาจากสิ่งที่เห็น)
+    - Present continuous
+      - Use: an arrangement with a time and place
+      - Ex: ***We're having** dinner with Tom on Friday.* (are having = นัดไว้แน่นอน)
+    - Present simple
+      - Use: timetables and schedules
+      - Ex: *The concert **starts** at 8.* (starts = ตารางเวลาที่กำหนดไว้)
+- Compare
+  - Present simple vs present continuous
+    - Ex: *I **work** in Bangkok.* (work = ถาวร เป็นประจำ)
+    - Ex: ***I'm working** in Phuket this month.* (am working = ชั่วคราว เฉพาะเดือนนี้)
+  - Past simple vs present perfect
+    - Use: known finished time → past simple / no time, or connected to now → present perfect
+    - Ex: *I **lost** my phone yesterday.* (lost = บอกเวลา yesterday เรื่องจบแล้ว)
+    - Ex: *I **have lost** my phone.* (have lost = ไม่บอกเวลา ตอนนี้ยังหาไม่เจอ)
+  - Present perfect vs present perfect continuous
+    - Ex: *I **have read** three books.* (have read = เน้นผลลัพธ์ อ่านจบไปสามเล่ม)
+    - Ex: *I **have been reading** all day.* (have been reading = เน้นระยะเวลาที่ทำต่อเนื่อง)
+  - Past simple vs past perfect
+    - Ex: *When I arrived, he **left**.* (left = ฉันมาถึงแล้วเขาจึงออกไป)
+    - Ex: *When I arrived, he **had left**.* (had left = เขาออกไปก่อนที่ฉันจะมาถึง)
+  - will vs be going to
+    - Ex: *The phone's ringing. **I'll answer** it.* (will = ตัดสินใจตอนนั้นเลย)
+    - Ex: ***I'm going to** buy a car next year.* (going to = วางแผนไว้ก่อนแล้ว)
+  - for vs since
+    - Ex: *for two years, for a week, for ages* (for = ตามด้วยระยะเวลา)
+    - Ex: *since 2020, since Monday, since I was a child* (since = ตามด้วยจุดเริ่มต้นของเวลา)
