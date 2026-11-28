@@ -1,0 +1,115 @@
+---
+title: Question tag
+order: 21
+description: How to build a question tag — basic rules, special cases, intonation, and answers
+markmap:
+  initialExpandLevel: 2
+  colorFreezeLevel: 2
+---
+
+# Question tag
+
+- What is it
+  - A short question added to the end of a statement, to check or to ask for agreement
+  - Th: คำถามท้ายประโยค (ใช่ไหม, ไม่ใช่หรือ)
+  - Form: statement + , + auxiliary + pronoun + ?
+  - Ex: *It's hot today, **isn't it**?* (isn't it = ร้อนนะ ใช่ไหม)
+  - Ex: *You don't eat meat, **do you**?* (do you = คุณไม่กินเนื้อใช่ไหม)
+  - Why use it
+    - Use: to check something you think is true, or to make small talk
+    - Ex: *Nice weather, **isn't it**?* (isn't it = ชวนคุย ไม่ได้ถามจริงจัง)
+- How to make a question tag
+  - Th: การสร้าง question tag
+  - Rule 1 — opposite
+    - Use: positive statement → negative tag / negative statement → positive tag
+    - Ex: *She is a teacher, **isn't she**?* (บอกเล่า → tag ปฏิเสธ)
+    - Ex: *She isn't a teacher, **is she**?* (ปฏิเสธ → tag บอกเล่า)
+  - Rule 2 — same helping verb
+    - Use: use the same be / auxiliary / modal as the statement
+    - Ex: *You **can** swim, **can't** you?* (can → can't)
+    - Ex: *They **have** finished, **haven't** they?* (have → haven't)
+    - Ex: *He **will** come, **won't** he?* (will → won't = will not)
+    - Ex: *You **were** late, **weren't** you?* (were → weren't)
+  - Rule 3 — no helping verb → do / does / did
+    - Use: present simple → do / does / past simple → did
+    - Ex: *You **like** coffee, **don't** you?* (like = ไม่มีกริยาช่วย ใช้ don't)
+    - Ex: *She **works** here, **doesn't** she?* (works = ประธาน she ใช้ doesn't)
+    - Ex: *They **went** home, **didn't** they?* (went = อดีต ใช้ didn't)
+  - Rule 4 — pronoun, not noun
+    - Use: change the subject to a pronoun in the tag
+    - Ex: *Tom is your brother, isn't **he**?* (Tom → he)
+    - Ex: *The shops are closed, aren't **they**?* (The shops → they)
+    - Ex: *Tom is your brother, isn't Tom?* ✗ (ใน tag ต้องใช้สรรพนาม)
+  - Rule 5 — short negative
+    - Use: the negative tag uses the short form n't
+    - Ex: *It's yours, **isn't it**?* ✓ (isn't = รูปย่อ ใช้ทั่วไป)
+    - Ex: *It's yours, **is it not**?* (is it not = รูปเต็ม ทางการมาก ใช้น้อย)
+    - Ex: *It's yours, is not it?* ✗ (รูปเต็มต้องวาง not หลังสรรพนาม)
+  - Common mistake
+    - Ex: *You are tired, are you?* ✗ (บอกเล่าต้องใช้ tag ปฏิเสธ aren't you)
+    - Ex: *She likes tea, isn't she?* ✗ (likes ไม่มีกริยาช่วย ต้องใช้ doesn't she)
+- Special cases
+  - I am → aren't I
+    - Ex: *I'm late, **aren't I**?* (aren't I = ไม่ใช้ amn't I)
+    - Ex: *I'm not late, **am I**?* (am I = ประโยคปฏิเสธใช้ am ตามปกติ)
+  - Let's → shall we
+    - Ex: *Let's go, **shall we**?* (shall we = ชวนทำด้วยกัน)
+  - Commands → will you
+    - Ex: *Open the door, **will you**?* (will you = ขอร้องให้ทำ)
+    - Ex: *Help me, **can you**?* (can you / could you = ขอร้องแบบสุภาพ)
+    - Ex: *Don't be late, **will you**?* (will you = คำสั่งปฏิเสธใช้ will you เท่านั้น)
+  - There is / are → there
+    - Ex: ***There is** a problem, **isn't there**?* (there = ใช้ there ใน tag ไม่ใช่ it)
+    - Ex: *There are no buses, **are there**?* (no = ปฏิเสธ จึงใช้ tag บอกเล่า)
+  - this / that → it, these / those → they
+    - Ex: ***This** is your bag, isn't **it**?* (This → it)
+    - Ex: ***Those** are your shoes, aren't **they**?* (Those → they)
+  - Everyone / someone → they
+    - Ex: ***Everyone** is here, aren't **they**?* (Everyone = ใน tag ใช้ they และกริยาพหูพจน์ aren't)
+    - Ex: ***Somebody** called, didn't **they**?* (Somebody → they)
+  - Everything / nothing → it
+    - Ex: ***Everything** is ready, isn't **it**?* (Everything → it)
+    - Ex: ***Nothing** happened, did **it**?* (Nothing = ปฏิเสธในตัว จึงใช้ tag บอกเล่า)
+  - Negative words → positive tag
+    - Use: never, no, nobody, nothing, hardly, seldom, rarely, scarcely already make the statement negative
+    - Ex: *He **never** smokes, **does he**?* (never = ประโยคปฏิเสธ ใช้ tag บอกเล่า)
+    - Ex: *She **hardly** eats, **does she**?* (hardly = แทบไม่ ถือเป็นปฏิเสธ)
+    - Ex: ***Nobody** came, **did they**?* (Nobody = ปฏิเสธ และใช้ they ใน tag)
+    - Ex: *He never smokes, doesn't he?* ✗ (never เป็นปฏิเสธอยู่แล้ว tag ต้องเป็นบอกเล่า)
+  - Words with un- / dis- are positive
+    - Ex: *She is **unhappy**, **isn't she**?* (unhappy = แม้มีความหมายลบ แต่ประโยคยังเป็นบอกเล่า)
+  - have (own)
+    - Ex: *You **have** a car, **don't you**?* (have = มี เป็นกริยาแท้ ใช้ don't)
+    - Ex: *You **have** a car, **haven't you**?* (haven't you = แบบอังกฤษ พบได้แต่ใช้น้อยลง)
+    - Ex: *You **have finished**, **haven't you**?* (have = กริยาช่วย ใช้ haven't เสมอ)
+  - used to → didn't
+    - Ex: *You **used to** live here, **didn't you**?* (used to = อดีต ใช้ didn't)
+  - had better → hadn't
+    - Ex: *We **had better** leave, **hadn't we**?* (had better = ใช้ hadn't)
+  - ought to → shouldn't
+    - Ex: *We **ought to** go, **shouldn't we**?* (ought to = มักใช้ shouldn't ใน tag)
+  - I think / I believe + clause
+    - Use: the tag follows the second clause, not "I think"
+    - Ex: *I think **he's** right, **isn't he**?* (isn't he = tag ตาม he's right ไม่ใช่ I think)
+    - Ex: *I don't think **she's** coming, **is she**?* (I don't think = ปฏิเสธ จึงใช้ tag บอกเล่า)
+  - Same-way tag
+    - Use: positive + positive — shows surprise or interest
+    - Ex: *So you're moving to Japan, **are you**?* (are you = แปลกใจ สนใจ ไม่ได้ตรวจสอบ)
+- Intonation
+  - Th: น้ำเสียงเปลี่ยนความหมาย
+  - Rising ↗
+    - Use: a real question — you are not sure
+    - Ex: *You're coming, **aren't you** ↗?* (เสียงสูง = ไม่แน่ใจ ถามจริง)
+  - Falling ↘
+    - Use: you are sure and want agreement
+    - Ex: *It's a beautiful day, **isn't it** ↘?* (เสียงต่ำ = แน่ใจอยู่แล้ว ขอให้เห็นด้วย)
+- Answering a question tag
+  - Use: answer to the fact, not to the tag
+  - Th: ตอบตามความจริง ไม่ใช่ตามรูป tag
+  - Ex: *You don't like fish, do you? — **No, I don't**.* (No, I don't = ไม่ชอบจริง ตอบ No)
+  - Ex: *You don't like fish, do you? — **Yes, I do**.* (Yes, I do = จริงๆ แล้วชอบ ตอบ Yes)
+  - Thai vs English
+    - Use: Thai answers ใช่ to agree with the question, English answers to the fact
+    - Ex: *You aren't hungry, are you? — No, I'm not.* (ภาษาไทยตอบว่า ใช่ ไม่หิว แต่ภาษาอังกฤษตอบ No)
+    - Ex: *You aren't hungry, are you? — Yes, I'm not.* ✗ (Yes ต้องตามด้วยบอกเล่า No ต้องตามด้วยปฏิเสธ)
+  - See Short response for more

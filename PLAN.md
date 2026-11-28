@@ -132,6 +132,7 @@ results use the same links.
 | 18 | If-Clause (Conditional sentence) | Draft |
 | 19 | Wish | Draft |
 | 20 | Comparison | Draft |
+| 21 | Question tag | Draft |
 
 ## Roadmap
 
